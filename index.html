@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#19172a">
+  <meta name="description" content="Busca cartas, precios de Cardmarket y valoraciones para el draft uno contra uno de Mystery Booster 2.">
+  <title>Draft Atlas · Mystery Booster 2</title>
+  <link rel="icon" href="compass.svg">
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="atlas.css">
+  <script defer src="atlas.js"></script>
+</head>
+<body>
+  <header><div class="wrap top">
+    <h1><img src="compass.svg" width="44" height="44" alt="">Draft Atlas</h1>
+    <p>Mystery Booster 2</p>
+    <nav>
+      <button id="rules" data-open="guide" type="button"><i data-icon="book"></i>Guía</button>
+      <a id="report" href="estudio/" hidden><i data-icon="chart"></i>Estudio</a>
+    </nav>
+  </div></header>
+  <main class="wrap">
+    <section class="library" aria-label="Buscador de cartas">
+      <div class="modes">
+        <button type="button" data-mode="all" aria-pressed="true"><i data-icon="cards"></i>Cartas</button>
+        <button type="button" data-mode="legends" aria-pressed="false"><i data-icon="crown"></i>Legendarias</button>
+        <button type="button" data-mode="prices" aria-pressed="false" hidden><i data-icon="euro"></i>Precios</button>
+        <button type="button" data-mode="saved" aria-pressed="false"><i data-icon="star"></i>Guardadas<span id="savedCount"></span></button>
+      </div>
+      <div class="tools">
+        <div class="search">
+          <label><i data-icon="search"></i><input id="query" type="search" inputmode="search" autocapitalize="off" autocomplete="off" spellcheck="false" placeholder="Busca carta, texto, rol o #número" aria-label="Buscar por nombre, tipo o texto de carta"></label>
+          <button type="button" class="icon" aria-label="Borrar búsqueda" id="clear" hidden><i data-icon="x"></i></button><kbd>/</kbd>
+        </div>
+        <div class="controls">
+          <fieldset id="colors" aria-label="Filtrar por color de carta"></fieldset>
+          <button type="button" id="filters" data-open="advanced"><i data-icon="sliders"></i>Filtros<span id="filterCount"></span></button>
+        </div>
+        <div id="chips" hidden></div>
+        <div class="summary">
+          <div><span id="count" role="status">Abriendo catálogo…</span><button type="button" id="reset" hidden>Limpiar</button></div>
+          <label class="sorting"><i data-icon="sort"></i>
+            <select id="sort" aria-label="Ordenar por">
+              <option value="score">Nota de draft</option>
+              <option value="early">Primer pick</option>
+              <option value="floor">Suelo</option><option value="ceiling">Techo</option><option value="p_pack">Frecuencia en sobre</option>
+              <option value="price">Precio normal o foil</option>
+              <option value="normal">Precio normal</option>
+              <option value="foil">Precio foil</option>
+              <option value="low">Mínimo listado</option>
+              <option value="alpha">Nombre A–Z</option>
+              <option value="cmc">Valor de maná</option>
+            </select>
+          </label>
+        </div>
+        <div class="cols" id="heads">
+          <span id="identity">Carta</span>
+          <button type="button" data-sort="score">Draft</button>
+          <button type="button" data-sort="early">Pick</button>
+          <button type="button" data-sort="price">Precio</button>
+        </div>
+      </div>
+      <p class="notice" role="status" id="status" hidden></p>
+      <p id="moneyDate" hidden></p>
+      <div id="list"></div>
+      <div class="zero" id="zero" hidden><p></p><button type="button" id="restart">Ver todas las cartas</button></div>
+      <div id="morebox" hidden><button type="button" id="more">Mostrar más</button></div>
+    </section>
+    <aside id="rail" aria-label="Ficha de carta"><div id="preview"></div></aside>
+  </main>
+  <footer class="wrap">
+    <button type="button" data-open="guide">Fuentes y cobertura</button>
+    <span>Datos e imágenes de <a href="https://scryfall.com/">Scryfall</a>. Precios de referencia de <a href="https://www.cardmarket.com/es/Magic">Cardmarket</a>.</span>
+    <p>Draft Atlas is unofficial Fan Content permitted under the <a href="https://company.wizards.com/en/legal/fancontentpolicy">Fan Content Policy</a>. Not approved/endorsed by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the Coast LLC.</p>
+  </footer>
+  <dialog id="advanced" aria-labelledby="filtertitle">
+    <div class="dialogtop"><h2 id="filtertitle">Filtros</h2><button class="icon" data-close type="button" aria-label="Cerrar"><i data-icon="x"></i></button></div>
+    <form id="choices">
+      <label>Color de carta<select name="match">
+        <option value="any">Incluye algún color marcado</option>
+        <option value="all">Incluye todos los marcados</option>
+        <option value="exact">Solo esa combinación</option>
+        <option value="legal">Solo esos colores o un subconjunto, incluidas incoloras</option>
+      </select></label>
+      <label>Tipo<select name="type"><option value="">Todos los tipos</option></select></label>
+      <label>Rol<select name="role"><option value="">Todos los roles</option></select></label>
+      <label>Arquetipo<select name="archetype"><option value="">Todos los arquetipos</option></select></label>
+      <label>Valor de maná<select name="mv"><option value="">Cualquier coste</option></select></label>
+      <label>Nota de draft<select name="grade"><option value="">Todas las notas</option><option value="9">9 o más</option><option value="8">8 o más</option><option value="7">7 o más</option><option value="6">6 o más</option><option value="5">5 o más</option></select></label>
+      <label>Slot del sobre<select name="slot"><option value="">Todos los slots</option></select></label>
+      <label>Precio de referencia<select name="min"><option value="">Cualquier precio</option><option value="0">Con precio</option><option value="1">Desde 1 €</option><option value="5">Desde 5 €</option><option value="10">Desde 10 €</option><option value="20">Desde 20 €</option><option value="50">Desde 50 €</option></select></label>
+      <label>Acabado<select name="finish"><option value="">Todos los acabados</option><option value="nonfoil">Normal</option><option value="foil">Foil</option></select></label>
+      <label>Rareza<select name="rarity"><option value="">Cualquier rareza</option></select></label>
+      <label>Edición<select name="edition"><option value="">Todas las ediciones</option></select></label>
+      <div class="actions"><button type="reset">Restablecer</button><button type="submit" class="cta">Aplicar filtros</button></div>
+    </form>
+  </dialog>
+  <dialog id="detail" aria-label="Ficha de carta">
+    <div class="dialogtop"><button type="button" data-close><i data-icon="back"></i>Cartas</button>
+    <div><button class="icon" id="prev" type="button" aria-label="Carta anterior"><i data-icon="back"></i></button><button class="icon" id="next" type="button" aria-label="Carta siguiente"><i data-icon="next"></i></button></div></div>
+    <div id="mount"></div>
+  </dialog>
+  <dialog id="zoom" aria-label="Imagen ampliada"><button type="button" data-close aria-label="Cerrar imagen"></button></dialog>
+  <dialog id="guide" aria-labelledby="guidetitle">
+    <div class="dialogtop"><h2 id="guidetitle">Guía de mesa</h2><button class="icon" data-close type="button" aria-label="Cerrar"><i data-icon="x"></i></button></div>
+    <article>
+      <h3>3 sobres de 15. Elige 1 cada vez.</h3>
+      <p>La mesa habitual es de ocho. Pasa el primer sobre hacia la izquierda, el segundo hacia la derecha y el tercero hacia la izquierda. Son 45 elecciones por persona salvo efectos que alteren el draft.</p>
+      <h3>40 cartas como mínimo y 20 vidas</h3>
+      <p>Juega uno contra uno, sin comandante ni restricciones de identidad de color. Puedes jugar todas las copias que hayas elegido y añadir las tierras básicas habituales. Empieza por 17 tierras y 23 hechizos, y ajusta según la curva.</p>
+      <p>Los filtros usan el color de la carta. M significa multicolor y C incolora. Comprueba los símbolos de maná al combinar colores, sobre todo con tierras y costes híbridos.</p>
+      <h3>Cartas especiales de MB2</h3>
+      <p>Puedes jugar las playtest y las siete Alchemy con bellota en Limitado de MB2. Consulta las notas para resolver sus efectos. Las conspiraciones son opcionales, empiezan en la zona de mando y no cuentan para las 40 cartas.</p>
+      <p>Una legendaria se juega como cualquier otra carta de su tipo. La regla de leyendas sigue vigente salvo excepciones expresas.</p>
+      <p><a href="https://magic.wizards.com/es/formats/booster-draft" target="_blank" rel="noopener">Booster Draft</a> · <a href="https://magic.wizards.com/en/news/feature/mystery-booster-2-release-notes" target="_blank" rel="noopener">Notas de Wizards</a> · <a href="https://magic.wizards.com/en/news/feature/whats-inside-mystery-booster-2" target="_blank" rel="noopener">Contenido del sobre</a></p>
+      <h3>Cómo leer las notas</h3>
+      <p>Draft estima la fuerza de la carta en tu estrategia. Pick indica su prioridad en las primeras elecciones. El suelo y el techo estiman cómo cambia su valor en contextos menos o más favorables. El precio no influye en la nota.</p>
+      <p>10 bomba, 9 premium, 8 alta, 7 fuerte, 6 sólida, 5 jugable, 4 situacional, 3 desaconsejada, 0 a 2 casi injugable.</p>
+      <p>Precio muestra la tendencia de Cardmarket normal o, en su ausencia, la foil señalada con F. El precio no garantiza una oferta disponible. Un guion indica que falta el dato. La fecha es la de la guía de precios.</p>
+      <h3>Cobertura y fuentes</h3>
+      <div id="coverage"></div>
+      <div class="links"><a href="estudio/" hidden>Estudio</a><a href="data/precios.csv" download hidden>Precios en CSV</a><a href="data/atlas.csv" download hidden>Cartas en CSV</a><a href="data/atlas.zip" download hidden>Datos y scripts</a></div>
+      <p>Las estrellas se guardan en este navegador. Pulsa / para buscar en inglés o por número con #. Con una búsqueda activa, Intro abre la primera carta encontrada.</p>
+    </article>
+  </dialog>
+  <noscript>Activa JavaScript para consultar las cartas.</noscript>
+</body></html>
+
+
