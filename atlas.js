@@ -118,8 +118,8 @@ const market = (c) => prices[c.id] ?? {};
 const moneyMode = () => !hasScores || mode === "prices";
 function quote(c, key = sort.value) {
 	const p = market(c);
-	if (key === "price" && filters.finish === "foil")
-		return { value: p.foil, source: "F" };
+	if (filters.finish === "foil" && key !== "normal")
+		return { value: key === "low" ? p.foilLow : p.foil, source: "F" };
 	if (key === "normal") return { value: p.trend, source: "" };
 	if (key === "low")
 		return { value: p.low ?? p.foilLow, source: p.low == null ? "F" : "" };
@@ -240,7 +240,7 @@ function metric(c) {
 	if (key === "p_pack") return c.p_pack ?? -1;
 	if (key === "cmc") return -c.cmc;
 	if (key === "normal") return market(c).trend ?? -1;
-	if (key === "low") return market(c).low ?? market(c).foilLow ?? -1;
+	if (key === "low") return quote(c).value ?? -1;
 	if (key === "price" || key === "foil") return quote(c).value ?? -1;
 	return score(c)[key] ?? -1;
 }
@@ -301,7 +301,11 @@ function render(fromUser = true) {
 	const specs = !moneyMode()
 		? [
 				["score", "Draft"],
-				["early", "Pick"],
+				sort.value === "floor"
+					? ["floor", "Suelo"]
+					: sort.value === "ceiling"
+						? ["ceiling", "Techo"]
+						: ["early", "Pick"],
 				sort.value === "foil"
 					? ["foil", "Foil"]
 					: sort.value === "low"
@@ -342,15 +346,15 @@ function saveBtn(c) {
 function row(c) {
 	const s = score(c),
 		p = market(c),
-		value = s.early;
+		value = ["floor", "ceiling"].includes(sort.value) ? s[sort.value] : s.early;
 	const pic = c.image_uris?.art_crop || c.image_uris?.art;
 	return `<div class="row${c === active ? " active" : ""}"><button type="button" class="rowmain${moneyMode() ? " money" : ""}" data-id="${esc(c.id)}">
  <span class="about"><span class="thumb">${pic ? `<img loading="lazy" decoding="async" alt="" src="${href(pic)}">` : ""}</span><span class="name"><strong>${esc(c.name)}</strong>
- <span class="sub">${ids(c)}${c.type_line.includes("Legendary") ? svg("crown") : ""}<span>${esc(s.roles?.[0] || c.type_line.split(" — ")[0].replace("Legendary ", ""))}</span></span></span></span>
+ <span class="sub">${ids(c)}${c.type_line.includes("Legendary") ? svg("crown") : ""}<span>${esc(sort.value === "p_pack" ? percent(c.p_pack) : sort.value === "cmc" ? `MV ${c.cmc}` : s.roles?.[0] || c.type_line.split(" — ")[0].replace("Legendary ", ""))}</span></span></span></span>
  ${
 		!moneyMode()
 			? `<span class="mark ${rank(s.score)}">${grade(s.score)}</span><span class="mark ${rank(value)}">${grade(value)}</span>${priceHTML(c)}`
-			: `<span class="eur">${cash(p.trend)}</span><span class="eur">${cash(p.foil)}</span><span class="eur">${p.low == null && p.foilLow != null ? "F " : ""}${cash(p.low ?? p.foilLow)}</span>`
+			: `<span class="eur">${cash(p.trend)}</span><span class="eur">${cash(p.foil)}</span><span class="eur">${quote(c, "low").value != null && quote(c, "low").source ? "<small>F </small>" : ""}${cash(quote(c, "low").value)}</span>`
  }
  </button>${saveBtn(c)}</div>`;
 }
@@ -405,8 +409,9 @@ function accessView(c, s) {
 						.join("")
 				: ""
 		}
-    ${chance("Puedo elegirla", s.p_seen)}${chance("La elijo", s.p_picked)}
-    ${s.p_seen != null ? "<p>Frecuencias simuladas. Ver una carta incluye abrirla o recibirla. Pocos casos pueden producir ceros. Consulta el estudio para ver los supuestos.</p>" : ""}
+    ${s.p_seen != null ? "<p><b>Asiento flexible en drafts simulados</b></p>" : ""}
+    ${chance("Me llega en un pase o vuelta", s.p_arrived)}${chance("La veo desde el sexto pick", s.p_late)}${chance("Puedo elegirla", s.p_seen)}${chance("La elijo", s.p_picked)}
+    ${s.p_seen != null ? "<p>Los sucesos pueden coincidir. Poder elegirla incluye abrirla o recibirla. El sexto pick se cuenta desde el inicio de cada ronda. Un cero observado no implica que sea imposible.</p>" : ""}
     </details>`;
 }
 function synergy(names) {
@@ -418,6 +423,16 @@ function synergy(names) {
 				: `<span>${esc(name)}</span>`;
 		})
 		.join(" ");
+}
+function oracle(c) {
+	if (!c.card_faces?.length)
+		return `<p class="oracle">${esc(c.oracle_text || "Sin texto de reglas.")}</p>`;
+	return c.card_faces
+		.map(
+			(f) =>
+				`<p class="oracle"><b>${esc(f.name)} ${esc(f.mana_cost)}</b><br>${esc(f.type_line)} ${f.power != null ? esc(`${f.power}/${f.toughness}`) : f.loyalty != null ? `Lealtad ${esc(f.loyalty)}` : ""}<br>${esc(f.oracle_text)}</p>`,
+		)
+		.join("");
 }
 function showCard(c) {
 	active = c;
@@ -464,7 +479,8 @@ function showCard(c) {
 		"Slot",
 		c.slots.map((k) => slots[k] || k),
  )}
- <p class="oracle">${esc(c.oracle_text)}</p>
+ ${oracle(c)}
+ ${pair("Valor de maná", c.cmc)}${c.loyalty != null ? pair("Lealtad inicial", c.loyalty) : ""}
  <p>${esc(c.set.toUpperCase())} #${esc(c.collector_number)} · ${esc(rarity[c.rarity] || c.rarity)}${c.artist ? ` · ${esc(c.artist)}` : ""}</p></details>`;
 	if (pic)
 		$(".cardpic").onclick = () => {
@@ -625,6 +641,7 @@ query.oninput = () => {
 };
 query.onkeydown = (e) => {
 	if (e.key === "Enter") {
+		e.preventDefault();
 		clearTimeout(timer);
 		render();
 		query.blur();
@@ -662,7 +679,9 @@ async function json(url) {
 	return r.json();
 }
 async function start() {
-	const release = await json("release.json").catch(() => null);
+	const release = await json(
+		`release.json?t=${Math.floor(Date.now() / 60000)}`,
+	).catch(() => null);
 	const data = (name) =>
 		!release || release[name]
 			? json(name + (release ? `?v=${release[name]}` : "")).catch(() => null)
@@ -674,7 +693,12 @@ async function start() {
 			a.hidden = false;
 	try {
 		cards = await data("data/cards.json");
+		const params = new URLSearchParams(location.search);
+		query.value = params.get("q") || "";
 		for (const c of cards) {
+			c.oracle_text ??=
+				c.card_faces?.map((f) => f.oracle_text).join(" // ") || "";
+			if (c.id === params.get("id")) query.value = c.name;
 			c.searchName = plain(c.name);
 			c.number = plain(c.collector_number);
 			c.searchAll = plain(
@@ -709,13 +733,15 @@ async function start() {
 		hasPrices = Object.keys(prices).length > 0;
 		filterSetup();
 		const nScore = cards.filter((c) => Number.isFinite(score(c).score)).length;
-		const nPrice = cards.filter((c) => quote(c, "price").value != null).length;
-		const nLow = cards.filter(
-			(c) =>
-				quote(c, "price").value != null ||
-				market(c).low != null ||
-				market(c).foilLow != null,
+		const nPrice = cards.filter(
+			(c) => market(c).trend != null || market(c).foil != null,
 		).length;
+		const nFinishes = cards.reduce((sum, c) => sum + c.finishes.length, 0);
+		const nTrend = cards.reduce(
+			(sum, c) =>
+				sum + Number(market(c).trend != null) + Number(market(c).foil != null),
+			0,
+		);
 		$("#status").textContent = [
 			nScore < cards.length
 				? nScore
@@ -731,7 +757,7 @@ async function start() {
 		$("#status").hidden = !$("#status").textContent.trim();
 		$("[data-mode=prices]").hidden = !hasScores || !hasPrices;
 		$("#coverage").innerHTML =
-			`<p>${cards.length} impresiones · ${new Set(cards.map((c) => c.name)).size} nombres · ${nScore} valoraciones de draft.</p><p>${nPrice} con tendencia. ${nLow} con tendencia o mínimo. Se usa el producto comercial de MB2 asociado a cada impresión.</p><p>${esc(priceDate)} ${external("https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_1.json", "Guía de precios")} · ${external("https://scryfall.com/", "Scryfall")}</p>`;
+			`<p>${cards.length} impresiones · ${new Set(cards.map((c) => c.name)).size} nombres · ${nScore} valoraciones de draft.</p><p>${nPrice} con tendencia. Cardmarket cubre ${nTrend} de ${nFinishes} acabados. Se usa el producto comercial de MB2 asociado a cada impresión.</p><p>${esc(priceDate)} ${external("https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_1.json", "Guía de precios")} · ${external("https://scryfall.com/", "Scryfall")}</p>`;
 		render(!detail.open && automatic);
 	}
 	priceLoad.then((data) => {

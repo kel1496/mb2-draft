@@ -1,14 +1,16 @@
 {
  ".nojekyll": "e3b0c44298fc1c14",
  "atlas.css": "9ccfde331cb6d8c0",
- "atlas.js": "6c290455d27bb8f4",
+ "atlas.js": "b190260a96b81c96",
  "compass.svg": "0c0f7bec9f766edb",
+ "data/atlas.csv": "24a8f95ec2f14908",
  "data/cards.json": "d2af4cf34424a3b3",
  "data/precios.csv": "eada052bb3046c84",
  "data/prices.json": "e5351304f9feb919",
+ "data/ratings.json": "3602f868b9c3a190",
  "fonts/dm-sans-LICENSE.txt": "6fbd040a29c2037a",
  "fonts/dm-sans.woff2": "9fea608a947e6702",
  "fonts/newsreader-LICENSE.txt": "26028ec4e13b6500",
  "fonts/newsreader.woff2": "62981321d9a3cc7a",
- "index.html": "94e31ae8ebfb4fa4"
+ "index.html": "48b6e481ae5e5913"
 }
