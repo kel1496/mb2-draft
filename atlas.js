@@ -411,7 +411,13 @@ function accessView(c, s) {
 		}
     ${s.p_seen != null ? "<p><b>Asiento flexible en drafts simulados</b></p>" : ""}
     ${chance("Me llega en un pase o vuelta", s.p_arrived)}${chance("La veo desde el sexto pick", s.p_late)}${chance("Puedo elegirla", s.p_seen)}${chance("La elijo", s.p_picked)}
-    ${s.p_seen != null ? "<p>Los sucesos pueden coincidir. Poder elegirla incluye abrirla o recibirla. El sexto pick se cuenta desde el inicio de cada ronda. Un cero observado no implica que sea imposible.</p>" : ""}
+    ${chance("Puedo elegirla si sale en la mesa", s.p_access_if_table)}${chance("La elijo cuando la veo", s.p_pick_if_seen)}
+    ${
+			s.p_seen != null
+				? `<p>El asiento pudo elegirla en ${esc(s.samples_seen)} de 16.384 drafts simulados. Poder elegirla incluye abrirla o recibirla. El sexto pick se cuenta desde el inicio de cada ronda. Las elecciones incluyen la última carta obligatoria.</p>
+    <p>Los sucesos pueden coincidir. El muestreo puede dar una frecuencia algo mayor que la probabilidad teórica de la mesa. Un cero observado no implica que sea imposible.</p>`
+				: ""
+		}
     </details>`;
 }
 function synergy(names) {
@@ -457,7 +463,7 @@ function showCard(c) {
  <p class="meta">${esc(c.type_line)} ${esc(c.mana_cost)} ${c.power != null ? esc(`${c.power}/${c.toughness}`) : ""}</p>
  <div class="grades">
  ${s.score != null ? stat("Draft", s.score) + stat("Primer pick", s.early) : ""}
- ${hasPrices ? `<div>${sort.value === "low" ? "Mínimo" : quote(c).source ? "Trend foil" : "Trend"}<strong class="cash">${cash(quote(c).value)}</strong></div>` : ""}
+ ${hasPrices ? `<div>${sort.value === "low" ? "Mínimo" : "Tendencia"}${quote(c).source ? " foil" : ""}<strong class="cash">${cash(quote(c).value)}</strong></div>` : ""}
  </div>
  <div class="tags"><span class="gold">${esc(c.slots.map((k) => slots[k] || k).join(", "))}</span><span class="foil">${c.finishes.map((f) => (f === "foil" ? "Foil" : "Normal")).join(" / ")}</span>${(s.roles || []).map((r) => `<span>${esc(r)}</span>`).join("")}</div>
  ${s.why ? `<p class="why">${esc(s.why)}</p>` : ""}
@@ -465,8 +471,8 @@ function showCard(c) {
 		s.score != null
 			? `<details open><summary>Cuándo elegirla</summary>
  ${pair("Suelo y techo", `${grade(s.floor)} a ${grade(s.ceiling)}`)}${pair("Tier y confianza", `${s.tier} · ${s.confidence}`)}
- ${paragraph("A favor", s.pro)}${paragraph("En contra", s.con)}${paragraph("Cambia si…", s.pivot)}${paragraph("Independencia", s.independence)}
- </details><details><summary>Sinergias y arquetipos</summary>${paragraph("Arquetipos", s.archetypes)}<div class="syn">${synergy(s.synergies)}</div></details>`
+ ${paragraph("A favor", s.pro)}${paragraph("En contra", s.con)}${paragraph("Sube si", s.pivot)}${paragraph("Independencia", s.independence)}
+ </details><details><summary>Sinergias y arquetipos</summary>${paragraph("Arquetipos", s.archetypes)}${paragraph("Facilita", s.enablers)}${paragraph("Aprovecha", s.payoffs)}${s.synergies?.length ? "<p>Ejemplos por función. Comprueba los colores y las condiciones antes de combinarlas.</p>" : ""}<div class="syn">${synergy(s.synergies)}</div></details>`
 			: ""
  }
  ${accessView(c, s)}
