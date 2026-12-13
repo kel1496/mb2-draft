@@ -1,0 +1,2782 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#19172a"><title>Estudio de draft · Mystery Booster 2</title><link rel="icon" href="../compass.svg"><link rel="stylesheet" href="../atlas.css"><style>
+body{font-size:16px;line-height:1.62}header{position:sticky;top:0;z-index:5;background:#121022f9}header>div{max-width:1180px;margin:auto;padding:12px 20px;display:flex;align-items:center;gap:14px}header img{width:34px}.home{display:flex;align-items:center;gap:12px;font:550 26px News,Georgia;color:var(--ink);text-decoration:none}.home b{padding-top:5px}header a:last-child{margin-left:auto}main{display:grid;grid-template-columns:184px minmax(0,1fr);max-width:1180px;gap:5%;margin:auto;padding:0 20px}aside{align-self:start;position:sticky;top:76px;max-height:calc(100dvh - 82px);overflow:auto;padding-right:10px}aside a{display:block;color:var(--dim);text-decoration:none;font-size:14px;padding:5px 10px;border-left:2px solid var(--line)}aside a[aria-current=true]{color:var(--gold);border-color:var(--gold);background:var(--panel)}article{min-width:0}section{border-bottom:1px solid var(--line);padding:44px 0 32px;scroll-margin-top:54px;overflow-wrap:anywhere}section h1{font-size:clamp(42px,6vw,78px);letter-spacing:-.04em;margin:12px 0;display:block;white-space:normal}section h2{font-size:clamp(28px,3.8vw,42px);margin:38px 0 16px;color:var(--ink)}section h2:first-child{margin-top:0}h3{margin:28px 0 10px;font-size:24px;color:var(--aqua)}p,li{margin:0 0 14px}ul,ol{padding-left:22px}.eyebrow{font-size:12px;letter-spacing:2px;font-weight:700;color:var(--gold)}.big{font-size:clamp(18px,2vw,22px);line-height:1.45;max-width:750px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}.steps>div{border-top:1px solid var(--line);padding-top:16px;font-size:15px}.steps b,.call b{display:block;color:var(--gold);margin-bottom:5px}.call{border-left:3px solid var(--gold);background:var(--panel);padding:20px 24px;margin-top:24px}.small,#method{color:var(--dim);font-size:14px}.scroll{overflow-x:auto;margin:22px 0 24px;border:1px solid var(--line);border-radius:8px}table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.4}td,th{padding:10px 12px;min-width:80px;text-align:left;overflow-wrap:normal;border-bottom:1px solid var(--line)}th{background:var(--dark);color:var(--gold);font-size:13px}td{background:var(--bg)}tr:nth-child(odd) td{background:var(--panel)}td:first-child,th:first-child{position:sticky;left:0;max-width:160px;box-shadow:1px 0 var(--line)}tbody tr:last-child td{border-bottom:0}td:nth-child(n+2){min-width:96px}#auditoria td:last-child,#inventario td:last-child,#reglas td:last-child{min-width:210px}#colores table td:last-child{min-width:110px}.dl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:26px 0}.dl a{background:var(--panel);padding:12px 16px;text-decoration:none;border-radius:6px}.dl a:first-child{color:var(--dark);background:var(--gold);font-weight:bold}.choices{display:flex;flex-wrap:wrap;gap:6px;margin:20px 0 14px}.choices button{padding:6px 13px;border:1px solid var(--line);border-radius:25px;font-size:14px}.choices [aria-pressed=true]{background:var(--aqua);color:var(--dark)}#bars{margin:14px 0 20px}.bar{display:grid;grid-template-columns:145px 1fr 65px;gap:12px;align-items:center;font-size:14px;padding:6px 0}.bar span{height:9px;border-radius:6px;background:var(--line)}.bar i{height:100%;border-radius:6px;background:var(--aqua)}.bar:first-child i{background:var(--gold)}.bar b{text-align:right}code{color:var(--gold)}strong{font-weight:680}
+@media(max-width:820px){header>div{padding:9px 16px}.home{font-size:22px}.home img{width:30px}header a:last-child{font-size:14px}main{display:block;padding:0 16px}aside{display:flex;position:sticky;top:48px;overflow:auto;z-index:4;background:var(--dark);margin:0 -16px;padding:0 8px;scrollbar-width:thin}aside a{flex-shrink:0;border-left:none;border-bottom:2px solid transparent;padding:12px 10px}.steps{display:block;margin:20px 0}.steps>div{margin-top:12px;padding-top:10px}section{padding:28px 0;scroll-margin-top:102px}.dl{grid-template-columns:1fr}.bar{grid-template-columns:110px 1fr 56px;font-size:13px;gap:7px}.scroll{border-radius:4px}td,th{padding:8px;font-size:13px}td:first-child,th:first-child{min-width:64px;max-width:120px;overflow-wrap:break-word}body{font-size:15px}#method{min-height:44px}.eyebrow{letter-spacing:1px;font-size:11px}}
+</style></head><body><header><div><a class="home" href="../"><img src="../compass.svg" alt=""><b>Draft Atlas</b></a><a href="#datos">Descargas</a><a href="../">Ver cartas ↗</a></div></header><main><aside aria-label="Índice"><a href="#hoy">Para hoy</a><a href="#comparar">Comparar</a><a href="#reglas">Reglas</a><a href="#colores">Colores</a><a href="#parejas">Parejas</a><a href="#mana">Maná</a><a href="#planes">Arquetipos</a><a href="#tribus">Tribales</a><a href="#combos">Combos</a><a href="#tablas">Resultados</a><a href="#modelo">Simulador</a><a href="#inventario">Sobres y lista</a><a href="#precios">Cardmarket</a><a href="#metodo">Método</a><a href="#auditoria">Auditoría</a><a href="#datos">Descargas</a></aside><article><section id="hoy"><p class="eyebrow">MYSTERY BOOSTER 2 &nbsp; / &nbsp; DRAFT 1 CONTRA 1</p>
+<h1>El primer sobre</h1>
+<p class="big">Empieza por la carta que más haga por sí sola. Si hay empate, me quedo con la respuesta negra barata o la criatura blanca que ya aporta valor al entrar.</p>
+<div class="steps"><div><b>01 &nbsp;·&nbsp; Picks 1 a 4</b>Elige una bomba o interacción flexible. <a href="../?id=abd02aeb-b734-4ea1-888d-0ed21057667d">Cast Down</a> e <a href="../?id=d78ea6df-5b55-4eb5-90fd-5066325d1fc1">Inspiring Overseer</a> dejan abierto el segundo color.</div>
+<div><b>02 &nbsp;·&nbsp; Picks 5 a 8</b>Busca dos señales del mismo color en sobres distintos. Si recibes <a href="../?id=bf25f069-4834-4d98-acc8-77f5d149deed">Llanowar Visionary</a> y después <a href="../?id=2acceef2-ee34-4cce-a69a-d31aa11f9ca4">Jewel Thief</a>, dale una oportunidad al verde.</div>
+<div><b>03 &nbsp;·&nbsp; Al construir</b>Arranca en 40 cartas y 17 tierras. Apunta a 14 o 15 cuerpos, seis tempranos y tres o más respuestas. Revisa dobles símbolos antes del splash.</div></div>
+<h2>Qué elegir si la mesa te deja</h2>
+<p><strong>Blanco y verde</strong> ofrecen una base de criaturas estable. Si ya llevas varias, elige cómo atravesar un bloqueo. <strong>Blanco y negro</strong> combina salidas con respuestas. Con <strong>negro y rojo</strong> vigila el problema opuesto. La simulación encuentra unas nueve respuestas entre las 23 cartas al forzarlo. El siguiente cuerpo puede ser más valioso.</p>
+<p>Si vas a azul y rojo, no persigas el motor a costa de la curva. Entre las mesas abiertas que acaban en esa pareja, el 46,8 % reúne seis hechizos baratos y un premio por lanzarlos según el criterio del estudio.</p>
+<div class="call"><b>Piensa en funciones, no en nombres.</b> Una impresión habitual aparece en la mesa en el 18,06 % de los drafts. Poder elegir <a href="../?id=d1d8d32d-ebb2-46c2-b909-b7f71d33159e">Sol Ring</a> baja al 2,66 %. Solo 9 de los 16.384 pools abiertos reunieron <a href="../?id=a56d9468-9d33-48e3-b41c-942653669b1a">Chain of Smog</a> y <a href="../?id=2b8238f3-05af-46a1-a1d4-ddea0219c3bd">Witherbloom Apprentice</a>.</div></section><section id="comparar"><h2>¿Qué pareja completa el mazo?</h2>
+<p>Elige un mínimo de construcción. Las barras miden la fracción de pools que lo cumple cuando acabas en cada pareja. El último botón cambia al experimento de forzar esa pareja desde el primer pick.</p>
+<div class="choices" id="choices"><button data-m="flexible">Flexible</button><button data-m="central" aria-pressed="true">Central</button><button data-m="exigente">Exigente</button><button data-m="force">Forzar pareja</button></div><p id="method" aria-live="polite"></p>
+<div id="bars"></div><p class="small">Cada barra parte de cero y llega al 100 %. Son medidas de construcción, no porcentajes de victoria. La comparación favorece a mazos con criaturas. <a href="#tablas">Ver tamaños de muestra y calidad</a>.</p></section><section id="reglas"><h2>Cómo se juega Mystery Booster 2</h2>
+<p><strong>Una carta por pick. Tres sobres de quince. Duelos a veinte vidas.</strong> Para la mesa de ocho usada aquí, cada jugador abre tres sobres y ve regresar el primero con siete cartas tras tu elección y siete elecciones ajenas. La primera vuelta del sobre que abriste es tu pick 9. Si hay una sola copia y no quieres perderla, no supongas que volverá.</p>
+<h2>De los sobres a la partida</h2>
+<ol>
+<li>Sentaos para <a href="https://magic.wizards.com/en/formats/booster-draft">Booster Draft</a>. La ficha de Wizards contempla entre dos y ocho personas. Ocho es la mesa del modelo. Cada persona abre el primer sobre y escoge una carta boca abajo, salvo instrucciones de la propia carta. Pasa el resto a la izquierda. Repite hasta agotarlos.</li>
+<li>En el segundo sobre pasa a la derecha y en el tercero, otra vez a la izquierda. El flujo normal da 45 cartas por persona. Las básicas nevadas de MB2 son picks reales.</li>
+<li>Construye con <strong>40 cartas como mínimo</strong>. Empieza por 23 hechizos y 17 tierras. Puedes jugar todas las copias drafteadas aunque sean más de cuatro. El resto del pool individual es tu banquillo. Puedes añadir Llanuras, Islas, Pantanos, Montañas y Bosques básicos ordinarios. Wastes y básicas nevadas requieren que las hayas elegido. Véanse <a href="https://blogs.magicjudges.org/rules/mtr7-2/">reglas de torneo 7.2</a> y <a href="https://wpn.wizards.com/en/rules-documents">documentos de torneo de Wizards</a>.</li>
+<li>Cada jugador empieza con <strong>20 vidas</strong> y siete cartas. Si haces mulligan, vuelve a robar siete y, al quedarte, pon abajo una por cada mulligan. Sin el gratuito de multijugador. Quien sale se salta el primer paso de robar. <a href="https://magic.wizards.com/en/rules">Reglas completas</a>, apartados 100.2b, 100.4b, 103.4, 103.5 y 103.8a.</li>
+</ol>
+<h2>Lo que cambia frente a Commander Edition</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Decisión</th>
+<th>Mystery Booster 2</th>
+<th>Mystery Booster Commander Edition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Selección normal</td>
+<td>1 de 15</td>
+<td>2 de 20</td>
+</tr>
+<tr>
+<td>Mínimo de mazo</td>
+<td>40</td>
+<td>60, comandantes incluidos</td>
+</tr>
+<tr>
+<td>Partida de referencia</td>
+<td>Dos personas, 20 vidas</td>
+<td>Cuatro personas, 40 vidas</td>
+</tr>
+<tr>
+<td>Colores</td>
+<td>Los que puedas pagar</td>
+<td>Identidad de comandante</td>
+</tr>
+<tr>
+<td>Primer mulligan</td>
+<td>Se paga</td>
+<td>Gratis en multijugador</td>
+</tr>
+</tbody>
+</table></div>
+<p>En <a href="https://magic.wizards.com/en/news/feature/whats-inside-mystery-booster-commander-edition">Commander Edition</a> se construye alrededor de comandantes. Aquí no eliges líder, no hay impuesto ni derrota por daño de comandante. <strong>Command Tower y Arcane Signet no producen maná</strong>. Partner genérico no concede un segundo líder. La habilidad de buscar de <em>partner with</em> sí puede funcionar si hay una copia válida en tu biblioteca. Dos permanentes legendarios del mismo nombre bajo tu control obligan a elegir uno y poner los demás en el cementerio salvo excepción expresa, regla 704.5j.</p>
+<p>Las 126 entradas con alguna cara legendaria se puntúan como parte del mazo. Por ejemplo, <strong>Gix</strong> premia haber desplegado evasivos antes de lanzarlo. <strong>Toggo</strong> necesita tierras posteriores y criaturas que puedan girarse. <strong>Aesi</strong> exige sobrevivir hasta seis manás. <strong>Mothers Yamazaki</strong> suele quedarse sin segunda copia. Para localizar todas, usa el filtro de leyendas o descarga su CSV.</p>
+<h2>Cartas que alteran la elección o la construcción</h2>
+<ul>
+<li><strong>Cogwork Librarian</strong> se elige boca arriba. Más adelante, al seleccionar una carta puedes quedarte otra del mismo sobre y devolver al Bibliotecario. Úsalo antes del final si coinciden dos cartas buenas en tus colores.</li>
+<li><strong>Agent of Acquisitions</strong> también se muestra. Permite quedarse todas las cartas de un sobre en vez de una. Al activarlo ponlo boca abajo y deja de elegir durante el resto de esa ronda de sobres. Se puede mirar lo que pasa. Valora la cantidad que realmente jugarás antes de sacrificar la capacidad de leer señales.</li>
+<li><strong>Hymn of the Wilds</strong>, <strong>Marchesa's Surprise Party</strong> y <strong>Rule with an Even Hand</strong> son conspiraciones. Puedes empezar con ellas en la zona de mando, aparte de las 40. Puedes omitirlas. Hymn abarata la primera criatura de cada turno a costa de impedirte lanzar instantáneos y conjuros. Comprueba el efecto en todo tu mazo. Marchesa propone una misión secreta y Rule restringe el ataque a un número par.</li>
+<li><strong>Compañero</strong> es opcional. Si cumples la condición inicial, paga tres a velocidad de conjuro para llevarlo del banquillo a tu mano una vez por partida. También puedes jugar la carta normalmente en el mazo sin cumplirla. Yorion como compañero eleva el mínimo a 60. No metas veinte cartas flojas por esa ventaja.</li>
+<li><strong>Cunning Wish</strong>, <strong>Wish</strong> y <strong>Your Wish Is My Command</strong> acceden al banquillo del evento conforme a su texto. Can't Quite Recall tiene Forbidden y no entra en el mazo inicial. No busques en una colección externa.</li>
+</ul>
+<h2>Playtest, bellota y cartas conjuradas</h2>
+<p>Según las <a href="https://magic.wizards.com/en/news/feature/mystery-booster-2-release-notes">notas de lanzamiento de MB2</a>, las 121 playtest son válidas en este Limited. Las siete Alchemy con bellota, números 258 a 264, también. No extrapoles ese permiso a Construido. Los números 1, 144 y 145 son antiguas exclusivas digitales sin bellota, con permisos distintos. Las reimpresiones ordinarias mantienen su legalidad anterior. El marco de una carta no indica su potencia.</p>
+<p><strong>Conjure</strong> crea cartas que persisten al cambiar de zona. No necesitas tener la copia física. Consulta <a href="https://gatherer.wizards.com/">Gatherer</a> y usa representaciones claras. Si van a mano o biblioteca deben ser indistinguibles boca abajo de las otras cartas. Retíralas al terminar. Lleva fundas de sobra y papel. Toralf's Disciple mezcla cuatro Lightning Bolt cada vez que ataca. No los roba. Oracle of the Alpha mezcla nueve cartas. Fludge añade Gunk que el rival puede ciclar. En un evento pregunta al juez cómo representar objetos y resolver casos extremos.</p>
+<p><strong>Interacciones de mesa</strong>. Jeskai Baller crea la primera ficha al lanzarlo y se exilia al resolverse desde la mano. Si lo vuelves a lanzar con rebote llega otra ficha y al fin el cuerpo. Wrenn and One consume la bajada de tierra, no pasa por la pila y debe activar +1 para dar verde. Cleaver Blow permite pagar un extra por cada par de corchetes que quieras quitar. Bolshack Dragon gana solo un punto de fuerza por carta roja en el cementerio mientras ataca. Snap Judgment puede afectar al encuentro entero, así que consulta las notas antes de resolverla.</p></section><section id="colores"><h2>Qué aporta cada color</h2>
+<p>Las comparaciones de oferta suman las hojas por su frecuencia en los 24 sobres. Un hechizo de un solo color requiere ese color según su forma eficiente de jugarlo. Se incluyen las cartas con sello y de tratamientos especiales. Se apartan las tierras, las opciones pagables con varios colores alternativos y los hechizos sin requisito de color. La identidad de Commander no interviene.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Decisión</th>
+<th style="text-align: right;">Orden · mejor primero</th>
+<th style="text-align: right;">Criterio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>General</td>
+<td style="text-align: right;">W › G › B › U › R</td>
+<td style="text-align: right;">Nota media de los hechizos de un color</td>
+</tr>
+<tr>
+<td>Empezar</td>
+<td style="text-align: right;">B › W › R › G › U</td>
+<td style="text-align: right;">Aperturas de nota temprana ≥8 por mesa</td>
+</tr>
+<tr>
+<td>Principal</td>
+<td style="text-align: right;">W › G › B › R › U</td>
+<td style="text-align: right;">Fijar un color y dejar libre el otro</td>
+</tr>
+<tr>
+<td>Secundario</td>
+<td style="text-align: right;">W › G › B › R › U</td>
+<td style="text-align: right;">Oferta de ≥7 con a lo sumo un símbolo estricto</td>
+</tr>
+<tr>
+<td>Mono</td>
+<td style="text-align: right;">W › G › R › B › U</td>
+<td style="text-align: right;">Estructura al forzar solo ese color</td>
+</tr>
+<tr>
+<td>Disputado</td>
+<td style="text-align: right;">W › G › B › R › U</td>
+<td style="text-align: right;">Estructura con tres preferencias rivales fuertes</td>
+</tr>
+<tr>
+<td>Consistencia</td>
+<td style="text-align: right;">U › W = B = G › R</td>
+<td style="text-align: right;">Percentil 10 de calidad cuando terminas en ese color</td>
+</tr>
+<tr>
+<td>Potencial</td>
+<td style="text-align: right;">W = B = R › G › U</td>
+<td style="text-align: right;">Percentil 90 en el mismo escenario</td>
+</tr>
+</tbody>
+</table></div>
+<p>Un empate numérico no se rompe con información adicional. Las diferencias de centésimas suelen estar por debajo del error de valoración. El orden depende de la pregunta. Para elegir la segunda mitad de un mazo importa más arreglar un hueco que ganar una décima en esta tabla.</p>
+<h2>Potencia ponderada</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Color</th>
+<th style="text-align: right;">Media</th>
+<th style="text-align: right;">Mediana</th>
+<th style="text-align: right;">Suelo medio</th>
+<th style="text-align: right;">Techo medio</th>
+<th style="text-align: right;">Inicial media</th>
+<th style="text-align: right;">≥8 en mesa</th>
+<th style="text-align: right;">≥9 en mesa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W</td>
+<td style="text-align: right;">6,28</td>
+<td style="text-align: right;">6,50</td>
+<td style="text-align: right;">5,46</td>
+<td style="text-align: right;">7,13</td>
+<td style="text-align: right;">6,13</td>
+<td style="text-align: right;">9,33</td>
+<td style="text-align: right;">2,19</td>
+</tr>
+<tr>
+<td>U</td>
+<td style="text-align: right;">5,97</td>
+<td style="text-align: right;">6,00</td>
+<td style="text-align: right;">5,24</td>
+<td style="text-align: right;">6,78</td>
+<td style="text-align: right;">5,85</td>
+<td style="text-align: right;">4,78</td>
+<td style="text-align: right;">0,80</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">6,11</td>
+<td style="text-align: right;">6,50</td>
+<td style="text-align: right;">5,27</td>
+<td style="text-align: right;">7,02</td>
+<td style="text-align: right;">5,93</td>
+<td style="text-align: right;">11,69</td>
+<td style="text-align: right;">1,99</td>
+</tr>
+<tr>
+<td>R</td>
+<td style="text-align: right;">5,87</td>
+<td style="text-align: right;">6,00</td>
+<td style="text-align: right;">5,01</td>
+<td style="text-align: right;">6,74</td>
+<td style="text-align: right;">5,70</td>
+<td style="text-align: right;">8,54</td>
+<td style="text-align: right;">0,41</td>
+</tr>
+<tr>
+<td>G</td>
+<td style="text-align: right;">6,16</td>
+<td style="text-align: right;">6,00</td>
+<td style="text-align: right;">5,41</td>
+<td style="text-align: right;">6,93</td>
+<td style="text-align: right;">6,02</td>
+<td style="text-align: right;">6,55</td>
+<td style="text-align: right;">0,60</td>
+</tr>
+</tbody>
+</table></div>
+<p>El suelo y el techo de cada carta son escenarios editoriales, no intervalos estadísticos. En las dos últimas columnas se cuentan apariciones esperadas, no cartas garantizadas. Una mesa de ocho comparte toda esta oferta.</p>
+<h2>Qué suele faltar</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Color</th>
+<th style="text-align: right;">Cuerpo ≤3</th>
+<th style="text-align: right;">Respuesta</th>
+<th style="text-align: right;">Resp. ≤3</th>
+<th style="text-align: right;">Tempo</th>
+<th style="text-align: right;">Evasión</th>
+<th style="text-align: right;">Recursos</th>
+<th style="text-align: right;">Acelera</th>
+<th style="text-align: right;">Fija</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W</td>
+<td style="text-align: right;">20,64</td>
+<td style="text-align: right;">10,31</td>
+<td style="text-align: right;">7,74</td>
+<td style="text-align: right;">2,79</td>
+<td style="text-align: right;">10,51</td>
+<td style="text-align: right;">5,75</td>
+<td style="text-align: right;">0,40</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr>
+<td>U</td>
+<td style="text-align: right;">12,10</td>
+<td style="text-align: right;">7,74</td>
+<td style="text-align: right;">5,75</td>
+<td style="text-align: right;">10,70</td>
+<td style="text-align: right;">11,12</td>
+<td style="text-align: right;">10,70</td>
+<td style="text-align: right;">0,99</td>
+<td style="text-align: right;">0,60</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">15,48</td>
+<td style="text-align: right;">15,26</td>
+<td style="text-align: right;">8,93</td>
+<td style="text-align: right;">0,40</td>
+<td style="text-align: right;">6,13</td>
+<td style="text-align: right;">15,88</td>
+<td style="text-align: right;">1,59</td>
+<td style="text-align: right;">0,20</td>
+</tr>
+<tr>
+<td>R</td>
+<td style="text-align: right;">12,90</td>
+<td style="text-align: right;">14,48</td>
+<td style="text-align: right;">9,32</td>
+<td style="text-align: right;">2,77</td>
+<td style="text-align: right;">3,97</td>
+<td style="text-align: right;">4,96</td>
+<td style="text-align: right;">2,38</td>
+<td style="text-align: right;">1,39</td>
+</tr>
+<tr>
+<td>G</td>
+<td style="text-align: right;">16,26</td>
+<td style="text-align: right;">6,55</td>
+<td style="text-align: right;">4,17</td>
+<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">0,99</td>
+<td style="text-align: right;">8,53</td>
+<td style="text-align: right;">9,52</td>
+<td style="text-align: right;">5,36</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cada columna agrupa jugables por función y puede solaparse con las demás. Recursos suma robo, motor o recuperación. Un cuerpo puede ser una carta que genere fichas de criatura. Respuesta incluye barridos y respuestas a permanentes o hechizos, incluso algunas condicionales. El rebote temporal y el giro suelen figurar en tempo. Fijar incluye Tesoros de un solo uso.</p>
+<ul>
+<li><strong>Blanco</strong>. Aprovecha la concentración de cuerpos baratos. Si faltan salidas, elige una criatura que ataque sobre el siguiente truco. Completa con verde para presencia o negro para intercambiar.</li>
+<li><strong>Azul</strong>. Saca partido de las entradas y del tempo. Si ya juegas trucos de devolver, prioriza amenazas de dos y tres que conviertan esos turnos en daño.</li>
+<li><strong>Negro</strong>. El removal amplio es una buena primera elección. Que llegue tarde una carta de sacrificio no implica que también vayan a pasar las respuestas. No dejes que el quinto removal desplace al primer bloqueador.</li>
+<li><strong>Rojo</strong>. Daño barato y remate para ayudar a un primer color con criaturas. No te quedes atrapado en cartas contra no básicas. El daño repartido gana valor si ves fichas.</li>
+<li><strong>Verde</strong>. Permite saltar a costes grandes y absorber un splash. Paga antes por una respuesta que por otro 5/5 cuando no puedas quitarte un volador.</li>
+</ul>
+<h2>Si los vecinos quieren lo mismo</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Color</th>
+<th style="text-align: right;">Base viable</th>
+<th style="text-align: right;">En disputa</th>
+<th style="text-align: right;">Calidad base</th>
+<th style="text-align: right;">En disputa</th>
+<th style="text-align: right;">Mono viable</th>
+<th style="text-align: right;">Mono jugables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W</td>
+<td style="text-align: right;">92,5 %</td>
+<td style="text-align: right;">88,7 %</td>
+<td style="text-align: right;">7,08</td>
+<td style="text-align: right;">6,96</td>
+<td style="text-align: right;">76,8 %</td>
+<td style="text-align: right;">26,0</td>
+</tr>
+<tr>
+<td>U</td>
+<td style="text-align: right;">74,0 %</td>
+<td style="text-align: right;">73,5 %</td>
+<td style="text-align: right;">7,06</td>
+<td style="text-align: right;">6,93</td>
+<td style="text-align: right;">43,8 %</td>
+<td style="text-align: right;">28,1</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">81,7 %</td>
+<td style="text-align: right;">82,6 %</td>
+<td style="text-align: right;">7,09</td>
+<td style="text-align: right;">6,96</td>
+<td style="text-align: right;">44,1 %</td>
+<td style="text-align: right;">24,0</td>
+</tr>
+<tr>
+<td>R</td>
+<td style="text-align: right;">81,4 %</td>
+<td style="text-align: right;">78,6 %</td>
+<td style="text-align: right;">7,05</td>
+<td style="text-align: right;">6,90</td>
+<td style="text-align: right;">56,5 %</td>
+<td style="text-align: right;">25,4</td>
+</tr>
+<tr>
+<td>G</td>
+<td style="text-align: right;">89,6 %</td>
+<td style="text-align: right;">86,6 %</td>
+<td style="text-align: right;">7,05</td>
+<td style="text-align: right;">6,94</td>
+<td style="text-align: right;">67,8 %</td>
+<td style="text-align: right;">26,9</td>
+</tr>
+</tbody>
+</table></div>
+<p>La prueba de disputa da una preferencia inicial muy fuerte por el mismo color a tres asientos rivales. Pueden pivotar. Una estructura completa puede conservarse a costa de jugar cartas peores. Mira las dos columnas de calidad antes de concluir que aguanta igual.</p>
+<h2>Sensibilidad</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Color</th>
+<th style="text-align: right;">Central</th>
+<th style="text-align: right;">Otra colación</th>
+<th style="text-align: right;">P10 carta</th>
+<th style="text-align: right;">P90 carta</th>
+<th style="text-align: right;">Iniciales ≥8</th>
+<th style="text-align: right;">Apoyos ≥7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W</td>
+<td style="text-align: right;">6,28</td>
+<td style="text-align: right;">6,28</td>
+<td style="text-align: right;">4,50</td>
+<td style="text-align: right;">8,00</td>
+<td style="text-align: right;">8,34</td>
+<td style="text-align: right;">14,29</td>
+</tr>
+<tr>
+<td>U</td>
+<td style="text-align: right;">5,97</td>
+<td style="text-align: right;">5,97</td>
+<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">7,50</td>
+<td style="text-align: right;">3,59</td>
+<td style="text-align: right;">13,09</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">6,11</td>
+<td style="text-align: right;">6,11</td>
+<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">8,00</td>
+<td style="text-align: right;">9,93</td>
+<td style="text-align: right;">13,69</td>
+</tr>
+<tr>
+<td>R</td>
+<td style="text-align: right;">5,87</td>
+<td style="text-align: right;">5,87</td>
+<td style="text-align: right;">4,00</td>
+<td style="text-align: right;">8,00</td>
+<td style="text-align: right;">7,15</td>
+<td style="text-align: right;">13,10</td>
+</tr>
+<tr>
+<td>G</td>
+<td style="text-align: right;">6,16</td>
+<td style="text-align: right;">6,17</td>
+<td style="text-align: right;">4,50</td>
+<td style="text-align: right;">8,00</td>
+<td style="text-align: right;">5,36</td>
+<td style="text-align: right;">13,89</td>
+</tr>
+</tbody>
+</table></div>
+<p>Aquí P10 y P90 son de cartas, no de mazos. El cambio de colación afecta a unas pocas posiciones. En cambio, desplazar en ±0,25 el criterio de un evaluador para un color puede alterar el liderazgo. La prueba se puede repetir sumando o restando ese valor a la media de la fila. El estudio de estructura da una comparación independiente de esos cortes de calidad.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Color final</th>
+<th style="text-align: right;">Pools</th>
+<th style="text-align: right;">P10 mazo</th>
+<th style="text-align: right;">P90 mazo</th>
+<th style="text-align: right;">Flexible</th>
+<th style="text-align: right;">Central</th>
+<th style="text-align: right;">Exigente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W</td>
+<td style="text-align: right;">7379</td>
+<td style="text-align: right;">6,80</td>
+<td style="text-align: right;">7,41</td>
+<td style="text-align: right;">97,4 %</td>
+<td style="text-align: right;">90,8 %</td>
+<td style="text-align: right;">67,3 %</td>
+</tr>
+<tr>
+<td>U</td>
+<td style="text-align: right;">5728</td>
+<td style="text-align: right;">6,83</td>
+<td style="text-align: right;">7,37</td>
+<td style="text-align: right;">94,5 %</td>
+<td style="text-align: right;">79,9 %</td>
+<td style="text-align: right;">46,1 %</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">7232</td>
+<td style="text-align: right;">6,80</td>
+<td style="text-align: right;">7,41</td>
+<td style="text-align: right;">96,3 %</td>
+<td style="text-align: right;">85,8 %</td>
+<td style="text-align: right;">57,4 %</td>
+</tr>
+<tr>
+<td>R</td>
+<td style="text-align: right;">6159</td>
+<td style="text-align: right;">6,78</td>
+<td style="text-align: right;">7,41</td>
+<td style="text-align: right;">95,6 %</td>
+<td style="text-align: right;">83,6 %</td>
+<td style="text-align: right;">55,0 %</td>
+</tr>
+<tr>
+<td>G</td>
+<td style="text-align: right;">6270</td>
+<td style="text-align: right;">6,80</td>
+<td style="text-align: right;">7,39</td>
+<td style="text-align: right;">96,3 %</td>
+<td style="text-align: right;">89,6 %</td>
+<td style="text-align: right;">64,7 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cada pool abierto aparece en los dos colores de su pareja final. Las tres definiciones de estructura se detallan en la simulación. Cambiar el número mínimo de cuerpos perjudica más a las estrategias que funcionan con pocos atacantes.</p></section><section id="parejas"><h2>Diez parejas y cuándo cambiar</h2>
+<p>Cada pareja tiene varios caminos. Usa las cartas de ejemplo por su función. En este producto es difícil reunir una lista de nombres concreta. Las cifras de construcción que siguen son umbrales prácticos propuestos para 40 cartas. No son resultados medidos de partidas.</p>
+<h2>Cómo leer el primer sobre</h2>
+<ul>
+<li><strong>Picks 1 a 4.</strong> Prioriza una carta que pueda ganar sola, una respuesta barata o un cuerpo que ya te devuelva una carta. Si dos opciones son parejas, prefiere la que puedas jugar en más mazos.</li>
+<li><strong>Picks 5 a 8.</strong> Busca dos indicios independientes, como una respuesta y después una criatura buena del mismo color en sobres distintos. Una rara de tres colores tardía dice poco sobre qué color está libre. Si el primer sobre iba cargado de un mismo tipo de carta, el resto de esa familia puede llegar tarde por simple abundancia.</li>
+<li><strong>Al cerrar el primer sobre.</strong> Ordena las cartas que sí jugarías por coste. Si tienes cinco cartas sólidas de un color y solo una segunda carta de apoyo, mantén abierto ese segundo color. Al cambiar el sentido del pase, recibirás primero de otro vecino.</li>
+<li><strong>A mitad del segundo.</strong> Comprueba si tienes maneras de intervenir antes del cuarto turno y de ganar cuando el suelo se bloquee. Cambiar cuatro cartas mediocres suele doler menos que perseguir una segunda bomba sin fuentes para lanzarla.</li>
+<li><strong>Tercer sobre.</strong> Resuelve los huecos concretos. Ante una cuarta amenaza de seis y un primer coste dos aceptable, el mazo lento suele necesitar más el coste dos. Si juegas mejor una partida larga, busca estabilizarla primero.</li>
+</ul>
+<p>Como punto de partida, prueba 17 tierras, 14 a 17 criaturas o cartas que creen cuerpos, seis a ocho jugadas de coste uno a tres que afecten a la mesa y tres o más formas de neutralizar amenazas. Las categorías se solapan. Un mazo de hechizos puede bajar el número de criaturas si produce bloqueadores, y uno agresivo necesita más jugadas de coste dos. Los repartos precisos están en el estudio de maná.</p>
+<h2>WU · Blanco y azul</h2>
+<p><strong>Gana por el aire.</strong> Bloquea el suelo con poco maná y deja que dos voladores dicten la carrera. Conserva el exilio blanco para lo que ni un rebote ni un turno girado puedan resolver. Primero busca <strong>Inspiring Overseer</strong>, <strong>Frost Trickster</strong> o <strong>Journey to Nowhere</strong>. Después añade selección y protección.</p>
+<p><strong>Entra</strong> si recibes cuerpos baratos y una segunda amenaza aérea a mitad de sobre. <strong>Flickerwisp</strong> es mejor cuando ya puedes repetir entradas. <strong>Man-o'-War</strong> puede recuperar una criatura propia o apartar la suya. Recuerda que devolver un cuerpo con un disparo potente al rival puede ayudarle.</p>
+<p><strong>Sal o cambia el plan</strong> si solo recibes trucos de parpadeo sin objetivos. Con menos de cuatro entradas valiosas no dediques dos espacios a repetirlas. Mantén el aire y juega a ganar tiempo con <strong>Referee Squad</strong>. Si falta defensa y aparece eliminación negra, conserva las voladoras y cambia el color más débil.</p>
+<h2>WB · Blanco y negro</h2>
+<p><strong>Convierte cada intercambio en otra amenaza.</strong> El blanco aporta cuerpos múltiples, el negro puede gastarlos por cartas o eliminación. Ante una elección ajustada prioriza <strong>Orzhov Enforcer</strong>, <strong>Ministrant of Obligation</strong> y una respuesta para criaturas grandes. Los primeros intercambios dejan voladoras que atacan sin exponerte.</p>
+<p><strong>Entra</strong> con tres o más cartas que dejen material adicional y alguna recompensa, como <strong>Bastion of Remembrance</strong> o <strong>Falkenrath Noble</strong>. Con <strong>Deadly Dispute</strong>, esperar a un intento de eliminación puede anular la jugada rival y dejarte dos cartas y un Tesoro.</p>
+<p><strong>Sal del sacrificio</strong> cuando tengas varios costes de sacrificar y ninguna pieza reemplazable. <strong>Phyrexian Missionary</strong> con estímulo y <strong>Custodi Squire</strong> convierten un plan de desgaste normal en una forma fiable de recuperar recursos. Las ganancias de vidas sueltas sirven para correr, pero no justifican por sí solas jugar cartas que solo ganan vidas.</p>
+<h2>WR · Blanco y rojo</h2>
+<p><strong>Ataca ancho y despeja un bloqueo.</strong> Busca criaturas por dos, fichas y daño flexible. <strong>Ancestral Blade</strong> y <strong>Resolute Reinforcements</strong> permiten empezar a atacar sin vaciar la mano. <strong>Searing Spear</strong> mata un bloqueador o remata al rival. Si no hace falta usarla ahora, conserva esa segunda opción.</p>
+<p><strong>Entra</strong> si al final del primer sobre ya hay tres buenas jugadas para los dos primeros turnos y algún modo de pasar a través de una defensa. <strong>Pyreheart Wolf</strong> exige bloqueos dobles. <strong>Battle Screech</strong> pide blanco suficiente y premia tener otra criatura blanca enderezada.</p>
+<p><strong>Sal del plan agresivo</strong> si acumulas aumentos de equipo y no tienes quién ataque. Con abundante daño y pocos cuerpos baratos, prioriza criaturas que dejen material como <strong>Thopter Engineer</strong>. Si no hay forma de cerrar deprisa, cambia mejoras de combate por amenazas autónomas y vuelve a 17 tierras.</p>
+<h2>WG · Blanco y verde</h2>
+<p><strong>Desarrolla dos cuerpos antes de mejorar el equipo.</strong> Busca primero <strong>Jewel Thief</strong>, <strong>Master Splicer</strong>, <strong>Call of the Herd</strong> y respuestas blancas que funcionen incluso cuando no tengas criaturas. Reserva <strong>Ram Through</strong> para cuando puedas mantener un atacante de buena fuerza en mesa.</p>
+<p><strong>Entra</strong> con una curva de criaturas que siga funcionando sin encantamientos. <strong>Basri's Acolyte</strong> y <strong>Elite Scaleguard</strong> aportan contadores sin consumir un espacio de truco. Con <strong>Scurry Oak</strong>, una sola resolución que ponga varios contadores genera como máximo una Ardilla. Varios sucesos separados sí pueden generar varias.</p>
+<p><strong>Cambia a fichas</strong> si te faltan premios por contadores. Con dos o tres cuerpos ya presentes, <strong>Song of Freyalise</strong> ayuda a desplegar la mano y prepara el ataque del tercer capítulo. Si las cartas que te llegan solo mejoran una mesa ya ganadora, prefiere <strong>Ossification</strong> o un cuerpo barato.</p>
+<h2>UB · Azul y negro</h2>
+<p><strong>Sobrevive a los primeros ataques y cambia cartas a tu favor.</strong> Toma antes el bloqueador barato y el removal fiable que el tercer hechizo de robo. <strong>Cast Down</strong> puede fallar ante una leyenda. Reserva <strong>Hero's Downfall</strong> para amenazas que tus otras respuestas no alcanzan.</p>
+<p><strong>Entra</strong> si recibes interacción azul y negra en distintos sobres y ya dispones de un modo de cerrar. <strong>Waker of Waves</strong> filtra la mano por dos y puede dejar una criatura grande en el cementerio para <strong>Reanimate</strong>, con el coste de perder siete vidas. Si ya hay presión, busca un objetivo más barato o una vía de recuperación más lenta.</p>
+<p><strong>Sal del plan de biblioteca</strong> si solo tienes un efecto aislado de moler. <strong>Ruin Crab</strong> en el turno uno y en el ocho son cartas muy distintas. Sin redundancia, vuelve a voladores y cartas extra con <strong>Chemister's Insight</strong>. Si todo cuesta cuatro o más, toma <strong>Hard Evidence</strong> antes que otro robo caro.</p>
+<h2>UR · Azul y rojo</h2>
+<p><strong>Usa los hechizos para abrir ataques o fabricar la mesa.</strong> Las mejores primeras piezas también sirven fuera del arquetipo. <strong>Abrade</strong> resuelve criaturas pequeñas o artefactos, <strong>Blink of an Eye</strong> gana tiempo y <strong>Ardent Elementalist</strong> permite repetir una respuesta.</p>
+<p><strong>Entra en hechizos</strong> con una recompensa real y posibilidad de llegar a ocho o más instantáneos y conjuros útiles. <strong>Murmuring Mystic</strong> produce defensores y una vía de victoria. <strong>Storm-Kiln Artist</strong> también premia copias. <strong>Rootha, Mercurial Artist</strong> exige dos manás adicionales y devolverse a la mano para copiar un hechizo propio.</p>
+<p><strong>Cambia a tempo</strong> si tu recompensa aparece sola o los hechizos son todos caros. <strong>Battlewing Mystic</strong> y <strong>Eldrazi Skyspawner</strong> ponen presión sin exigir otra carta. Con solo daño y robo, la siguiente prioridad es una criatura. Un encantamiento o artefacto con habilidad de daño no dispara por sí mismo al Místico.</p>
+<h2>UG · Azul y verde</h2>
+<p><strong>Adelanta el primer cuerpo grande y protege la ventaja de tiempo.</strong> <strong>Wall of Roots</strong> compra turnos y acelera. <strong>Llanowar Visionary</strong> repone la carta y <strong>Frost Trickster</strong> abre paso sin consumir todo el turno. Una fuente verde en la mano inicial importa más que el tercer azul de una carta tardía.</p>
+<p><strong>Entra</strong> si hay aceleración de coste uno a tres y alguna buena jugada para gastar cinco o seis. <strong>Trygon Predator</strong> obliga al rival a respetar los ataques aéreos. <strong>Tireless Provisioner</strong> convierte las siguientes tierras en Tesoros para pagar costes exigentes o Comida para estabilizar.</p>
+<p><strong>Sal de la rampa</strong> si ya tienes tres remates pero ningún acelerador temprano. Reduce el techo de la curva y gana con criaturas eficientes más rebotes. Aparta <strong>Witness Protection</strong> o <strong>Kenrith's Transformation</strong> para una habilidad que no puedas dejar activa. <strong>Ice-Fang Coatl</strong> reemplaza la carta, pero necesita otros tres permanentes nevados para obtener toque mortal.</p>
+<h2>BR · Negro y rojo</h2>
+<p><strong>Intercambia barato, presiona y convierte restos en daño.</strong> La combinación tiene muchas formas de limpiar criaturas. El error fácil es tomar la séptima respuesta cuando faltan atacantes. <strong>Bloodtithe Harvester</strong> presiona y amenaza retirar una criatura. Gastar su ficha de Sangre reduce su habilidad de eliminación.</p>
+<p><strong>Entra en sacrificio</strong> con <strong>Shambling Ghast</strong>, <strong>Putrid Goblin</strong> u otros cuerpos que no te importe perder. <strong>Mayhem Devil</strong> ve también las tierras, las fichas de Sangre y los Tesoros sacrificados por ambos jugadores. <strong>Reckless Abandon</strong> es un conjuro y sacrifica como coste. No esperes a que el rival intente destruir tu criatura para lanzarlo.</p>
+<p><strong>Cambia a juego medio</strong> si no recibes piezas sacrificables. Conserva los dos por uno como <strong>Arc Lightning</strong> contra cuerpos pequeños y <strong>Grim Bounty</strong> frente a amenazas grandes. Si solo tienes daño directo, añade una respuesta negra a la criatura que sobrevivirá a tres daños.</p>
+<h2>BG · Negro y verde</h2>
+<p><strong>Gana el suelo y reutiliza las bajas.</strong> Empieza con criaturas que ya hagan algo al entrar o morir y eliminación que no exija luchar. <strong>Young Wolf</strong> compra dos intercambios pequeños. <strong>Morbid Opportunist</strong> roba por la muerte de otras criaturas una vez por turno, así que repartir sacrificios entre tu turno y el suyo tiene valor.</p>
+<p><strong>Entra</strong> con varias criaturas de buena calidad que quieras recuperar y una forma barata de hacerlo. <strong>Urborg Repossession</strong> con estímulo devuelve otra carta de permanente además de la criatura. <strong>Poison-Tip Archer</strong> bloquea voladoras y castiga las muertes de ambos lados.</p>
+<p><strong>Sal del cementerio</strong> si tienes tres efectos de recuperación y pocas criaturas. Vuelve al plan de criaturas grandes y eliminación. <strong>Tortured Existence</strong> intercambia una criatura de la mano por otra del cementerio, sin aumentar la cantidad de cartas. Un plan de desgaste aún necesita romper el empate mediante evasión, drenaje o arrollar.</p>
+<h2>RG · Rojo y verde</h2>
+<p><strong>Usa el maná temprano para adelantar una amenaza, no para acumular aceleradores.</strong> Una curva de <strong>Fyndhorn Elves</strong> a <strong>Jewel Thief</strong> crea presión y deja un Tesoro. <strong>Flame Slash</strong> limpia el camino. Con arrollar, <strong>Ram Through</strong> puede desviar el exceso al jugador que controla la criatura dañada.</p>
+<p><strong>Entra</strong> si hay criaturas grandes eficientes y daño barato. <strong>Trumpeting Herd</strong> aporta dos amenazas en turnos distintos. <strong>Overwhelming Encounter</strong> asegura al menos un aumento temporal y arrollar, pero exige una mesa previa.</p>
+<p><strong>Cambia a curva media</strong> si cada carta cara compite con otras dos y la aceleración no llega. Si tienes maná y falta un remate, <strong>Blaze</strong> convierte el exceso en daño. <strong>Bellowing Tanglewurm</strong> pierde fuerza frente a criaturas verdes o artefacto, así que revisa el plan tras ver el mazo rival.</p>
+<h2>Cuándo quedarte en mono</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Ventaja que merece el esfuerzo</th>
+<th>Motivo para añadir otro color</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blanco</td>
+<td><strong>Knight of Meadowgrain</strong> temprano y <strong>Spectral Procession</strong> por tres. Las criaturas blancas también facilitan la retrospectiva de <strong>Battle Screech</strong>.</td>
+<td>Tu mesa se llena pero te faltan respuestas o cartas en partidas largas.</td>
+</tr>
+<tr>
+<td>Azul</td>
+<td><strong>Merfolk Trickster</strong> en turno dos y margen para dejar abierto <strong>Dissipate</strong>.</td>
+<td>Los rebotes aplazan una bomba sin resolverla o no tienes quién bloquee.</td>
+</tr>
+<tr>
+<td>Negro</td>
+<td><strong>Dauthi Voidwalker</strong> temprano y suficiente negro para estimular <strong>Tourach, Dread Cantor</strong>.</td>
+<td>Solo tienes destrucción condicional y pocas criaturas que terminen la partida.</td>
+</tr>
+<tr>
+<td>Rojo</td>
+<td><strong>Goblin Chainwhirler</strong> y <strong>Searing Blaze</strong> recompensan muchas Montañas.</td>
+<td>Te superan las criaturas grandes y tienes varios hechizos sin presión que acompañarlos.</td>
+</tr>
+<tr>
+<td>Verde</td>
+<td><strong>Gigantosaurus</strong> es pagable y <strong>Bellowing Tanglewurm</strong> puede abrir paso a casi todo el equipo.</td>
+<td>Necesitas quitar un permanente sin luchar o tus atacantes quedan frenados por bloqueos repetidos.</td>
+</tr>
+</tbody>
+</table></div>
+<p>No veas una rara de coste exigente como una orden de ir a mono. Antes de cortar el segundo color cuenta cuántas de tus 23 cartas restantes estarías satisfecho de robar y cuántas solo entran por falta de alternativas.</p>
+<h2>Del splash al quinto color</h2>
+<p><strong>Una carta extraña a la base.</strong> Prioriza una bomba tardía o una respuesta que siga resolviendo problemas después del turno cinco, con un único símbolo nuevo y tres o cuatro accesos. En UG, <strong>Grist, the Hunger Tide</strong> necesita solo un negro. <strong>Liesa, Shroud of Dusk</strong> requiere dos blancos y uno negro, así que es más fácil salpicar negro desde blanco que blanco desde negro.</p>
+<p><strong>Tres colores reales.</strong> La mejor señal son las fuentes ya elegidas. <strong>Opulent Palace</strong>, <strong>Rampant Growth</strong> y <strong>Environmental Sciences</strong> ayudan a lanzar costes distintos. <strong>Alela, Artful Provocateur</strong> exige WUB y agradece artefactos y encantamientos. Si te faltan tanto los colores como las cartas que la disparan, renuncia a ella.</p>
+<p><strong>Cuatro o cinco.</strong> Elige un color inicial estable, a menudo verde. Busca fuentes reutilizables como <strong>Coalition Relic</strong>, <strong>City of Brass</strong> y <strong>Ornithopter of Paradise</strong>. Los Tesoros pagan una vez y las criaturas pueden morir. Si tu plan exige encontrar dos fuentes perfectas a la vez para lanzar la primera carta buena, corta un color. <strong>Garth One-Eye</strong> necesita los cinco a la vez y después sobrevivir para girarse. La base de maná importa más que el número de raras del montón.</p></section><section id="mana"><h2>Qué tierras jugar</h2>
+<p>Empieza con <strong>17 tierras y dos colores</strong>. Da la novena fuente al color que necesites antes, sobre todo si lleva dobles. Quita una tierra solo si tu curva termina pronto y ganarás un hechizo útil. Con varias cartas de seis o siete y pocas formas baratas de buscar o robar, prueba 18. Si el coste de tu mejor carta exige un tercer color, calcula qué pierde el resto del mazo antes de incluirla.</p>
+<h2>Cuántas tierras llegan a tiempo</h2>
+<p>La primera parte de la tabla cuenta las siete cartas iniciales de un mazo de 40. Para T3 a T6 ya tienes el hechizo en esa mano inicial y sales tú. Se pide haber visto al menos tantas tierras como el número de turno. Aquí todas son básicas, sin mulligan, robo adicional, aceleración ni reducción de costes.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Tierras</th>
+<th style="text-align: right;">0 o 1 iniciales</th>
+<th style="text-align: right;">2 a 4</th>
+<th style="text-align: right;">5 o más</th>
+<th style="text-align: right;">T3</th>
+<th style="text-align: right;">T4</th>
+<th style="text-align: right;">T5</th>
+<th style="text-align: right;">T6</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16</td>
+<td style="text-align: right;">13,4 %</td>
+<td style="text-align: right;">79,0 %</td>
+<td style="text-align: right;">7,6 %</td>
+<td style="text-align: right;">73,1 %</td>
+<td style="text-align: right;">55,4 %</td>
+<td style="text-align: right;">38,0 %</td>
+<td style="text-align: right;">23,7 %</td>
+</tr>
+<tr>
+<td>17</td>
+<td style="text-align: right;">10,5 %</td>
+<td style="text-align: right;">79,5 %</td>
+<td style="text-align: right;">10,0 %</td>
+<td style="text-align: right;">78,3 %</td>
+<td style="text-align: right;">62,3 %</td>
+<td style="text-align: right;">45,6 %</td>
+<td style="text-align: right;">30,5 %</td>
+</tr>
+<tr>
+<td>18</td>
+<td style="text-align: right;">8,1 %</td>
+<td style="text-align: right;">78,9 %</td>
+<td style="text-align: right;">13,0 %</td>
+<td style="text-align: right;">82,8 %</td>
+<td style="text-align: right;">68,8 %</td>
+<td style="text-align: right;">53,2 %</td>
+<td style="text-align: right;">38,0 %</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Diez parejas</h2>
+<p>El orden de básicas sigue el código de cada fila. <strong>W</strong> es blanco, <strong>U</strong> azul, <strong>B</strong> negro, <strong>R</strong> rojo y <strong>G</strong> verde. Para cada pareja se prueban todos los repartos de 17 tierras que usan los dos colores y se maximiza la media ponderada de pago en curva del conjunto de hechizos descrito al final. Para la columna con dual se vuelve a optimizar con 16 básicas y una sola tierra que produce ambos colores y entra girada. Los dos porcentajes miden el pago de la carta de ejemplo en su turno natural, no el promedio usado para optimizar.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Par</th>
+<th>Básicas</th>
+<th>Objetivo</th>
+<th style="text-align: right;">Pago</th>
+<th>Básicas + dual</th>
+<th style="text-align: right;">Pago</th>
+<th>Decisión</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WU</td>
+<td>8/9</td>
+<td>Wall of Denial, T3</td>
+<td style="text-align: right;">69,5 %</td>
+<td>8/8 + Skybridge Towers</td>
+<td style="text-align: right;">70,7 %</td>
+<td>Adelanta blanco si pesan los dobles de tus exilios.</td>
+</tr>
+<tr>
+<td>WB</td>
+<td>9/8</td>
+<td>Vindicate, T3</td>
+<td style="text-align: right;">69,5 %</td>
+<td>8/8 + Sunlit Marsh</td>
+<td style="text-align: right;">70,7 %</td>
+<td>Equilibra para Vindicate y retrasa el segundo negro de Murderous Rider.</td>
+</tr>
+<tr>
+<td>WR</td>
+<td>9/8</td>
+<td>Skyknight Vanguard, T2</td>
+<td style="text-align: right;">70,8 %</td>
+<td>8/8 + Rustvale Bridge</td>
+<td style="text-align: right;">73,2 %</td>
+<td>Si pretendes atacar en turno dos no acumules tierras giradas.</td>
+</tr>
+<tr>
+<td>WG</td>
+<td>9/8</td>
+<td>Dromoka's Command, T2</td>
+<td style="text-align: right;">70,8 %</td>
+<td>8/8 + Elfhame Palace</td>
+<td style="text-align: right;">73,2 %</td>
+<td>Un Bosque inicial gana valor con aceleradores verdes.</td>
+</tr>
+<tr>
+<td>UB</td>
+<td>9/8</td>
+<td>Hostage Taker, T4</td>
+<td style="text-align: right;">59,2 %</td>
+<td>8/8 + Frost Marsh</td>
+<td style="text-align: right;">59,3 %</td>
+<td>Doble azul para counters compite con dobles negros baratos.</td>
+</tr>
+<tr>
+<td>UR</td>
+<td>9/8</td>
+<td>Expressive Iteration, T2</td>
+<td style="text-align: right;">70,8 %</td>
+<td>8/8 + Mystic Monastery</td>
+<td style="text-align: right;">73,2 %</td>
+<td>Mejor en turno tres si puedes jugar la tierra exiliada.</td>
+</tr>
+<tr>
+<td>UG</td>
+<td>9/8</td>
+<td>Trygon Predator, T3</td>
+<td style="text-align: right;">69,5 %</td>
+<td>8/8 + Rimewood Falls</td>
+<td style="text-align: right;">70,7 %</td>
+<td>Asegura verde antes de contar la aceleración.</td>
+</tr>
+<tr>
+<td>BR</td>
+<td>9/8</td>
+<td>Bloodtithe Harvester, T2</td>
+<td style="text-align: right;">70,8 %</td>
+<td>8/8 + Urborg Volcano</td>
+<td style="text-align: right;">73,2 %</td>
+<td>Si buscas BR en turno dos evita un tercer color temprano.</td>
+</tr>
+<tr>
+<td>BG</td>
+<td>9/8</td>
+<td>Grist, the Hunger Tide, T3</td>
+<td style="text-align: right;">69,5 %</td>
+<td>8/8 + Opulent Palace</td>
+<td style="text-align: right;">70,7 %</td>
+<td>Con hechizos de búsqueda, prioriza el verde de salida.</td>
+</tr>
+<tr>
+<td>RG</td>
+<td>9/8</td>
+<td>Klothys, God of Destiny, T3</td>
+<td style="text-align: right;">69,5 %</td>
+<td>8/8 + Savage Lands</td>
+<td style="text-align: right;">70,7 %</td>
+<td>Decide si de verdad puedes pagar RRR o GG antes de añadir otro color.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las duales no siempre llegan a tiempo. Si la robas en el propio turno en que necesitas todo el maná, sigue girada. Con <strong>Cryptic Spires</strong>, decide los dos colores al construir. Con <strong>Shimmerdrift Vale</strong>, la elección se hace una vez al entrar. Con <strong>Izzet Boilerworks</strong>, devolver una tierra es parte del coste de tempo y una mano con esa tierra como única fuente es un riesgo distinto.</p>
+<h2>¿Cuánto vale quedarse en un color?</h2>
+<p>Con 17 básicas del color elegido, el único problema de estos costes impresos es llegar a la cantidad total. La alternativa de nueve fuentes deja ocho básicas de otro color y muestra cuánto cuesta el segundo color si mantienes las exigencias de mono.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Carta</th>
+<th style="text-align: right;">Turno</th>
+<th style="text-align: right;">17 fuentes</th>
+<th style="text-align: right;">9 fuentes</th>
+<th style="text-align: right;">11 fuentes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W</td>
+<td>Banisher Priest</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">78,3 %</td>
+<td style="text-align: right;">56,3 %</td>
+<td style="text-align: right;">67,1 %</td>
+</tr>
+<tr>
+<td>U</td>
+<td>Cryptic Command</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">62,3 %</td>
+<td style="text-align: right;">30,8 %</td>
+<td style="text-align: right;">44,1 %</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Dauthi Voidwalker</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">90,6 %</td>
+<td style="text-align: right;">52,0 %</td>
+<td style="text-align: right;">65,4 %</td>
+</tr>
+<tr>
+<td>R</td>
+<td>Goblin Chainwhirler</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">78,3 %</td>
+<td style="text-align: right;">26,0 %</td>
+<td style="text-align: right;">40,1 %</td>
+</tr>
+<tr>
+<td>G</td>
+<td>Gigantosaurus</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">45,6 %</td>
+<td style="text-align: right;">3,2 %</td>
+<td style="text-align: right;">8,8 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hazlo solo si alcanzas los cuerpos y respuestas sin meter relleno. Si llevas una mano con dos dobles tempranos en colores distintos, prueba a cortar el peor doble antes de mover una décima tierra de un lado al otro. Un coste híbrido cambia el cálculo. <strong>Unmake</strong> acepta cualquier combinación de blanco y negro. <strong>Spectral Procession</strong> puede costar tres con tres blancos o cuatro con dos blancos. <strong>Porcelain Legionnaire</strong> permite pagar vidas. No cuentes un símbolo de habilidad opcional como obligatorio para lanzar el cuerpo.</p>
+<h2>Salpicar sin desmontar la curva</h2>
+<p>Ejemplo con <strong>Grist, the Hunger Tide</strong> en una base verde y azul. Compara los Bosques, Islas y Pantanos indicados. Se evalúa pagar 1G en turno dos, 1UU en turno tres y 1BG para Grist ya en turno cinco o siete. Una tierra flexible en esta tabla es Opulent Palace y entra girada. Si el tercer color requiere dos símbolos o debe estar disponible en turno dos, trátalo como otro color principal.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Bosques / Islas / Pantanos</th>
+<th>Extra</th>
+<th style="text-align: right;">1G T2</th>
+<th style="text-align: right;">1UU T3</th>
+<th style="text-align: right;">Grist T5</th>
+<th style="text-align: right;">Grist T7</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9/8/0</td>
+<td>Ninguna</td>
+<td style="text-align: right;">82,4 %</td>
+<td style="text-align: right;">49,6 %</td>
+<td style="text-align: right;">0,0 %</td>
+<td style="text-align: right;">0,0 %</td>
+</tr>
+<tr>
+<td>9/7/1</td>
+<td>Ninguna</td>
+<td style="text-align: right;">82,4 %</td>
+<td style="text-align: right;">42,1 %</td>
+<td style="text-align: right;">23,6 %</td>
+<td style="text-align: right;">29,7 %</td>
+</tr>
+<tr>
+<td>8/7/2</td>
+<td>Ninguna</td>
+<td style="text-align: right;">79,0 %</td>
+<td style="text-align: right;">42,1 %</td>
+<td style="text-align: right;">40,6 %</td>
+<td style="text-align: right;">50,1 %</td>
+</tr>
+<tr>
+<td>8/6/3</td>
+<td>Ninguna</td>
+<td style="text-align: right;">79,0 %</td>
+<td style="text-align: right;">34,0 %</td>
+<td style="text-align: right;">53,9 %</td>
+<td style="text-align: right;">64,8 %</td>
+</tr>
+<tr>
+<td>8/7/1</td>
+<td>Palace</td>
+<td style="text-align: right;">81,7 %</td>
+<td style="text-align: right;">48,5 %</td>
+<td style="text-align: right;">39,4 %</td>
+<td style="text-align: right;">48,8 %</td>
+</tr>
+<tr>
+<td>8/6/2</td>
+<td>Palace</td>
+<td style="text-align: right;">81,7 %</td>
+<td style="text-align: right;">41,0 %</td>
+<td style="text-align: right;">53,5 %</td>
+<td style="text-align: right;">64,3 %</td>
+</tr>
+<tr>
+<td>8/7/2</td>
+<td>Palace</td>
+<td style="text-align: right;">82,9 %</td>
+<td style="text-align: right;">49,5 %</td>
+<td style="text-align: right;">54,0 %</td>
+<td style="text-align: right;">64,5 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Busca tres o cuatro accesos para una carta tardía que decida la partida. Un Pantano más <strong>Rampant Growth</strong> y <strong>Sakura-Tribe Elder</strong> da tres vías si ya puedes pagar verde. Si robas el Pantano, los buscadores dejan de ser copias adicionales de esa fuente. Valora <strong>Terramorphic Expanse</strong>, <strong>Ash Barrens</strong>, <strong>Environmental Sciences</strong> y <strong>Skittering Surveyor</strong> por ayudar sin pedir primero verde. Una ficha de Tesoro paga una vez. No cuentes <strong>An Offer You Can't Refuse</strong> como fuente propia si contrarrestas algo rival.</p>
+<h2>Tres, cuatro o cinco colores</h2>
+<p>Se optimiza de nuevo el reparto de 18 tierras para todos los costes compatibles del catálogo. La versión con dos tierras flexibles supone fuentes perfectas, enderezadas y de cualquier color, como City of Brass y Gemstone Mine en su primer uso. Es una comparación favorable que omite vidas, agotamiento y el coste de conseguir ambas en draft. Los repartos son para el conjunto de costes, no para maximizar solo la bomba de ejemplo. En cuatro colores prueba dos parejas, aquí Grist y Showdown of the Skalds, pues no necesitas un hechizo de cuatro símbolos diferentes para atascar la base.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Colores</th>
+<th>Básicas</th>
+<th style="text-align: right;">Flexibles</th>
+<th style="text-align: right;">Costes en curva, media</th>
+<th>Objetivo</th>
+<th style="text-align: right;">En curva</th>
+<th style="text-align: right;">Dos turnos después</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WRG</td>
+<td>6/6/6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">58,2 %</td>
+<td>Ghired, Conclave Exile, T5</td>
+<td style="text-align: right;">42,5 %</td>
+<td style="text-align: right;">64,1 %</td>
+</tr>
+<tr>
+<td>WRG</td>
+<td>6/5/5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">64,6 %</td>
+<td>Ghired, Conclave Exile, T5</td>
+<td style="text-align: right;">48,0 %</td>
+<td style="text-align: right;">70,7 %</td>
+</tr>
+<tr>
+<td>WUB</td>
+<td>6/6/6</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">57,5 %</td>
+<td>Alela, Artful Provocateur, T4</td>
+<td style="text-align: right;">46,4 %</td>
+<td style="text-align: right;">65,0 %</td>
+</tr>
+<tr>
+<td>WUB</td>
+<td>5/6/5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">64,0 %</td>
+<td>Alela, Artful Provocateur, T4</td>
+<td style="text-align: right;">55,7 %</td>
+<td style="text-align: right;">74,9 %</td>
+</tr>
+<tr>
+<td>WBRG</td>
+<td>5/4/4/5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">47,7 %</td>
+<td>Grist, the Hunger Tide, T3</td>
+<td style="text-align: right;">40,0 %</td>
+<td style="text-align: right;">54,6 %</td>
+</tr>
+<tr>
+<td>WBRG</td>
+<td>4/4/4/4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">57,5 %</td>
+<td>Grist, the Hunger Tide, T3</td>
+<td style="text-align: right;">53,9 %</td>
+<td style="text-align: right;">69,8 %</td>
+</tr>
+<tr>
+<td>WBRG</td>
+<td>5/4/4/5</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">47,7 %</td>
+<td>Showdown of the Skalds, T4</td>
+<td style="text-align: right;">41,2 %</td>
+<td style="text-align: right;">57,9 %</td>
+</tr>
+<tr>
+<td>WBRG</td>
+<td>4/4/4/4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">57,5 %</td>
+<td>Showdown of the Skalds, T4</td>
+<td style="text-align: right;">52,8 %</td>
+<td style="text-align: right;">71,4 %</td>
+</tr>
+<tr>
+<td>WUBRG</td>
+<td>4/4/3/3/4</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">40,3 %</td>
+<td>Garth One-Eye, T5</td>
+<td style="text-align: right;">8,7 %</td>
+<td style="text-align: right;">18,0 %</td>
+</tr>
+<tr>
+<td>WUBRG</td>
+<td>3/4/3/3/3</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">52,3 %</td>
+<td>Garth One-Eye, T5</td>
+<td style="text-align: right;">19,4 %</td>
+<td style="text-align: right;">35,6 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>En tres colores, prioriza un núcleo que funcione con dos. Si al cerrar el segundo sobre solo tienes una tierra multicolor y dos costes dobles tempranos, deja el tercero para una carta tardía o abandónalo. En cuatro o cinco, exige varias fuentes que resuelvan más de un color, una curva inicial sencilla y recompensas claras. Si no llegan los buscadores o las tierras correctas, vuelve a dos colores y un splash. No basta con haber visto una rara de cada color.</p>
+<h2>Trampas concretas de MB2</h2>
+<ul>
+<li><strong>Command Tower y Arcane Signet</strong> no generan maná en este draft sin comandante. <a href="https://mtg.wtf/card/msc/192/Arcane-Signet">Aclaración de Arcane Signet</a>. <strong>Sol Ring</strong> acelera solo la parte genérica o incolora. <strong>Reflecting Pool</strong> y <strong>Star Compass</strong> no dan por sí solos el primer color ausente. El segundo solo mira las básicas que ya controlas.</li>
+<li><strong>Crystal Grotto</strong> y <strong>Painted Bluffs</strong> filtran gastando un maná y girándose. No pagues mentalmente dos símbolos distintos con la misma tierra. <strong>Tainted Wood</strong> exige un Pantano para dar color. <strong>Coalition Relic</strong> puede aportar dos colores si la cargaste antes. Un acelerador criatura necesita sobrevivir y poder girarse.</li>
+<li><strong>Mountain Valley</strong> busca una Montaña o un Bosque, incluidos Rimewood Falls y Fetching Garden por sus tipos. Esta última solo entra girada si se juega desde la mano. <strong>Wrenn and One</strong> consume tu jugada de tierra y necesita el +1 para dar verde. <strong>Forsaken Crossroads</strong> permite enderezarla en lugar de adivinar si no empezaste la partida. <a href="https://magic.wizards.com/en/news/feature/mystery-booster-2-release-notes">Notas de MB2</a>.</li>
+<li>Las cinco básicas ordinarias se añaden al construir. Las nevadas y Snow-Covered Wastes necesitan un pick. Cuenta las fuentes nevadas reales antes de atribuir a Ice-Fang Coatl el toque mortal. <a href="https://magic.wizards.com/en/formats/booster-draft">Booster Draft</a> y <a href="https://wpn.wizards.com/en/rules-documents">reglas de torneo, sección 7</a>.</li>
+</ul>
+<h2>Alcance del cálculo</h2>
+<p>En 40 cartas con el hechizo ya en la mano inicial se examinan 5 + turno cartas adicionales al salir o 6 + turno al robar primero, sin reemplazo entre las otras 39. La probabilidad suma las combinaciones con suficiente maná total y suficientes fuentes distintas para pagar simultáneamente los símbolos. Cada tierra flexible cubre como máximo un símbolo pendiente. Con una flexible girada se excluye su aportación si apareció en el último robo de ese turno. Se supone que has ordenado las tierras para una sola jugada objetivo. Cada porcentaje se calcula por separado y no implica poder cumplir toda la secuencia.</p>
+<p>Para optimizar se usa el coste frontal impreso de las cartas no tierra compatibles del catálogo hasta seis manás que tengan al menos un símbolo de color y solo símbolos enteros o de color simple. Se excluyen costes variables, híbridos, pirexianos y alternativos. No se descuentan habilidades de reducción ni se pondera por nota o precio. Cada coste pesa la suma de las probabilidades de aparición por sobre de esas impresiones. Se exige al menos una básica por color. El criterio favorece pagar el hechizo en su turno de coste nominal y no predice la calidad de tu mazo. La selección real de 23 o 22 hechizos puede cambiar el óptimo.</p>
+<p>Se incluyen <strong>bases_mana.csv</strong> con todos los subconjuntos de colores y alternativas, <strong>fuentes_mana.csv</strong> con los pagos aislados al salir o robar y <strong>curva_mana.csv</strong> con la distribución inicial. En los CSV, las probabilidades van de cero a uno. Para repetirlo, ejecuta <code>python mana/mana.py cards.json</code> desde la carpeta que contiene el catálogo.</p></section><section id="planes"><h2>Qué merece la pena perseguir en MB2</h2>
+<p><strong>Empieza por cartas cuyos compañeros sean fáciles de sustituir.</strong> En los 16.384 drafts abiertos simulados, el 78,2 % de los pools que terminan en WR reúnen siete jugadas tempranas y tres respuestas baratas. En WU aparecen cuatro voladores y tres respuestas en el 50,9 %, frente al 7,0 % con cuatro entradas aprovechables y una forma de reutilizarlas. Puedes sumar la segunda línea al mismo mazo si aparecen los apoyos.</p>
+<p><strong>Esperar una carta concreta es caro.</strong> En BR el paquete de Trasgos aparece en el 21,5 % de los pools de esa pareja. En WU la frecuencia de Fragmentados es &lt;0,1 %. Si ya tienes un motor tribal, exige que el siguiente cuerpo también sirva cuando no robes el motor. En BG el automolido y la recuperación compiten con mejores respuestas por los huecos. No necesitas llenar el cementerio para jugar Graveshifter después de un intercambio.</p>
+<h2>Cómo leer las cifras</h2>
+<ul>
+<li>A son apoyos, B son recompensas o la segunda mitad de la estructura. El mínimo 4 + 1 pide cuatro cartas de A y una de B. Los conjuntos se excluyen entre sí dentro de cada fila para impedir que una sola carta cuente dos veces. Una misma carta puede apoyar varios planes diferentes.</li>
+<li>Mesa mide la probabilidad teórica de que las 24 aperturas juntas proporcionen el mínimo. Pool mide la frecuencia con que <strong>un asiento</strong> logra ese mínimo entre sus 45 elecciones, condicionado a que el simulador seleccione esa pareja al final. No presupone que todas entren en las 23 cartas finales, ni que todas estén a la vez en mano. Los rivales y decisiones son los del modelo abierto del estudio. Los resultados no comparan victorias ni miden lo que pasaría al forzar cada estrategia.</li>
+<li>El rango de sensibilidad cambia el mínimo A en una carta, de exigir una más a pedir una menos. El mínimo B permanece fijo. Una caída brusca al subir el listón aconseja evitar cartas que dependan de mucha densidad. Los planes usan mínimos distintos, por lo que su frecuencia no es una clasificación de potencia.</li>
+<li>La selección combina costes, texto, roles y listas manuales. Un filtro puede incluir una respuesta de alcance estrecho o una carta con una condición adicional. Comprueba los textos antes de quedarte una mano o cortar una criatura. Las categorías cuentan <strong>cartas</strong>, no la cantidad de fichas o de disparos.</li>
+<li>El techo describe la fuerza del plan ya montado. La dificultad refleja lo costoso de reunir piezas o secuenciarlo. Son juicios de juego. El CSV separa el número de pools por pareja, los éxitos observados, la tasa conjunta sobre todos los drafts y el error estándar binomial aproximado en puntos porcentuales. Ningún cero observado demuestra imposibilidad.</li>
+</ul>
+<h2>Planes por pareja</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Par</th>
+<th style="text-align: right;">A + B</th>
+<th style="text-align: right;">Mesa</th>
+<th style="text-align: right;">Pool</th>
+<th style="text-align: right;">Más a menos exigente</th>
+<th>Techo / dificultad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presión de curva</td>
+<td>WR</td>
+<td style="text-align: right;">7 + 3</td>
+<td style="text-align: right;">100,0 %</td>
+<td style="text-align: right;">78,2 %</td>
+<td style="text-align: right;">69,3 % a 83,3 %</td>
+<td>Alto / Baja</td>
+</tr>
+<tr>
+<td>Carrera aérea</td>
+<td>WU</td>
+<td style="text-align: right;">4 + 3</td>
+<td style="text-align: right;">99,9 %</td>
+<td style="text-align: right;">50,9 %</td>
+<td style="text-align: right;">30,0 % a 70,8 %</td>
+<td>Alto / Baja</td>
+</tr>
+<tr>
+<td>Hechizos baratos</td>
+<td>UR</td>
+<td style="text-align: right;">6 + 1</td>
+<td style="text-align: right;">91,0 %</td>
+<td style="text-align: right;">46,8 %</td>
+<td style="text-align: right;">39,0 % a 51,4 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Control con recarga</td>
+<td>UB</td>
+<td style="text-align: right;">5 + 3</td>
+<td style="text-align: right;">100,0 %</td>
+<td style="text-align: right;">45,6 %</td>
+<td style="text-align: right;">33,1 % a 55,6 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Enjambre</td>
+<td>WR</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">94,0 %</td>
+<td style="text-align: right;">38,7 %</td>
+<td style="text-align: right;">25,3 % a 50,7 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Aceleración y remates</td>
+<td>UG</td>
+<td style="text-align: right;">3 + 3</td>
+<td style="text-align: right;">99,9 %</td>
+<td style="text-align: right;">37,2 %</td>
+<td style="text-align: right;">21,1 % a 54,1 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Drenaje por bajas</td>
+<td>WB</td>
+<td style="text-align: right;">5 + 1</td>
+<td style="text-align: right;">80,2 %</td>
+<td style="text-align: right;">30,0 %</td>
+<td style="text-align: right;">27,1 % a 31,4 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Trucos y protección</td>
+<td>WG</td>
+<td style="text-align: right;">6 + 3</td>
+<td style="text-align: right;">95,0 %</td>
+<td style="text-align: right;">27,2 %</td>
+<td style="text-align: right;">25,7 % a 28,1 %</td>
+<td>Medio / Media</td>
+</tr>
+<tr>
+<td>Sacrificio</td>
+<td>BR</td>
+<td style="text-align: right;">5 + 2</td>
+<td style="text-align: right;">89,6 %</td>
+<td style="text-align: right;">22,0 %</td>
+<td style="text-align: right;">17,1 % a 25,2 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Contadores</td>
+<td>WG</td>
+<td style="text-align: right;">4 + 1</td>
+<td style="text-align: right;">90,5 %</td>
+<td style="text-align: right;">21,6 %</td>
+<td style="text-align: right;">10,8 % a 33,2 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Daño directo</td>
+<td>BR</td>
+<td style="text-align: right;">4 + 3</td>
+<td style="text-align: right;">95,8 %</td>
+<td style="text-align: right;">21,2 %</td>
+<td style="text-align: right;">13,9 % a 26,5 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Segunda carta</td>
+<td>UR</td>
+<td style="text-align: right;">5 + 1</td>
+<td style="text-align: right;">63,2 %</td>
+<td style="text-align: right;">19,6 %</td>
+<td style="text-align: right;">16,2 % a 22,6 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Reanimación</td>
+<td>UB</td>
+<td style="text-align: right;">2 + 1</td>
+<td style="text-align: right;">85,1 %</td>
+<td style="text-align: right;">19,3 %</td>
+<td style="text-align: right;">8,8 % a 32,6 %</td>
+<td>Muy alto / Alta</td>
+</tr>
+<tr>
+<td>Fuerza cuatro</td>
+<td>RG</td>
+<td style="text-align: right;">5 + 1</td>
+<td style="text-align: right;">69,9 %</td>
+<td style="text-align: right;">17,0 %</td>
+<td style="text-align: right;">12,1 % a 22,9 %</td>
+<td>Alto / Baja</td>
+</tr>
+<tr>
+<td>Encantamientos en mesa</td>
+<td>WU</td>
+<td style="text-align: right;">4 + 1</td>
+<td style="text-align: right;">63,3 %</td>
+<td style="text-align: right;">12,5 %</td>
+<td style="text-align: right;">8,2 % a 16,7 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Ganar vidas</td>
+<td>WB</td>
+<td style="text-align: right;">4 + 1</td>
+<td style="text-align: right;">55,0 %</td>
+<td style="text-align: right;">12,0 %</td>
+<td style="text-align: right;">8,9 % a 15,3 %</td>
+<td>Medio / Media</td>
+</tr>
+<tr>
+<td>Ninjutsu</td>
+<td>UB</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">62,5 %</td>
+<td style="text-align: right;">9,4 %</td>
+<td style="text-align: right;">4,9 % a 15,2 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Parpadeo</td>
+<td>WU</td>
+<td style="text-align: right;">4 + 1</td>
+<td style="text-align: right;">79,8 %</td>
+<td style="text-align: right;">7,0 %</td>
+<td style="text-align: right;">2,2 % a 15,4 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Equipo y evasión</td>
+<td>WR</td>
+<td style="text-align: right;">4 + 2</td>
+<td style="text-align: right;">87,0 %</td>
+<td style="text-align: right;">5,8 %</td>
+<td style="text-align: right;">3,2 % a 9,9 %</td>
+<td>Medio / Baja</td>
+</tr>
+<tr>
+<td>Tormenta</td>
+<td>UR</td>
+<td style="text-align: right;">5 + 1</td>
+<td style="text-align: right;">32,9 %</td>
+<td style="text-align: right;">5,0 %</td>
+<td style="text-align: right;">4,4 % a 5,8 %</td>
+<td>Frágil / Alta</td>
+</tr>
+<tr>
+<td>Moler al rival</td>
+<td>UB</td>
+<td style="text-align: right;">4 + 2</td>
+<td style="text-align: right;">40,5 %</td>
+<td style="text-align: right;">4,2 %</td>
+<td style="text-align: right;">3,5 % a 4,8 %</td>
+<td>Frágil / Alta</td>
+</tr>
+<tr>
+<td>Reciclaje</td>
+<td>BG</td>
+<td style="text-align: right;">4 + 2</td>
+<td style="text-align: right;">76,6 %</td>
+<td style="text-align: right;">3,0 %</td>
+<td style="text-align: right;">0,8 % a 6,8 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Descarte propio</td>
+<td>BR</td>
+<td style="text-align: right;">4 + 1</td>
+<td style="text-align: right;">53,3 %</td>
+<td style="text-align: right;">1,9 %</td>
+<td style="text-align: right;">0,5 % a 5,4 %</td>
+<td>Alto / Alta</td>
+</tr>
+<tr>
+<td>Tierras adicionales</td>
+<td>UG</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">55,2 %</td>
+<td style="text-align: right;">1,7 %</td>
+<td style="text-align: right;">0,7 % a 6,2 %</td>
+<td>Medio / Media</td>
+</tr>
+<tr>
+<td>Veneno</td>
+<td>BG</td>
+<td style="text-align: right;">2 + 1</td>
+<td style="text-align: right;">18,8 %</td>
+<td style="text-align: right;">1,6 %</td>
+<td style="text-align: right;">0,3 % a 15,4 %</td>
+<td>Frágil / Alta</td>
+</tr>
+<tr>
+<td>Artefactos y fichas</td>
+<td>UB</td>
+<td style="text-align: right;">5 + 1</td>
+<td style="text-align: right;">75,5 %</td>
+<td style="text-align: right;">1,3 %</td>
+<td style="text-align: right;">0,3 % a 3,9 %</td>
+<td>Alto / Alta</td>
+</tr>
+<tr>
+<td>Resistencia</td>
+<td>BG</td>
+<td style="text-align: right;">4 + 1</td>
+<td style="text-align: right;">27,2 %</td>
+<td style="text-align: right;">0,8 %</td>
+<td style="text-align: right;">0,2 % a 2,5 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Auras</td>
+<td>WG</td>
+<td style="text-align: right;">4 + 1</td>
+<td style="text-align: right;">21,0 %</td>
+<td style="text-align: right;">0,4 %</td>
+<td style="text-align: right;">&lt;0,1 % a 0,9 %</td>
+<td>Alto / Alta</td>
+</tr>
+<tr>
+<td>Nieve</td>
+<td>UG</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">2,8 %</td>
+<td style="text-align: right;">&lt;0,1 %</td>
+<td style="text-align: right;">0,0 % a 0,2 %</td>
+<td>Medio / Alta</td>
+</tr>
+</tbody>
+</table></div>
+<h3>WR · Presión de curva</h3>
+<p>Siete fuentes tempranas de mesa y tres respuestas de hasta tres. Intenta cuatro jugadas de turno dos. Si falta salida, sube la curva y conserva el daño directo.</p>
+<p><strong>A</strong> · Mother of Runes, Aerial Responder, Banisher Priest. <strong>B</strong> · Abrade, Arc Lightning, Banishing Light. En mesa se esperan 37,31 y 14,88 cartas de cada grupo. Cumplen el umbral 1407 de 1.800 pools de la pareja.</p>
+<h3>WU · Carrera aérea</h3>
+<p>Cuatro voladores de coste hasta cinco y tres respuestas. Curva defensiva de dos antes del primer ataque aéreo. Sin voladores, gana por entradas y robo.</p>
+<p><strong>A</strong> · Aerial Responder, Eldrazi Skyspawner, Flickerwisp. <strong>B</strong> · Banishing Light, Journey to Nowhere, Oblivion Ring. En mesa se esperan 13,3 y 17,46 cartas de cada grupo. Cumplen el umbral 821 de 1.614 pools de la pareja.</p>
+<h3>UR · Hechizos baratos</h3>
+<p>Seis instantáneos o conjuros baratos y una recompensa. Sube hacia ocho si dependes de disparos. No pierdas el turno dos buscando otro truco.</p>
+<p><strong>A</strong> · Abrade, Arc Lightning, Flame Slash. <strong>B</strong> · Murmuring Mystic, Shipwreck Dowser, Tolarian Terror. En mesa se esperan 25,38 y 2,38 cartas de cada grupo. Cumplen el umbral 579 de 1.237 pools de la pareja.</p>
+<h3>UB · Control con recarga</h3>
+<p>Cinco respuestas de coste hasta cuatro y tres cartas que aporten robo. Guarda una salida contra bombas y un cierre evasivo. Si no llega robo, juega tempo.</p>
+<p><strong>A</strong> · Hero's Downfall, Blood Curdle, Bloodchief's Thirst. <strong>B</strong> · Morbid Opportunist, Illusory Ambusher, Skullport Merchant. En mesa se esperan 20,23 y 12,31 cartas de cada grupo. Cumplen el umbral 734 de 1.609 pools de la pareja.</p>
+<h3>WR · Enjambre</h3>
+<p>Tres generadores y un efecto colectivo. No expongas todo el equipo al mismo barrido. Sin premio pasa a presión con equipo.</p>
+<p><strong>A</strong> · Cloudgoat Ranger, Battle Screech, Clarion Spirit. <strong>B</strong> · Syr Alin, the Lion's Claw, Thraben Watcher, You Hear Something on Watch. En mesa se esperan 11,12 y 2,78 cartas de cada grupo. Cumplen el umbral 696 de 1.800 pools de la pareja.</p>
+<h3>UG · Aceleración y remates</h3>
+<p>Tres aceleradores tempranos y tres amenazas grandes. Si no llegan dos aceleradores de coste dos o menos, recorta el coste siete y cambia a tempo.</p>
+<p><strong>A</strong> · Eldrazi Skyspawner, Jewel Thief, Joraga Treespeaker. <strong>B</strong> · Great Oak Guardian, Illusory Ambusher, Serra Sphinx. En mesa se esperan 13,69 y 11,73 cartas de cada grupo. Cumplen el umbral 472 de 1.268 pools de la pareja.</p>
+<h3>WB · Drenaje por bajas</h3>
+<p>Cinco cuerpos baratos o reemplazables y un drenaje. No sacrifiques por rutina, espera un bloqueo o una respuesta. Si solo tienes fichas, cambia a ataque colectivo.</p>
+<p><strong>A</strong> · Cloudgoat Ranger, Mother of Runes, Battle Screech. <strong>B</strong> · Syr Konrad, the Grim, Dreadhound, Falkenrath Noble. En mesa se esperan 31,74 y 1,59 cartas de cada grupo. Cumplen el umbral 650 de 2.165 pools de la pareja.</p>
+<h3>WG · Trucos y protección</h3>
+<p>Seis cuerpos tempranos y tres trucos baratos. Conserva una respuesta al removal mientras atacas. En mesas lentas busca robo y cuerpos resistentes.</p>
+<p><strong>A</strong> · Mother of Runes, Call of the Herd, Aerial Responder. <strong>B</strong> · Tyvar's Stand, Valorous Stance, Gaea's Gift. En mesa se esperan 39,89 y 6,15 cartas de cada grupo. Cumplen el umbral 490 de 1.800 pools de la pareja.</p>
+<h3>BR · Sacrificio</h3>
+<p>Cinco cuerpos baratos o reemplazables y dos salidas. Las fichas son mejores que entregar una criatura entera. Si no hay combustible, elige retirada directa.</p>
+<p><strong>A</strong> · Nezumi Graverobber // Nighteyes the Desecrator, Attempted Murder, Curse of Shallow Graves. <strong>B</strong> · Grab the Reins, Skullport Merchant, Fell Stinger. En mesa se esperan 21,62 y 3,77 cartas de cada grupo. Cumplen el umbral 372 de 1.689 pools de la pareja.</p>
+<h3>WG · Contadores</h3>
+<p>Cuatro fuentes de contadores y un premio. Proliferar necesita un primer contador. Si se corta, apóyate en combate y fichas.</p>
+<p><strong>A</strong> · Curse of Predation, Overwhelming Encounter, Song of Freyalise. <strong>B</strong> · Elite Scaleguard, Cytoplast Root-Kin, Nissa's Judgment. En mesa se esperan 10,52 y 2,38 cartas de cada grupo. Cumplen el umbral 388 de 1.800 pools de la pareja.</p>
+<h3>BR · Daño directo</h3>
+<p>Cuatro amenazas pequeñas y tres daños que alcanzan al jugador. Retira un bloqueador si habilita más daño que apuntar a la cara. Si no hay curva, elige control.</p>
+<p><strong>A</strong> · Nezumi Graverobber // Nighteyes the Desecrator, Attempted Murder, Battle Cry Goblin. <strong>B</strong> · Blaze, Fanning the Flames, Incinerate. En mesa se esperan 15,67 y 6,35 cartas de cada grupo. Cumplen el umbral 358 de 1.689 pools de la pareja.</p>
+<h3>UR · Segunda carta</h3>
+<p>Cinco formas de robar y un premio. Usa el ciclo en tu turno para Mad Ratter. Si no aparece premio, mantén solo la selección eficiente.</p>
+<p><strong>A</strong> · Volcanic Spite, Kasmina, Enigmatic Mentor, Spectral Sailor. <strong>B</strong> · Oneirophage, Tolarian Kraken, Wizard Class. En mesa se esperan 23,2 y 0,99 cartas de cada grupo. Cumplen el umbral 242 de 1.237 pools de la pareja.</p>
+<h3>UB · Reanimación</h3>
+<p>Dos objetivos y una forma de devolverlos son apenas el núcleo. Exige además dos vías de descarte, ciclo o automolido y prefiere criaturas que puedas lanzar.</p>
+<p><strong>A</strong> · Archfiend of Sorrows, Dreadhound, Havoc Demon. <strong>B</strong> · Betrayal of Flesh, Diabolic Servitude, Reanimate. En mesa se esperan 5,93 y 1,98 cartas de cada grupo. Cumplen el umbral 310 de 1.609 pools de la pareja.</p>
+<h3>RG · Fuerza cuatro</h3>
+<p>Cinco cuerpos grandes y un premio. Drumhunter necesita fuerza cinco. Prefiere robo repetido si te sobran atacantes y lucha si ya tienes robo.</p>
+<p><strong>A</strong> · Great Oak Guardian, Temur Sabertooth, Ancient Hydra. <strong>B</strong> · Garruk's Packleader, Challenger Troll, Drumhunter. En mesa se esperan 17,45 y 1,19 cartas de cada grupo. Cumplen el umbral 243 de 1.433 pools de la pareja.</p>
+<h3>WU · Encantamientos en mesa</h3>
+<p>Cuatro encantamientos y un premio. Los tutores exigen auras válidas y el Gigante solo busca un aura que pueda llevar. Si dominan los encantamientos de control, prefiere las dos mejoras que los cuentan.</p>
+<p><strong>A</strong> · Banishing Light, Journey to Nowhere, Oblivion Ring. <strong>B</strong> · Totem-Guide Hartebeest, All That Glitters, Ethereal Armor. En mesa se esperan 14,07 y 0,99 cartas de cada grupo. Cumplen el umbral 202 de 1.614 pools de la pareja.</p>
+<h3>WB · Ganar vidas</h3>
+<p>Exige cuatro fuentes y que alguna se repita. Una sola ganancia grande no da varios disparos. Si faltan premios, usa las vidas para pagar robos.</p>
+<p><strong>A</strong> · Aerial Responder, Essence Extraction, Falkenrath Noble. <strong>B</strong> · Bloodthirsty Aerialist, Twinblade Paladin, Cleric Class. En mesa se esperan 15,48 y 0,79 cartas de cada grupo. Cumplen el umbral 260 de 2.165 pools de la pareja.</p>
+<h3>UB · Ninjutsu</h3>
+<p>Tres atacantes evasivos baratos y un Ninja. Las entradas reutilizables pagan el coste de devolver el atacante. Sin Ninja sigue jugando tempo.</p>
+<p><strong>A</strong> · Eldrazi Skyspawner, Frost Trickster, Grimdancer. <strong>B</strong> · Moon-Circuit Hacker, Throat Slitter, Nezumi Prowler. En mesa se esperan 8,14 y 0,99 cartas de cada grupo. Cumplen el umbral 151 de 1.609 pools de la pareja.</p>
+<h3>WU · Parpadeo</h3>
+<p>Prioriza criaturas con entrada útil y reutilízalas al responder a una baja. Glimmerpoint Stag puede servir de sustituto. Si no llega, conserva los cuerpos y juega al aire.</p>
+<p><strong>A</strong> · Cloudgoat Ranger, Whirler Rogue, Banisher Priest. <strong>B</strong> · Flickerwisp, Settle Beyond Reality, Wispweaver Angel. En mesa se esperan 7,74 y 1,79 cartas de cada grupo. Cumplen el umbral 113 de 1.614 pools de la pareja.</p>
+<h3>WR · Equipo y evasión</h3>
+<p>Cuatro cuerpos baratos evasivos o con fichas y dos equipos. Suma el coste de equipar al de jugarlo. Sin cuerpos, prioriza criaturas sobre un tercer equipo.</p>
+<p><strong>A</strong> · Aerial Responder, Clarion Spirit, Flickerwisp. <strong>B</strong> · Ancestral Blade, Barbed Spike, Bronzeplate Boar. En mesa se esperan 10,52 y 3,57 cartas de cada grupo. Cumplen el umbral 105 de 1.800 pools de la pareja.</p>
+<h3>UR · Tormenta</h3>
+<p>Cinco cartas de coste uno o menos y un remate. El mínimo no asegura encadenarlas. Empty da seis fichas tras dos hechizos, pero Brain Freeze solo muele nueve. Pivota a hechizos.</p>
+<p><strong>A</strong> · Blaze, Flame Slash, Dead // Gone. <strong>B</strong> · Empty the Warrens, Brain Freeze. En mesa se esperan 21,82 y 0,4 cartas de cada grupo. Cumplen el umbral 62 de 1.237 pools de la pareja.</p>
+<h3>UB · Moler al rival</h3>
+<p>Cuatro frenos tempranos y dos motores son solo un filtro. Calcula si llegan a treinta cartas antes de que te ganen y si necesitas fichas o artefactos para pagarlo. Si no, cierra con evasión.</p>
+<p><strong>A</strong> · Hero's Downfall, Bloodchief's Thirst, Cast Down. <strong>B</strong> · Mindwrack Harpy, Ruin Crab, Undercity Informer. En mesa se esperan 20,23 y 1,39 cartas de cada grupo. Cumplen el umbral 67 de 1.609 pools de la pareja.</p>
+<h3>BG · Reciclaje</h3>
+<p>Cuatro formas de llenar y dos de recuperar. Da prioridad a criaturas que ciclen o generen valor al entrar. Si falta cementerio, juega intercambios y cuerpos grandes.</p>
+<p><strong>A</strong> · Death Pulse, Dreadhound, Expunge. <strong>B</strong> · Betrayal of Flesh, Diabolic Servitude, Reanimate. En mesa se esperan 6,94 y 3,17 cartas de cada grupo. Cumplen el umbral 53 de 1.769 pools de la pareja.</p>
+<h3>BR · Descarte propio</h3>
+<p>Distingue descartar de moler. Cuatro facilitadores y una carta aprovechable al descartar. Reserva el maná de demencia o quédate con el filtrado.</p>
+<p><strong>A</strong> · Blood Fountain, Bone Shards, Dusk Mangler. <strong>B</strong> · Violent Eruption, Markov Baron, Chainer, Nightmare Adept. En mesa se esperan 5,17 y 1,2 cartas de cada grupo. Cumplen el umbral 32 de 1.689 pools de la pareja.</p>
+<h3>UG · Tierras adicionales</h3>
+<p>Tres vías de generar entradas extra y una recompensa. Con Aesi, retén una tierra para asegurar carta. No confundas Ruin Crab aislado con un plan de moler.</p>
+<p><strong>A</strong> · Rampant Growth, Wood Elves, Dawntreader Elk. <strong>B</strong> · Tireless Provisioner, Baloth Woodcrasher, Evolution Sage. En mesa se esperan 4,17 y 1,19 cartas de cada grupo. Cumplen el umbral 21 de 1.268 pools de la pareja.</p>
+<h3>BG · Veneno</h3>
+<p>Dos amenazas y un aumento de fuerza son un mínimo optimista. Fynn requiere toque mortal y no multiplica veneno por fuerza. Prioriza el daño normal salvo apoyo excepcional.</p>
+<p><strong>A</strong> · Fynn, the Fangbearer, Blightwidow, Flesh-Eater Imp. <strong>B</strong> · Druid's Familiar, Tyvar's Stand, Cartouche of Ambition. En mesa se esperan 0,79 y 5,55 cartas de cada grupo. Cumplen el umbral 29 de 1.769 pools de la pareja.</p>
+<h3>UB · Artefactos y fichas</h3>
+<p>Cinco artefactos baratos o generadores y una recompensa. Patchwork exige lanzar hechizos de artefacto, las fichas solo sirven para otras líneas. Pivota a control.</p>
+<p><strong>A</strong> · Grim Bounty, Reaper's Talisman, Skullport Merchant. <strong>B</strong> · Whirler Rogue, Deadly Dispute, Dockside Chef. En mesa se esperan 13,07 y 1,41 cartas de cada grupo. Cumplen el umbral 21 de 1.609 pools de la pareja.</p>
+<h3>BG · Resistencia</h3>
+<p>Cuatro cuerpos con dos puntos extra de resistencia y un efecto que cambie el daño. Lumberknot no habilita a defensores para atacar. Sin premio, usa las paredes para estabilizar.</p>
+<p><strong>A</strong> · Morbid Opportunist, Skullport Merchant, Wall of Roots. <strong>B</strong> · Assault Formation, Ancient Lumberknot. En mesa se esperan 5,75 y 0,4 cartas de cada grupo. Cumplen el umbral 14 de 1.769 pools de la pareja.</p>
+<h3>WG · Auras</h3>
+<p>Busca cuatro auras para tus criaturas y una recompensa. Reserva un maná para proteger. Si el rival intercambia a velocidad instantánea, baja la exposición.</p>
+<p><strong>A</strong> · Cartouche of Strength, Griffin Guide, Warbriar Blessing. <strong>B</strong> · Dreampod Druid, Totem-Guide Hartebeest, All That Glitters. En mesa se esperan 2,78 y 1,19 cartas de cada grupo. Cumplen el umbral 7 de 1.800 pools de la pareja.</p>
+<h3>UG · Nieve</h3>
+<p>Coatl requiere otros tres permanentes nevados para toque mortal. Hay que draftear las básicas nevadas. Juega Coatl por sus méritos incluso sin el bono.</p>
+<p><strong>A</strong> · Berg Strider, Rimewood Falls, Shimmerdrift Vale. <strong>B</strong> · Ice-Fang Coatl. En mesa se esperan 1,39 y 0,2 cartas de cada grupo. Cumplen el umbral 1 de 1.268 pools de la pareja.</p></section><section id="tribus"><h2>Paquetes tribales</h2>
+<p>El mínimo pide compañeros distintos de las piezas de recompensa de la lista, aunque alguna recompensa pertenezca al mismo tipo. Se admiten criaturas con todos los tipos por Changeling, incluidas las jugables en la pareja. Las fichas y los efectos que cambian tipos quedan fuera de A. Esto infravalora líneas de fichas y sobrevalora algunas criaturas caras. En tipos escasos, los comodines pueden ser la mayor parte del apoyo.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Par</th>
+<th style="text-align: right;">A + B</th>
+<th style="text-align: right;">Mesa</th>
+<th style="text-align: right;">Pool</th>
+<th style="text-align: right;">Más a menos exigente</th>
+<th>Techo / dificultad</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trasgos</td>
+<td>BR</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">92,9 %</td>
+<td style="text-align: right;">21,5 %</td>
+<td style="text-align: right;">11,1 % a 33,4 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Zombis</td>
+<td>UB</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">71,9 %</td>
+<td style="text-align: right;">6,0 %</td>
+<td style="text-align: right;">2,5 % a 12,5 %</td>
+<td>Alto / Media</td>
+</tr>
+<tr>
+<td>Elfos</td>
+<td>WG</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">54,4 %</td>
+<td style="text-align: right;">5,8 %</td>
+<td style="text-align: right;">2,8 % a 10,6 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Clérigos</td>
+<td>WB</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">32,6 %</td>
+<td style="text-align: right;">4,3 %</td>
+<td style="text-align: right;">1,9 % a 7,3 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Hadas y tritones</td>
+<td>WU</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">32,2 %</td>
+<td style="text-align: right;">3,7 %</td>
+<td style="text-align: right;">2,0 % a 6,1 %</td>
+<td>Medio / Media</td>
+</tr>
+<tr>
+<td>Ángeles</td>
+<td>WU</td>
+<td style="text-align: right;">2 + 1</td>
+<td style="text-align: right;">31,1 %</td>
+<td style="text-align: right;">2,4 %</td>
+<td style="text-align: right;">0,7 % a 5,8 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Vampiros</td>
+<td>BR</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">37,6 %</td>
+<td style="text-align: right;">2,4 %</td>
+<td style="text-align: right;">0,9 % a 6,7 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Dragones</td>
+<td>RG</td>
+<td style="text-align: right;">2 + 1</td>
+<td style="text-align: right;">15,8 %</td>
+<td style="text-align: right;">1,5 %</td>
+<td style="text-align: right;">0,3 % a 3,8 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Guerreros</td>
+<td>RG</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">16,8 %</td>
+<td style="text-align: right;">1,0 %</td>
+<td style="text-align: right;">0,3 % a 2,4 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Dinosaurios</td>
+<td>RG</td>
+<td style="text-align: right;">2 + 1</td>
+<td style="text-align: right;">14,4 %</td>
+<td style="text-align: right;">0,9 %</td>
+<td style="text-align: right;">0,3 % a 2,6 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Perros y gatos</td>
+<td>WG</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">16,6 %</td>
+<td style="text-align: right;">0,8 %</td>
+<td style="text-align: right;">0,3 % a 2,3 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Muros</td>
+<td>WG</td>
+<td style="text-align: right;">2 + 1</td>
+<td style="text-align: right;">13,2 %</td>
+<td style="text-align: right;">0,5 %</td>
+<td style="text-align: right;">&lt;0,1 % a 2,5 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Ratas</td>
+<td>UB</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">15,6 %</td>
+<td style="text-align: right;">0,2 %</td>
+<td style="text-align: right;">0,0 % a 0,7 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Fragmentados</td>
+<td>WU</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">18,4 %</td>
+<td style="text-align: right;">&lt;0,1 %</td>
+<td style="text-align: right;">0,0 % a 2,4 %</td>
+<td>Medio / Alta</td>
+</tr>
+<tr>
+<td>Fragmentados verdes</td>
+<td>WG</td>
+<td style="text-align: right;">3 + 1</td>
+<td style="text-align: right;">14,7 %</td>
+<td style="text-align: right;">0,0 %</td>
+<td style="text-align: right;">0,0 % a 1,1 %</td>
+<td>Medio / Alta</td>
+</tr>
+</tbody>
+</table></div>
+<h3>BR · Trasgos</h3>
+<p>Una recompensa para Trasgos y tres cuerpos compatibles. Busca también Hordeling Outburst. Para Muxus interesan criaturas en la biblioteca, no generadores de fichas.</p>
+<p><strong>A</strong> · Hatchet Bully, Toggo, Goblin Weaponsmith, Goblin Cratermaker. <strong>B</strong> · Battle Cry Goblin, Sling-Gang Lieutenant, Sparksmith. En mesa se esperan 7,93 y 2,78 cartas de cada grupo. Cumplen el umbral 363 de 1.689 pools de la pareja.</p>
+<h3>UB · Zombis</h3>
+<p>Moan of the Unhallowed aporta dos fichas, gran pareja de Noxious Ghoul. Si falla la masa, quédate con las piezas de valor individual.</p>
+<p><strong>A</strong> · Fell Stinger, Nightfire Giant, Skinthinner. <strong>B</strong> · Liliana's Devotee, Undead Augur, Noxious Ghoul. En mesa se esperan 6,35 y 1,38 cartas de cada grupo. Cumplen el umbral 96 de 1.609 pools de la pareja.</p>
+<h3>WG · Elfos</h3>
+<p>Harbinger busca criaturas de tipo Elfo, también las que tienen todos los tipos. Evita llevar a Joraga a nivel cinco si ya ganas acelerando.</p>
+<p><strong>A</strong> · Llanowar Visionary, Masked Admirers, Tireless Provisioner. <strong>B</strong> · Joraga Treespeaker, Elvish Harbinger, Wirewood Channeler. En mesa se esperan 7,93 y 0,79 cartas de cada grupo. Cumplen el umbral 104 de 1.800 pools de la pareja.</p>
+<h3>WB · Clérigos</h3>
+<p>La reducción de Edgewalker cubre solo símbolos blancos y negros. Spiritualist tiene un plan diferente con un en-Kor y Ayli.</p>
+<p><strong>A</strong> · Mother of Runes, Banisher Priest, Inspiring Overseer. <strong>B</strong> · Daru Spiritualist, Edgewalker. En mesa se esperan 8,34 y 0,4 cartas de cada grupo. Cumplen el umbral 94 de 2.165 pools de la pareja.</p>
+<h3>WU · Hadas y tritones</h3>
+<p>Douser suma ambos tipos una vez por criatura. Spellstutter solo cuenta Hadas y se incluye a sí misma. Prioriza tempo y comprueba el subtipo preciso.</p>
+<p><strong>A</strong> · Enclave Cryptologist, Merfolk Trickster, Shipwreck Dowser. <strong>B</strong> · Silvergill Douser, Spellstutter Sprite. En mesa se esperan 7,33 y 0,4 cartas de cada grupo. Cumplen el umbral 59 de 1.614 pools de la pareja.</p>
+<h3>WU · Ángeles</h3>
+<p>Solo se cuentan Ángeles y criaturas con todos los tipos. Las Aves corrientes no disparan estos efectos. Usa el resto de voladores como plan principal.</p>
+<p><strong>A</strong> · Inspiring Overseer, Seraph of Dawn, Shepherd of the Lost. <strong>B</strong> · Youthful Valkyrie, Bishop of Wings. En mesa se esperan 4,56 y 0,4 cartas de cada grupo. Cumplen el umbral 39 de 1.614 pools de la pareja.</p>
+<h3>BR · Vampiros</h3>
+<p>Markov puede pagar parte con convocar. Olivia necesita rojo para dar prisa. Cambia a presión con evasión si no tienes tres compañeros.</p>
+<p><strong>A</strong> · Falkenrath Noble, Bloodthirsty Aerialist, Falkenrath Celebrants. <strong>B</strong> · Olivia's Bloodsworn, Markov Baron, Thirsting Bloodlord. En mesa se esperan 4,55 y 0,6 cartas de cada grupo. Cumplen el umbral 40 de 1.689 pools de la pareja.</p>
+<h3>RG · Dragones</h3>
+<p>Sarkhan acelera Dragones. Dragon’s Approach pide además otras cuatro copias en el cementerio para buscar uno, una ruta excepcional incluso si aparecen Dragones.</p>
+<p><strong>A</strong> · Hoarding Dragon, Purifying Dragon, Dread Linnorm // Scale Deflection. <strong>B</strong> · Sarkhan, Fireblood. En mesa se esperan 3,57 y 0,2 cartas de cada grupo. Cumplen el umbral 22 de 1.433 pools de la pareja.</p>
+<h3>RG · Guerreros</h3>
+<p>La ley de los Cobardes puede apartar bloqueadores. El Intimidador cuesta siete, de modo que la aceleración sigue siendo la base.</p>
+<p><strong>A</strong> · Hatchet Bully, Goblin Cratermaker, Kraul Harpooner. <strong>B</strong> · Boldwyr Intimidator. En mesa se esperan 5,76 y 0,2 cartas de cada grupo. Cumplen el umbral 15 de 1.433 pools de la pareja.</p>
+<h3>RG · Dinosaurios</h3>
+<p>La Espaldaespinosa ya crea sus propios Dinosaurios. Cambia a aceleración y no sacrifiques curva para alimentar el bono.</p>
+<p><strong>A</strong> · Giant Cindermaw, Needletooth Raptor, Charging Tuskodon. <strong>B</strong> · Thundering Spineback. En mesa se esperan 2,98 y 0,2 cartas de cada grupo. Cumplen el umbral 13 de 1.433 pools de la pareja.</p>
+<h3>WG · Perros y gatos</h3>
+<p>El playtest da prisa a ambos tipos. Una mezcla de cuerpos pequeños funciona sin tener que explicar el resto del mazo por su tipo.</p>
+<p><strong>A</strong> · Temur Sabertooth, Jewel Thief, Basri's Acolyte. <strong>B</strong> · Rin and Seri, Inseparabler. En mesa se esperan 5,55 y 0,2 cartas de cada grupo. Cumplen el umbral 14 de 1.800 pools de la pareja.</p>
+<h3>WG · Muros</h3>
+<p>Wall of Mulch pide Muros, no cualquier defensor. Un cambiaformas con todos los tipos sí vale. Úsalo como seguro ante una baja.</p>
+<p><strong>A</strong> · Wall of Roots, Wall of Blossoms, Wall of Swords. <strong>B</strong> · Wall of Mulch. En mesa se esperan 2,58 y 0,2 cartas de cada grupo. Cumplen el umbral 9 de 1.800 pools de la pareja.</p>
+<h3>UB · Ratas</h3>
+<p>Rat Colony admite varias copias, pero cada una debe abrirse y elegirse. Los Ninja Rata también cuentan. Si no se juntan, corta las cartas de densidad.</p>
+<p><strong>A</strong> · Nezumi Graverobber // Nighteyes the Desecrator, Throat Slitter, Chittering Rats. <strong>B</strong> · Swarm of Rats, Rat Colony. En mesa se esperan 2,58 y 0,4 cartas de cada grupo. Cumplen el umbral 4 de 1.609 pools de la pareja.</p>
+<h3>WU · Fragmentados</h3>
+<p>Los efectos que dicen «todos» ayudan también al rival. Constricting premia los que entren mientras está en juego. Sin densidad, vuelve a voladores.</p>
+<p><strong>A</strong> · Sentinel Sliver, Irregular Cohort, Avian Changeling. <strong>B</strong> · Constricting Sliver, Telekinetic Sliver, Shifting Sliver. En mesa se esperan 1,79 y 1,19 cartas de cada grupo. Cumplen el umbral 1 de 1.614 pools de la pareja.</p>
+<h3>WG · Fragmentados verdes</h3>
+<p>Gemhide ya acelera y corrige colores por sí mismo. No persigas un tercer color solo para mejorar Muscle.</p>
+<p><strong>A</strong> · Horned Sliver, Irregular Cohort, Avian Changeling. <strong>B</strong> · Constricting Sliver, Gemhide Sliver, Sentinel Sliver. En mesa se esperan 1,59 y 1,19 cartas de cada grupo. Cumplen el umbral 0 de 1.800 pools de la pareja.</p></section><section id="combos"><h2>Combinaciones verificadas de dos y tres piezas</h2>
+<p>Un dúo presente en la mesa en aproximadamente el 3 % de los drafts puede quedar repartido entre dos jugadores o fuera de sus colores. Para Witherbloom Apprentice y Chain of Smog se observan <strong>9 pools completos de 16.384</strong>, contando incluso los que no tienen los colores. Este segundo cálculo usa todos los asientos focales y no condiciona por pareja. El simulador prioriza cartas y sinergias generales, sin una política específica para perseguir cada combo.</p>
+<p>Aun si incluyes una copia de cada pieza en 40 cartas, tras ver 14 cartas al azar y sin buscar ni seleccionar, la probabilidad de reunir ambas es 11,67 %. Para un trío es 3,68 %. Con un tutor, una pieza sustituible o una baraja que filtra mucho, vuelve a estimar. Una combinación que produzca maná o fuerza arbitraria todavía necesita una manera de ganar.</p>
+<p>Las filas identifican <strong>una versión concreta</strong>. Las sustituciones indicadas en el texto no se suman a las frecuencias. El coste impreso se muestra por separado de pagos de equipar, activaciones, mareo y cartas de apoyo. Donde una acción pueda repetirse, elige un número finito suficiente y deja responder al oponente.</p>
+<h3>2 piezas</h3>
+<p><strong>Witherbloom Apprentice + Chain of Smog</strong> · Letal · Dificultad media</p>
+<p>Hazte objetivo y sigue copiando sobre ti incluso con la mano vacía. Cada copia dispara hechicería. Si responden eliminando al Aprendiz, puedes quedarte sin mano. Sin él evita la Cadena.</p>
+<p>Coste impreso {B}{G} + {1}{B}. En tus tres sobres 0,0605 %, en mesa 3,261 %. Se reunieron las cartas en 9 de 16.384 pools.</p>
+<p><strong>Thassa's Oracle + Demonic Consultation</strong> · Victoria · Dificultad alta</p>
+<p>En respuesta al disparo del Oracle, nombra una carta que no lleves y exilia tu biblioteca. Reserva UUB. Una respuesta al disparo o un robo forzado te deja vendido. Consulta sola es muy arriesgada.</p>
+<p>Coste impreso {U}{U} + {B}. En tus tres sobres 0,0406 %, en mesa 3,149 %. Se reunieron las cartas en 4 de 16.384 pools.</p>
+<p><strong>Wall of Blood + Rite of Consumption</strong> · Letal condicional · Dificultad alta</p>
+<p>Necesitas más vidas que el rival. Paga las necesarias para alcanzar su total, deja resolver los aumentos y sacrifica el muro como coste. El rival puede responder antes del conjuro o contrarrestarlo.</p>
+<p>Coste impreso {2}{B} + {1}{B}. En tus tres sobres 0,0506 %, en mesa 3,206 %. Se reunieron las cartas en 19 de 16.384 pools.</p>
+<p><strong>Devoted Druid + Vizier of Remedies</strong> · Maná · Dificultad media</p>
+<p>El Vizier reduce cada contador a cero. Endereza y gira al Druida sin mareo para obtener verde arbitrario. Conserva al acelerador aunque falte Vizier.</p>
+<p>Coste impreso {1}{G} + {1}{W}. En tus tres sobres 0,0605 %, en mesa 3,261 %. Se reunieron las cartas en 3 de 16.384 pools.</p>
+<p><strong>Thopter Foundry + Sword of the Meek</strong> · Motor · Dificultad media</p>
+<p>Paga uno y sacrifica la Espada. Un Tóptero 1/1 dispara su retorno y ganas una vida. Repite por cada maná. Un aumento estático que impida entrar como 1/1 corta la línea.</p>
+<p>Coste impreso {W/B}{U} + {2}. En tus tres sobres 0,0406 %, en mesa 3,149 %. Se reunieron las cartas en 4 de 16.384 pools.</p>
+<p><strong>Crackdown Construct + Shuko</strong> · Fuerza · Dificultad media</p>
+<p>Activa equipar por cero sobre la misma criatura tantas veces como quieras en tu fase principal. Necesitas conectar o lanzar daño basado en fuerza. Sin equipo evita el Constructo.</p>
+<p>Coste impreso {4} + {1}. En tus tres sobres 0,0406 %, en mesa 3,149 %. Se reunieron las cartas en 12 de 16.384 pools.</p>
+<p><strong>Crackdown Construct + Basalt Monolith</strong> · Fuerza · Dificultad media</p>
+<p>Gira el Monolito para tres, paga tres para enderezarlo y repite. Solo la activación de enderezar dispara el crecimiento. No genera excedente. Evita bloqueos con evasión.</p>
+<p>Coste impreso {4} + {3}. En tus tres sobres 0,0605 %, en mesa 3,261 %. Se reunieron las cartas en 8 de 16.384 pools.</p>
+<p><strong>Puresight Merrow + Paradise Mantle</strong> · Filtro · Dificultad media</p>
+<p>Equipa por uno. Una vez sin mareo, gira para blanco o azul y endereza pagando ese maná. Puedes exiliar cartas superiores hasta dejar la deseada. No roba por sí solo.</p>
+<p>Coste impreso {W/U}{W/U} + {0}. En tus tres sobres 0,0406 %, en mesa 3,149 %. Se reunieron las cartas en 5 de 16.384 pools.</p>
+<p><strong>Razorfin Hunter + Gorgon Flail</strong> · Control · Dificultad baja</p>
+<p>Con dos manás de equipo y el Cazador listo, un punto con toque mortal elimina una criatura dañable por turno salvo protecciones. Conserva al Cazador solo frente a fichas.</p>
+<p>Coste impreso {U}{R} + {2}. En tus tres sobres 0,0406 %, en mesa 3,149 %. Se reunieron las cartas en 7 de 16.384 pools.</p>
+<p><strong>Vampire of the Dire Moon + Viridian Longbow</strong> · Control · Dificultad baja</p>
+<p>La criatura equipada es la fuente y aplica toque mortal y vínculo vital. Equipar cuesta tres. El arco sigue siendo útil para rematar criaturas heridas.</p>
+<p>Coste impreso {B} + {1}. En tus tres sobres 0,0605 %, en mesa 3,261 %. Se reunieron las cartas en 9 de 16.384 pools.</p>
+<p><strong>Zada, Hedron Grinder + Crimson Wisps</strong> · Robo · Dificultad media</p>
+<p>Apunta solo a Zada con varios cuerpos propios y roba por cada objetivo válido. Asegúrate de que queden suficientes cartas. Sin masa de fichas conserva el truco barato.</p>
+<p>Coste impreso {3}{R} + {R}. En tus tres sobres 0,0506 %, en mesa 3,206 %. Se reunieron las cartas en 20 de 16.384 pools.</p>
+<p><strong>Kavu Predator + Invigorate</strong> · Presión · Dificultad baja</p>
+<p>Con un Bosque, regalar tres vidas deja tres contadores en el Kavu al pagar el coste alternativo. Sumando +4/+4 ataca como 9/9. Las vidas rivales importan si lo retiran.</p>
+<p>Coste impreso {1}{G} + {2}{G}. En tus tres sobres 0,0506 %, en mesa 3,206 %. Se reunieron las cartas en 30 de 16.384 pools.</p>
+<p><strong>Phantom Tiger + Spidersilk Armor</strong> · Defensa · Dificultad baja</p>
+<p>El bono de resistencia mantiene vivo al Tigre cuando se acaban los contadores. Sigue previniendo daño, pero puede morir por otras vías. El Tigre funciona en curva sin la Armadura.</p>
+<p>Coste impreso {2}{G} + {2}{G}. En tus tres sobres 0,0506 %, en mesa 3,206 %. Se reunieron las cartas en 15 de 16.384 pools.</p>
+<p><strong>Plague Spitter + Gorgon Flail</strong> · Barrido · Dificultad media</p>
+<p>El daño del mantenimiento tiene toque mortal también contra tus criaturas y contra el propio Spitter. Al morir puede volver a dañar. Solo interesa si vas detrás.</p>
+<p>Coste impreso {2}{B} + {2}. En tus tres sobres 0,0605 %, en mesa 3,261 %. Se reunieron las cartas en 10 de 16.384 pools.</p>
+<p><strong>Nephalia Smuggler + Man-o'-War</strong> · Tempo · Dificultad media</p>
+<p>Con cuatro manás y el Contrabandista sin mareo, reutiliza la entrada para devolver una criatura cada turno. Conviene mantener otra amenaza que haga daño.</p>
+<p>Coste impreso {U} + {2}{U}. En tus tres sobres 0,0506 %, en mesa 3,206 %. Se reunieron las cartas en 21 de 16.384 pools.</p>
+<p><strong>Argothian Elder + Freed from the Real</strong> · Maná · Dificultad media</p>
+<p>Con una Isla y otra tierra que produzca maná, gira ambas. Endereza las tierras con el Anciano sin mareo y gasta el azul para enderezarlo. Sobra el maná de la segunda tierra. Aún necesitas un remate.</p>
+<p>Coste impreso {3}{G} + {2}{U}. En tus tres sobres 0,0605 %, en mesa 3,261 %. Se reunieron las cartas en 5 de 16.384 pools.</p>
+<p><strong>Cephalid Illusionist + Shuko</strong> · Automolido · Dificultad alta</p>
+<p>Equipar por cero dispara el automolido de tres. Para antes de quedarte sin robos si no tienes remate. En cementerio solo interesa con varias maneras de recuperar cartas.</p>
+<p>Coste impreso {1}{U} + {1}. En tus tres sobres 0,0605 %, en mesa 3,261 %. Se reunieron las cartas en 11 de 16.384 pools.</p>
+<h3>3 piezas</h3>
+<p><strong>Devoted Druid + Vizier of Remedies + Walking Ballista</strong> · Letal · Dificultad alta</p>
+<p>Con el Druida listo genera verde arbitrario y lanza la Ballista con X suficiente para rematar. Si ya está en juego, paga cuatro por contador. Las dos amenazas son jugables por sí solas.</p>
+<p>Coste impreso {1}{G} + {1}{W} + {X}{X}. En tus tres sobres 0,0015 %, en mesa 0,589 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Murderous Redcap + Vizier of Remedies + Spawning Pit</strong> · Letal · Dificultad alta</p>
+<p>Sacrifica el Redcap sin contador negativo. El Vizier evita el contador de persistir. Cada vuelta dispara dos daños, salvo modificadores. Bloodthrone Vampire también sirve de salida gratis.</p>
+<p>Coste impreso {2}{B/R}{B/R} + {1}{W} + {2}. En tus tres sobres 0,0010 %, en mesa 0,569 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Kitchen Finks + Vizier of Remedies + Spawning Pit</strong> · Vidas y fichas · Dificultad alta</p>
+<p>El sacrificio gratuito hace regresar a Finks con persistir sin contador, proporciona dos vidas y carga el Pit. Para las fichas sigues pagando maná. Finks ya funciona sin combo.</p>
+<p>Coste impreso {1}{G/W}{G/W} + {1}{W} + {2}. En tus tres sobres 0,0015 %, en mesa 0,589 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Thopter Foundry + Sword of the Meek + Krark-Clan Ironworks</strong> · Maná y fichas · Dificultad alta</p>
+<p>Con un maná inicial repite el motor de Tópteros y sacrifica cada ficha a Ironworks después de recuperar la Espada. Gastas uno y obtienes dos, luego conserva las fichas que quieras.</p>
+<p>Coste impreso {W/B}{U} + {2} + {4}. En tus tres sobres 0,0010 %, en mesa 0,569 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Cephalid Illusionist + Warrior en-Kor + Thassa's Oracle</strong> · Victoria · Dificultad alta</p>
+<p>Con Oracle en mano apunta gratis al Ilusionista con el Guerrero tantas veces como necesites. Muele de tres en tres hasta vaciar y lanza Oracle. También funciona Nomads en-Kor.</p>
+<p>Coste impreso {1}{U} + {W}{W} + {U}{U}. En tus tres sobres 0,0015 %, en mesa 0,589 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Cephalid Illusionist + Shuko + Thassa's Oracle</strong> · Victoria · Dificultad alta</p>
+<p>Equipa al Ilusionista por cero repetidamente en tu fase principal y lanza el Oracle desde la mano con la biblioteca vacía. No empieces sin una condición de victoria disponible.</p>
+<p>Coste impreso {1}{U} + {1} + {U}{U}. En tus tres sobres 0,0015 %, en mesa 0,589 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Daru Spiritualist + Nomads en-Kor + Ayli, Eternal Pilgrim</strong> · Vidas · Dificultad alta</p>
+<p>Haz objetivo al Espiritualista repetidamente por cero. Con Ayli paga uno y sacrifica al Espiritualista para ganar su resistencia aumentada. Una biblioteca vacía sigue siendo un riesgo.</p>
+<p>Coste impreso {1}{W} + {W} + {W}{B}. En tus tres sobres 0,0015 %, en mesa 0,589 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Ghostly Flicker + Peregrine Drake + Shipwreck Dowser</strong> · Maná · Dificultad alta</p>
+<p>Paga tres, exilia ambos y recupera Flicker con el Dowser. Endereza hasta cinco tierras, incluidas al menos cuatro fuentes de maná en total y una azul. El Dowser vuelve como objeto nuevo. Busca un remate.</p>
+<p>Coste impreso {2}{U} + {4}{U} + {3}{U}{U}. En tus tres sobres 0,0008 %, en mesa 0,559 %. Se reunieron las cartas en 3 de 16.384 pools.</p>
+<p><strong>Ghostly Flicker + Peregrine Drake + Scholar of the Ages</strong> · Maná y recursión · Dificultad alta</p>
+<p>El Scholar recupera Flicker y puede recuperar otro hechizo. Hace falta producir más de tres por vuelta y repetir azul. El coste siete del Scholar desaconseja forzarlo.</p>
+<p>Coste impreso {2}{U} + {4}{U} + {5}{U}{U}. En tus tres sobres 0,0008 %, en mesa 0,559 %. Se reunieron las cartas en 1 de 16.384 pools.</p>
+<p><strong>Axebane Guardian + Freed from the Real + Wall of Roots</strong> · Maná · Dificultad alta</p>
+<p>Con dos defensores y el Guardián listo crea azul y otro maná. Gasta el azul en enderezarlo. Cualquier otro defensor sustituye a la pared. Reserva una salida para el maná.</p>
+<p>Coste impreso {2}{G} + {2}{U} + {1}{G}. En tus tres sobres 0,0012 %, en mesa 0,579 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Argothian Elder + Freed from the Real + Overgrowth</strong> · Maná · Dificultad alta</p>
+<p>Con un Bosque encantado y una Isla, gira ambas tierras, enderézalas con el Anciano y gasta el azul en enderezar al Anciano. Dos tierras normales, una azul, ya bastan para generar excedente.</p>
+<p>Coste impreso {3}{G} + {2}{U} + {2}{G}. En tus tres sobres 0,0012 %, en mesa 0,579 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Thornbite Staff + Razorfin Hunter + Gorgon Flail</strong> · Control · Dificultad alta</p>
+<p>Cada baja endereza al Cazador equipado. Encadena daño con toque mortal. El coste de equipar ambos artefactos es alto, así que busca primero Cazador y Flail.</p>
+<p>Coste impreso {2} + {U}{R} + {2}. En tus tres sobres 0,0010 %, en mesa 0,569 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Puresight Merrow + Paradise Mantle + Thassa's Oracle</strong> · Victoria · Dificultad alta</p>
+<p>Con Merrow listo, filtra hasta exiliar toda la biblioteca. Deja dos azules para Oracle en mano. La pareja de filtrado por sí sola no da maná adicional.</p>
+<p>Coste impreso {W/U}{W/U} + {0} + {U}{U}. En tus tres sobres 0,0010 %, en mesa 0,569 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<p><strong>Rite of Consumption + Crackdown Construct + Shuko</strong> · Letal · Dificultad alta</p>
+<p>Repite equipar antes del combate hasta alcanzar fuerza suficiente y sacrifica el Constructo al lanzar el conjuro. Contrarrestarlo te cuesta la criatura.</p>
+<p>Coste impreso {1}{B} + {4} + {1}. En tus tres sobres 0,0010 %, en mesa 0,569 %. Se reunieron las cartas en 0 de 16.384 pools.</p>
+<h2>Comprobación y reproducción</h2>
+<p>La distribución conjunta A/B se calcula por convolución. Para cada color se toman dos cartas sin reposición entre 242 con una hipergeométrica multivariante. Para cada posición restante, las probabilidades de A y B se suman por impresión con el peso central de la hoja. Se repite 24 veces asumiendo sobres independientes. La probabilidad conjunta resta las colas inferiores de A y B y vuelve a sumar su intersección.</p>
+<p>En combos se usa inclusión y exclusión sobre las piezas ausentes. El cálculo respeta que dos cartas de una misma posición única no pueden compartir sobre. Cada dúo se contrasta numéricamente con el método anterior. La probabilidad de robar las k piezas singleton en 14 cartas es C(14,k) / C(40,k).</p>
+<p>Los textos de <a href="https://scryfall.com/sets/mb2">Scryfall</a> y <a href="https://scryfall.com/sets/plst">The List</a> permiten verificar cada combinación. El CSV de combos incluye enlaces por pieza. Para contrastar interacciones concretas se consultaron las secuencias de <a href="https://commanderspellbook.com/combo/2558-4139-4659/">Thopter Foundry</a>, <a href="https://commanderspellbook.com/combo/1946-2512-3405/">Daru Spiritualist</a> y <a href="https://commanderspellbook.com/combo/273-2904/">Cephalid Illusionist</a> de Commander Spellbook. Aquí se usan las habilidades de las cartas bajo reglas de Limited.</p>
+<p>Con los datos incluidos y NumPy, ejecuta primero python sim.py para regenerar pools.npz y después python arq/planes.py. El archivo grupos.csv contiene los integrantes y el rol A o B de cada umbral. arquetipos.csv recoge los resultados, y combos.csv incluye el escenario alternativo de colación.</p></section><section id="tablas"><h2>Resultados del draft completo</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Pareja</th>
+<th style="text-align: right;">N abierto</th>
+<th style="text-align: right;">Viable al llegar</th>
+<th style="text-align: right;">Viable forzada</th>
+<th style="text-align: right;">Calidad forzada</th>
+<th style="text-align: right;">Cuerpos</th>
+<th style="text-align: right;">Resp.</th>
+<th style="text-align: right;">≥8</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WU</td>
+<td style="text-align: right;">1614</td>
+<td style="text-align: right;">85,1 %</td>
+<td style="text-align: right;">83,7 %</td>
+<td style="text-align: right;">7,12</td>
+<td style="text-align: right;">14,01</td>
+<td style="text-align: right;">5,28</td>
+<td style="text-align: right;">4,81</td>
+</tr>
+<tr>
+<td>WB</td>
+<td style="text-align: right;">2165</td>
+<td style="text-align: right;">92,4 %</td>
+<td style="text-align: right;">89,3 %</td>
+<td style="text-align: right;">7,13</td>
+<td style="text-align: right;">14,57</td>
+<td style="text-align: right;">7,34</td>
+<td style="text-align: right;">6,22</td>
+</tr>
+<tr>
+<td>WR</td>
+<td style="text-align: right;">1800</td>
+<td style="text-align: right;">90,2 %</td>
+<td style="text-align: right;">87,6 %</td>
+<td style="text-align: right;">7,12</td>
+<td style="text-align: right;">14,38</td>
+<td style="text-align: right;">7,76</td>
+<td style="text-align: right;">5,99</td>
+</tr>
+<tr>
+<td>WG</td>
+<td style="text-align: right;">1800</td>
+<td style="text-align: right;">94,5 %</td>
+<td style="text-align: right;">93,8 %</td>
+<td style="text-align: right;">7,10</td>
+<td style="text-align: right;">15,69</td>
+<td style="text-align: right;">5,32</td>
+<td style="text-align: right;">5,09</td>
+</tr>
+<tr>
+<td>UB</td>
+<td style="text-align: right;">1609</td>
+<td style="text-align: right;">77,3 %</td>
+<td style="text-align: right;">71,7 %</td>
+<td style="text-align: right;">7,13</td>
+<td style="text-align: right;">13,18</td>
+<td style="text-align: right;">6,41</td>
+<td style="text-align: right;">5,52</td>
+</tr>
+<tr>
+<td>UR</td>
+<td style="text-align: right;">1237</td>
+<td style="text-align: right;">70,1 %</td>
+<td style="text-align: right;">64,8 %</td>
+<td style="text-align: right;">7,10</td>
+<td style="text-align: right;">12,71</td>
+<td style="text-align: right;">6,93</td>
+<td style="text-align: right;">4,92</td>
+</tr>
+<tr>
+<td>UG</td>
+<td style="text-align: right;">1268</td>
+<td style="text-align: right;">86,4 %</td>
+<td style="text-align: right;">82,9 %</td>
+<td style="text-align: right;">7,07</td>
+<td style="text-align: right;">14,49</td>
+<td style="text-align: right;">4,32</td>
+<td style="text-align: right;">4,07</td>
+</tr>
+<tr>
+<td>BR</td>
+<td style="text-align: right;">1689</td>
+<td style="text-align: right;">82,9 %</td>
+<td style="text-align: right;">78,1 %</td>
+<td style="text-align: right;">7,10</td>
+<td style="text-align: right;">13,42</td>
+<td style="text-align: right;">9,05</td>
+<td style="text-align: right;">6,52</td>
+</tr>
+<tr>
+<td>BG</td>
+<td style="text-align: right;">1769</td>
+<td style="text-align: right;">88,1 %</td>
+<td style="text-align: right;">87,0 %</td>
+<td style="text-align: right;">7,12</td>
+<td style="text-align: right;">14,52</td>
+<td style="text-align: right;">6,66</td>
+<td style="text-align: right;">5,87</td>
+</tr>
+<tr>
+<td>RG</td>
+<td style="text-align: right;">1433</td>
+<td style="text-align: right;">87,9 %</td>
+<td style="text-align: right;">85,4 %</td>
+<td style="text-align: right;">7,09</td>
+<td style="text-align: right;">14,55</td>
+<td style="text-align: right;">6,78</td>
+<td style="text-align: right;">5,52</td>
+</tr>
+</tbody>
+</table></div>
+<p>La segunda columna cuenta las veces que el asiento flexible terminó con esa pareja entre 16.384 drafts. La tercera condiciona el resultado a esas ocasiones. Las cuatro cifras de la derecha y el porcentaje de pareja forzada proceden de otras 1.536 mesas por estrategia, donde se compromete la pareja desde el primer pick. Una diferencia entre columnas puede reflejar selección de mesas favorables.</p>
+<h2>Qué cambia al variar la estructura</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Final</th>
+<th style="text-align: right;">23 jugables</th>
+<th style="text-align: right;">12 cuerpos</th>
+<th style="text-align: right;">5 tempranas</th>
+<th style="text-align: right;">2 resp.</th>
+<th style="text-align: right;">Flexible</th>
+<th style="text-align: right;">Central</th>
+<th style="text-align: right;">Exigente</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>libre</td>
+<td style="text-align: right;">99,4 %</td>
+<td style="text-align: right;">90,7 %</td>
+<td style="text-align: right;">95,0 %</td>
+<td style="text-align: right;">99,3 %</td>
+<td style="text-align: right;">96,1 %</td>
+<td style="text-align: right;">86,2 %</td>
+<td style="text-align: right;">58,6 %</td>
+</tr>
+<tr>
+<td>WU</td>
+<td style="text-align: right;">99,8 %</td>
+<td style="text-align: right;">89,2 %</td>
+<td style="text-align: right;">95,3 %</td>
+<td style="text-align: right;">99,2 %</td>
+<td style="text-align: right;">96,5 %</td>
+<td style="text-align: right;">85,1 %</td>
+<td style="text-align: right;">54,2 %</td>
+</tr>
+<tr>
+<td>WB</td>
+<td style="text-align: right;">98,9 %</td>
+<td style="text-align: right;">95,1 %</td>
+<td style="text-align: right;">98,2 %</td>
+<td style="text-align: right;">100,0 %</td>
+<td style="text-align: right;">97,8 %</td>
+<td style="text-align: right;">92,4 %</td>
+<td style="text-align: right;">70,8 %</td>
+</tr>
+<tr>
+<td>WR</td>
+<td style="text-align: right;">99,3 %</td>
+<td style="text-align: right;">92,7 %</td>
+<td style="text-align: right;">96,8 %</td>
+<td style="text-align: right;">100,0 %</td>
+<td style="text-align: right;">97,7 %</td>
+<td style="text-align: right;">90,2 %</td>
+<td style="text-align: right;">66,2 %</td>
+</tr>
+<tr>
+<td>WG</td>
+<td style="text-align: right;">99,7 %</td>
+<td style="text-align: right;">98,3 %</td>
+<td style="text-align: right;">97,7 %</td>
+<td style="text-align: right;">98,4 %</td>
+<td style="text-align: right;">97,3 %</td>
+<td style="text-align: right;">94,5 %</td>
+<td style="text-align: right;">76,2 %</td>
+</tr>
+<tr>
+<td>UB</td>
+<td style="text-align: right;">99,4 %</td>
+<td style="text-align: right;">83,0 %</td>
+<td style="text-align: right;">90,9 %</td>
+<td style="text-align: right;">99,8 %</td>
+<td style="text-align: right;">94,5 %</td>
+<td style="text-align: right;">77,3 %</td>
+<td style="text-align: right;">40,9 %</td>
+</tr>
+<tr>
+<td>UR</td>
+<td style="text-align: right;">99,7 %</td>
+<td style="text-align: right;">76,1 %</td>
+<td style="text-align: right;">88,4 %</td>
+<td style="text-align: right;">100,0 %</td>
+<td style="text-align: right;">92,3 %</td>
+<td style="text-align: right;">70,1 %</td>
+<td style="text-align: right;">34,8 %</td>
+</tr>
+<tr>
+<td>UG</td>
+<td style="text-align: right;">99,8 %</td>
+<td style="text-align: right;">94,6 %</td>
+<td style="text-align: right;">95,2 %</td>
+<td style="text-align: right;">95,7 %</td>
+<td style="text-align: right;">94,0 %</td>
+<td style="text-align: right;">86,4 %</td>
+<td style="text-align: right;">53,5 %</td>
+</tr>
+<tr>
+<td>BR</td>
+<td style="text-align: right;">98,6 %</td>
+<td style="text-align: right;">85,7 %</td>
+<td style="text-align: right;">95,9 %</td>
+<td style="text-align: right;">100,0 %</td>
+<td style="text-align: right;">95,6 %</td>
+<td style="text-align: right;">82,9 %</td>
+<td style="text-align: right;">50,8 %</td>
+</tr>
+<tr>
+<td>BG</td>
+<td style="text-align: right;">99,2 %</td>
+<td style="text-align: right;">94,0 %</td>
+<td style="text-align: right;">94,4 %</td>
+<td style="text-align: right;">99,7 %</td>
+<td style="text-align: right;">97,0 %</td>
+<td style="text-align: right;">88,1 %</td>
+<td style="text-align: right;">62,2 %</td>
+</tr>
+<tr>
+<td>RG</td>
+<td style="text-align: right;">99,5 %</td>
+<td style="text-align: right;">93,4 %</td>
+<td style="text-align: right;">93,8 %</td>
+<td style="text-align: right;">99,9 %</td>
+<td style="text-align: right;">96,1 %</td>
+<td style="text-align: right;">87,9 %</td>
+<td style="text-align: right;">63,4 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Las cuatro primeras columnas son probabilidades marginales. Las tres últimas exigen que se cumpla todo. Para cada definición se mantiene el mismo corte de cartas del bot. Un mazo de hechizos puede funcionar bien con menos cuerpos y una lista lenta puede necesitar más interacción que este mínimo.</p>
+<h2>Experimentos de mesa</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Rivales o modelo</th>
+<th style="text-align: right;">N</th>
+<th style="text-align: right;">Jugables</th>
+<th style="text-align: right;">Calidad</th>
+<th style="text-align: right;">Cuerpos</th>
+<th style="text-align: right;">≥8</th>
+<th style="text-align: right;">Viable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>libre</td>
+<td style="text-align: right;">16384</td>
+<td style="text-align: right;">30,59</td>
+<td style="text-align: right;">7,10</td>
+<td style="text-align: right;">14,48</td>
+<td style="text-align: right;">5,77</td>
+<td style="text-align: right;">86,2 %</td>
+</tr>
+<tr>
+<td>sin euros</td>
+<td style="text-align: right;">3072</td>
+<td style="text-align: right;">30,33</td>
+<td style="text-align: right;">7,08</td>
+<td style="text-align: right;">14,46</td>
+<td style="text-align: right;">5,66</td>
+<td style="text-align: right;">86,0 %</td>
+</tr>
+<tr>
+<td>tesoro</td>
+<td style="text-align: right;">3072</td>
+<td style="text-align: right;">31,31</td>
+<td style="text-align: right;">7,15</td>
+<td style="text-align: right;">14,69</td>
+<td style="text-align: right;">6,01</td>
+<td style="text-align: right;">88,2 %</td>
+</tr>
+<tr>
+<td>bombas</td>
+<td style="text-align: right;">3072</td>
+<td style="text-align: right;">30,57</td>
+<td style="text-align: right;">7,07</td>
+<td style="text-align: right;">14,53</td>
+<td style="text-align: right;">5,42</td>
+<td style="text-align: right;">86,8 %</td>
+</tr>
+<tr>
+<td>negro</td>
+<td style="text-align: right;">3072</td>
+<td style="text-align: right;">30,48</td>
+<td style="text-align: right;">7,09</td>
+<td style="text-align: right;">14,53</td>
+<td style="text-align: right;">5,72</td>
+<td style="text-align: right;">87,0 %</td>
+</tr>
+<tr>
+<td>alternativa</td>
+<td style="text-align: right;">4096</td>
+<td style="text-align: right;">30,71</td>
+<td style="text-align: right;">7,10</td>
+<td style="text-align: right;">14,49</td>
+<td style="text-align: right;">5,77</td>
+<td style="text-align: right;">86,5 %</td>
+</tr>
+<tr>
+<td>ruido 0.3</td>
+<td style="text-align: right;">3072</td>
+<td style="text-align: right;">31,12</td>
+<td style="text-align: right;">7,14</td>
+<td style="text-align: right;">14,45</td>
+<td style="text-align: right;">5,98</td>
+<td style="text-align: right;">86,0 %</td>
+</tr>
+<tr>
+<td>ruido 1.15</td>
+<td style="text-align: right;">3072</td>
+<td style="text-align: right;">29,79</td>
+<td style="text-align: right;">7,05</td>
+<td style="text-align: right;">14,48</td>
+<td style="text-align: right;">5,51</td>
+<td style="text-align: right;">84,4 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Cuando los rivales priorizan euros, pueden dejar pasar mejores cartas de juego. El asiento medido nunca consulta el precio. «Negro» asigna una preferencia moderada por ese color a varios rivales mientras nuestro asiento queda abierto.</p>
+<h2>Tres a cinco colores</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Plan</th>
+<th style="text-align: right;">Jugables</th>
+<th style="text-align: right;">Calidad</th>
+<th style="text-align: right;">Fijadores</th>
+<th style="text-align: right;">Viable</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WUB</td>
+<td style="text-align: right;">33,42</td>
+<td style="text-align: right;">7,32</td>
+<td style="text-align: right;">3,14</td>
+<td style="text-align: right;">51,2 %</td>
+</tr>
+<tr>
+<td>WUR</td>
+<td style="text-align: right;">34,13</td>
+<td style="text-align: right;">7,29</td>
+<td style="text-align: right;">3,35</td>
+<td style="text-align: right;">53,5 %</td>
+</tr>
+<tr>
+<td>WUG</td>
+<td style="text-align: right;">34,17</td>
+<td style="text-align: right;">7,24</td>
+<td style="text-align: right;">4,66</td>
+<td style="text-align: right;">76,7 %</td>
+</tr>
+<tr>
+<td>WBR</td>
+<td style="text-align: right;">32,40</td>
+<td style="text-align: right;">7,30</td>
+<td style="text-align: right;">3,61</td>
+<td style="text-align: right;">59,4 %</td>
+</tr>
+<tr>
+<td>WBG</td>
+<td style="text-align: right;">32,77</td>
+<td style="text-align: right;">7,28</td>
+<td style="text-align: right;">4,72</td>
+<td style="text-align: right;">78,2 %</td>
+</tr>
+<tr>
+<td>WRG</td>
+<td style="text-align: right;">33,53</td>
+<td style="text-align: right;">7,27</td>
+<td style="text-align: right;">4,68</td>
+<td style="text-align: right;">77,3 %</td>
+</tr>
+<tr>
+<td>UBR</td>
+<td style="text-align: right;">33,47</td>
+<td style="text-align: right;">7,28</td>
+<td style="text-align: right;">3,69</td>
+<td style="text-align: right;">52,5 %</td>
+</tr>
+<tr>
+<td>UBG</td>
+<td style="text-align: right;">33,91</td>
+<td style="text-align: right;">7,26</td>
+<td style="text-align: right;">4,63</td>
+<td style="text-align: right;">73,4 %</td>
+</tr>
+<tr>
+<td>URG</td>
+<td style="text-align: right;">34,32</td>
+<td style="text-align: right;">7,23</td>
+<td style="text-align: right;">5,01</td>
+<td style="text-align: right;">74,9 %</td>
+</tr>
+<tr>
+<td>BRG</td>
+<td style="text-align: right;">33,14</td>
+<td style="text-align: right;">7,30</td>
+<td style="text-align: right;">4,83</td>
+<td style="text-align: right;">75,3 %</td>
+</tr>
+<tr>
+<td>WUBR</td>
+<td style="text-align: right;">34,74</td>
+<td style="text-align: right;">7,48</td>
+<td style="text-align: right;">3,97</td>
+<td style="text-align: right;">18,4 %</td>
+</tr>
+<tr>
+<td>WUBG</td>
+<td style="text-align: right;">35,06</td>
+<td style="text-align: right;">7,45</td>
+<td style="text-align: right;">4,91</td>
+<td style="text-align: right;">33,3 %</td>
+</tr>
+<tr>
+<td>WURG</td>
+<td style="text-align: right;">35,36</td>
+<td style="text-align: right;">7,42</td>
+<td style="text-align: right;">5,02</td>
+<td style="text-align: right;">35,0 %</td>
+</tr>
+<tr>
+<td>WBRG</td>
+<td style="text-align: right;">34,46</td>
+<td style="text-align: right;">7,48</td>
+<td style="text-align: right;">5,05</td>
+<td style="text-align: right;">34,4 %</td>
+</tr>
+<tr>
+<td>UBRG</td>
+<td style="text-align: right;">35,17</td>
+<td style="text-align: right;">7,45</td>
+<td style="text-align: right;">5,09</td>
+<td style="text-align: right;">35,7 %</td>
+</tr>
+<tr>
+<td>WUBRG</td>
+<td style="text-align: right;">36,17</td>
+<td style="text-align: right;">7,62</td>
+<td style="text-align: right;">5,15</td>
+<td style="text-align: right;">6,8 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Este experimento busca fijación activamente. La calidad ignora el coste de no poder lanzar las cartas. La estructura pide tres fijadores por cada color adicional sobre dos y no distingue todas las combinaciones de fuentes. Es una aproximación optimista para bases exigentes. Usa el cálculo de maná para decidir la lista.</p>
+<h2>Convergencia</h2>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Prefijo</th>
+<th style="text-align: right;">N</th>
+<th style="text-align: right;">Calidad</th>
+<th style="text-align: right;">Jugables</th>
+<th style="text-align: right;">Viable</th>
+<th style="text-align: right;">EE fracción</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>n512</td>
+<td style="text-align: right;">512</td>
+<td style="text-align: right;">7,11</td>
+<td style="text-align: right;">30,55</td>
+<td style="text-align: right;">85,0 %</td>
+<td style="text-align: right;">0,02</td>
+</tr>
+<tr>
+<td>n2048</td>
+<td style="text-align: right;">2048</td>
+<td style="text-align: right;">7,11</td>
+<td style="text-align: right;">30,72</td>
+<td style="text-align: right;">86,2 %</td>
+<td style="text-align: right;">0,01</td>
+</tr>
+<tr>
+<td>n8192</td>
+<td style="text-align: right;">8192</td>
+<td style="text-align: right;">7,10</td>
+<td style="text-align: right;">30,65</td>
+<td style="text-align: right;">86,5 %</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+<tr>
+<td>libre</td>
+<td style="text-align: right;">16384</td>
+<td style="text-align: right;">7,10</td>
+<td style="text-align: right;">30,59</td>
+<td style="text-align: right;">86,2 %</td>
+<td style="text-align: right;">0,00</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los prefijos son anidados. En el resultado central, el error estándar binomial aproximado de viabilidad es ±0,27 puntos porcentuales, o unos ±0,53 puntos para un margen normal del 95 %. En 1.536 mesas puede llegar a ±2,5 puntos al 95 %. Solo miden ruido Monte Carlo, no errores del modelo.</p></section><section id="modelo"><h2>Qué mide el simulador</h2>
+<p><strong>101.888 drafts completos en 49 escenarios</strong> con siete rivales y un asiento medido. Se reutilizan semillas entre escenarios para facilitar comparaciones. No son 101.888 observaciones independientes de comportamiento humano. El escenario abierto central contiene 16.384 mesas. Cada una simula 24 sobres, 360 cartas y 45 decisiones por persona. NumPy, semilla inicial 20261213, bloques de 512, semilla inicial más el desplazamiento de cada bloque.</p>
+<h2>Del sobre al mazo</h2>
+<ul>
+<li>Se muestrean dos impresiones distintas entre 242 para cada color. Una por cada otra posición, con Future y Alchemy mutuamente excluyentes. Las marginales y la alternativa se describen en inventario. Los sobres se reponen entre sí. No se presupone que una caja evite duplicados.</li>
+<li>Los ocho asientos eligen simultáneamente y los sobres rotan en sentidos alternos. Los rivales mezclan ocho perfiles equiprobables. Flexible, bombas, sinergia, aceleración, ventaja, euros, curva y preferencia aleatoria de color. La preferencia puede perder ante las cartas que realmente llegan. No ven cartas ocultas. La adaptación se basa en los picks propios y las opciones disponibles, sin memoria explícita de lo que faltaba en un sobre visto.</li>
+<li>La nota de mazo es la base. El bot acumula afinidad por los colores elegidos ponderando la nota menos cuatro entre 0,1 y 4. Penaliza salirse de los dos preferidos en 0,29 por decisión hasta un máximo de 4,7. El perfil de bombas acepta más cambios. Los empates iniciales entre colores se aleatorizan con semilla. Una elección multicolor arranca con una penalización de 0,64 por color adicional que disminuye a 0,15.</li>
+<li>El bot favorece huecos de curva, cuerpos y respuestas, rebaja la cuarta carta de seis o más y suma afinidad por apoyos y recompensas acumulados en diez familias. Son etiquetas aproximadas de reglas y funciones. Los pesos exactos se publican en sim.py y features.py. Se añade ruido normal con desviación 0,68. Las pruebas alternativas usan 0,30 y 1,15.</li>
+<li>Solo el perfil monetario suma hasta 8 puntos de utilidad, mediante 1,95 × ln(1 + tendencia en euros) para el acabado simulado. La nota de cada carta y el asiento medido nunca incorporan precio. La alternativa de colación cambia marginales y mantiene la mezcla de acabados condicional por carta del caso base para este perfil.</li>
+<li>El escenario libre prueba al final las diez parejas sobre las mismas 45 cartas y escoge la de mejor equilibrio según calidad, estructura, jugables y curva. Es una ventaja de selección frente a comprometerse. La estrategia de base fija un color, bonifica elegirlo y prueba cuatro parejas. Forzar mono, pareja o más colores fija los colores desde el comienzo y penaliza en cinco puntos lo que queda fuera. A partir de tres colores añade 1,55 por fijador.</li>
+</ul>
+<h2>Qué se cuenta</h2>
+<p>Jugable significa una carta no tierra ni conspiración, evaluada con al menos cinco, pagable según el coste modelado y sin banquillo como primer rol. La columna mide opciones entre las 45. Para el corte de 23 se suma 0,46 por cuerpo temprano, 0,33 por cuerpo, 0,36 por respuesta y se resta 0,27 por coste seis o más. La <strong>calidad</strong> es la suma de las notas originales de las 23 seleccionadas dividida entre 23. Los huecos sin cubrir cuentan como cero. No se simulan partidas.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Estructura</th>
+<th style="text-align: right;">Jugables</th>
+<th style="text-align: right;">Cuerpos</th>
+<th style="text-align: right;">Cuerpos hasta 3</th>
+<th style="text-align: right;">Respuestas</th>
+<th style="text-align: right;">Máximo de coste 6+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flexible</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Central</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">5</td>
+</tr>
+<tr>
+<td>Exigente</td>
+<td style="text-align: right;">23</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">4</td>
+</tr>
+</tbody>
+</table></div>
+<p>Los cuerpos incluyen algunos hechizos que dan fichas. Se cuenta una carta, sin multiplicar por el número de fichas. Las respuestas incluyen condicionales y barridos. Para tres, cuatro y cinco colores se exigen además tres, seis y nueve fijadores respectivamente, contando tierras compatibles y hechizos de fijación seleccionados. Un Tesoro no equivale a una fuente permanente. Un mazo que pase el corte puede perder por sus fuentes. La simulación no comprueba por sí sola el maná de cada mano.</p>
+<h2>Apertura, pase y adquisición</h2>
+<p>Para una impresión con probabilidad p por sobre, abrirla personalmente al menos una vez es 1 − (1 − p)³. Aparecer en la mesa usa el mismo cálculo con exponente 24. Los otros eventos cuentan drafts distintos en el asiento focal. Recibir incluye cualquier pase después de la apertura, incluida una vuelta. Ver o poder elegir es la unión de abrir y recibir. Ver tarde empieza en el sexto pick de cada ronda. Elegir exige que el bot realmente la tome. Ninguna de estas magnitudes implica que acabe en las 40.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Carta</th>
+<th style="text-align: right;">Abrir en tres</th>
+<th style="text-align: right;">Mesa</th>
+<th style="text-align: right;">Recibir</th>
+<th style="text-align: right;">Poder elegir</th>
+<th style="text-align: right;">Elegida</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sol Ring</td>
+<td style="text-align: right;">2,46 %</td>
+<td style="text-align: right;">18,06 %</td>
+<td style="text-align: right;">0,19 %</td>
+<td style="text-align: right;">2,66 %</td>
+<td style="text-align: right;">2,40 %</td>
+</tr>
+<tr>
+<td>Cast Down</td>
+<td style="text-align: right;">2,46 %</td>
+<td style="text-align: right;">18,06 %</td>
+<td style="text-align: right;">4,29 %</td>
+<td style="text-align: right;">6,63 %</td>
+<td style="text-align: right;">2,45 %</td>
+</tr>
+<tr>
+<td>Aven Fisher</td>
+<td style="text-align: right;">2,46 %</td>
+<td style="text-align: right;">18,06 %</td>
+<td style="text-align: right;">13,49 %</td>
+<td style="text-align: right;">14,72 %</td>
+<td style="text-align: right;">2,06 %</td>
+</tr>
+<tr>
+<td>Toralf's Disciple</td>
+<td style="text-align: right;">0,11 %</td>
+<td style="text-align: right;">0,89 %</td>
+<td style="text-align: right;">0,09 %</td>
+<td style="text-align: right;">0,20 %</td>
+<td style="text-align: right;">0,05 %</td>
+</tr>
+</tbody>
+</table></div>
+<p>Una carta rara de ver puede tener pocas decenas de observaciones. Las probabilidades empíricas pueden superar ligeramente la apertura teórica por ruido. En freq.json cada vector trae conteos de mesa, apertura propia, vista, tardía, elegida, recibida y total, en ese orden. Las tasas condicionales en el CSV usan denominadores también simulados.</p>
+<h2>Límites que cambian la decisión</h2>
+<p>Se abstraen los picks especiales de Agent of Acquisitions y Cogwork Librarian. Las conspiraciones se eligen pero no se optimiza su efecto. Los bots no resuelven el texto de playtest, el combate, el banquillo ni la persecución de combos concretos. Los costes híbridos, aventuras, activaciones, contadores y costes alternativos se aproximan. Se corrigen casos de impacto como los Pactos, Plaxmanta, Azorius Herald y Crashing Footfalls. Para admitir una carta se mira el coste funcional de referencia, no la identidad de Commander. Los porcentajes son útiles para comparar restricciones de construcción. No predicen victorias ni la metapartida local.</p></section><section id="inventario"><h2>Inventario y probabilidad de apertura</h2>
+<p><strong>1.837 impresiones, 1.837 nombres, 1.837 identificadores Oracle y 1.936 combinaciones de impresión y acabado.</strong> La diferencia son 99 números que pueden salir normales o foil. Usa el ID de impresión para cruzar datos y el ID Oracle para agrupar reglas. Dos cartas con nombres diferentes y habilidades equivalentes siguen siendo dos opciones del draft. Una aventura y su criatura cuentan juntas.</p>
+<h2>Qué sale en un sobre</h2>
+<p>La <a href="https://magic.wizards.com/en/news/feature/whats-inside-mystery-booster-2">composición oficial y la lista de reimpresiones de Wizards</a> se complementan con el <a href="https://media.wizards.com/2024/downloads/card-sets/MB2_Cardlist_08192024.pdf">listado oficial numerado</a> y la <a href="https://magic.wizards.com/en/products/mystery-booster-2/card-image-gallery">galería</a>.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Posición</th>
+<th style="text-align: right;">Cartas por sobre</th>
+<th style="text-align: right;">Impresiones distintas</th>
+<th>Acabado en MB2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blanco, azul, negro, rojo y verde con sello</td>
+<td style="text-align: right;">2 de cada color</td>
+<td style="text-align: right;">5 × 242</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td>Multicolor, artefactos y tierras con sello</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">121</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td>Rara o mítica con sello</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">121</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td>Borde blanco, 1 a 121</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">121</td>
+<td>Normal</td>
+</tr>
+<tr>
+<td>Future Sight o Alchemy, 122 a 264</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">143</td>
+<td>Según la hoja</td>
+</tr>
+<tr>
+<td>Playtest, 1 a 121 en el PDF, 501 a 621 en Scryfall</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">121</td>
+<td>Normal</td>
+</tr>
+</tbody>
+</table></div>
+<p>El <a href="https://magic.wizards.com/en/news/feature/the-nonsense-files-designing-mystery-booster-2-for-draft">artículo de diseño de Draft</a> detalla 51 raras o míticas entre las 121 de borde blanco y 70 entre las 121 Future Sight normales. Con selección uniforme dentro de cada hoja son el 42,15 % y el 57,85 %, próximos al 40 % y 60 % del anuncio. <a href="https://magic.wizards.com/en/news/feature/the-nonsense-files-the-many-frames-of-mystery-booster-2">El artículo sobre marcos</a> explica que retiraron 22 cartas para la hoja foil. El PDF identifica las 22 normales exclusivas (122 a 143), las 99 comunes a ambas hojas (144 a 242), las 15 Future Sight exclusivas foil (243 a 257) y las siete Alchemy con bellota (258 a 264), también exclusivas foil.</p>
+<h2>Modelo de aparición</h2>
+<ul>
+<li>Cada impresión en una posición ordinaria tiene probabilidad marginal 1/121 por sobre. Las dos cartas de cada color se modelan con un conjunto agregado de 242. El reparto físico A/B, la secuencia de fábrica y las correlaciones dentro de una caja quedan sin verificar.</li>
+<li>El supuesto central da un 4,5 % a la hoja especial completa. El porcentaje exacto no es público. Con 121 posiciones uniformes resultan 4,24 % de Future Sight foil y 0,26 % de Alchemy por sobre, compatibles con los límites oficiales de menos del 5 % y del 1 %. Una carta exclusiva foil tiene 0,045/121 de aparecer por sobre. Una exclusiva normal del marco Future tiene 0,955/121. Si admite ambos acabados, la suma es 1/121.</li>
+<li>La alternativa de <a href="https://mtgjson.com/api/v5/MB2.json">MTGJSON MB2</a> pondera 94,7 % normal, 4,5 % Future foil y 0,8 % Alchemy. Fuerza 60 % y 40 % de raras y míticas en Future normal y borde blanco. Es una reconstrucción alternativa. En ambos escenarios se repone Essence of Ajani.</li>
+<li>En los datos, p_pack y p_pack_alt suman 15 por separado. p_finish desglosa p_pack por acabado. Para n sobres independientes la probabilidad de ver al menos una copia al abrir es 1 − (1 − p_pack)ⁿ. El cálculo de n = 24 describe toda la mesa antes de escoger. La competencia por cada carta cambia radicalmente el resultado individual.</li>
+</ul>
+<h2>Auditoría de cobertura</h2>
+<p>Las ocho tablas de Wizards dan 1.451 reimpresiones con sello. Se identificaron todas mediante el nombre normalizado de la carta o su primera cara y la asignación de hoja de <a href="https://mtgjson.com/api/v5/PLST.json">MTGJSON</a>. En 1.403 coincide también el prefijo del número de <a href="https://scryfall.com/sets/plst">The List en Scryfall</a>. Las 48 diferencias conservan tanto el código original de Wizards como la numeración de catálogo. Entre ellas hay alias como DAR y DOM y productos vinculados como MOM y MOC. El código de la tabla por sí solo puede llevar a otra impresión.</p>
+<p><strong>Aven Fisher</strong> completa la hoja azul de 242. Falta en la tabla web y se incluye como suplemento por su <a href="https://scryfall.com/card/plst/ODY-63/aven-fisher">impresión PLST ODY-63</a> y su asignación en MTGJSON. Exhaustion y Pillaging Horde son raras según sus impresiones de Portal pero están en las posiciones de color de MTGJSON. Clasificamos la posición independientemente de la rareza impresa.</p>
+<p>Las 385 cartas de <a href="https://scryfall.com/sets/mb2">Scryfall MB2</a> coinciden por número y nombre normalizado de la cara principal con el PDF. Las diez reimpresiones reajustadas que figuran al final del PDF ya están en las tablas con sello y no se suman otra vez. <a href="https://magic.wizards.com/en/news/feature/mystery-booster-2-release-notes">Las notas oficiales</a> confirman 121 playtests, incluida Essence of Ajani, emblema que falta en la hoja de 120 playtests de MTGJSON.</p>
+<p>Se restringieron 22 registros con acabados adicionales en Scryfall al acabado disponible en estos sobres. De ellos, 17 son Future normales exclusivas, dos solo foil en MB2 (Arcane Signet y Command Tower), y tres son reimpresiones selladas (Angel of Vitality, Shattered Angel y Frenetic Sliver). Se mantiene por separado la identificación comercial de Cardmarket. Los 1.837 registros disponen de ID de impresión y Oracle, colores e identidad, valor de maná y enlace a imagen. Un coste vacío o la ausencia de habilidades en el texto pueden ser genuinos.</p>
+<h2>Reproducción</h2>
+<p>En una carpeta limpia con curl, ejecutar uv run catalog_mb2.py y después python audit_pdf.py con pdftotext en PATH. La primera operación consulta <a href="https://scryfall.com/docs/api/bulk-data">Scryfall Default Cards</a>, Wizards y MTGJSON, y genera base.json y reconciliation.json. La segunda descarga el PDF, compara las 385 entradas y verifica las diez reajustadas. Para regenerar la foto publicada se recomienda usar los datos incluidos. Los servicios externos cambian. Corte de Scryfall del 13 de diciembre de 2026 a las 10:06 UTC, MTGJSON 5.3.0 del 12 de diciembre.</p></section><section id="precios"><h2>Cardmarket · precios por edición y acabado</h2>
+<p><strong>1936 de 1936 acabados</strong> con tendencia en euros, en 1837 impresiones. Fecha de la <a href="https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_1.json">guía</a> 2026-12-12T02:44:28+0100. El <a href="https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_1.json">catálogo de cartas sueltas</a> se generó el 2026-12-11T13:23:21+0100. Cardmarket indica que <a href="https://news.cardmarket.com/en/Magic/were-making-the-price-guide-and-product-catalogue-available-for-download">actualiza la guía diariamente</a>. Esta copia es estática. El cruce de precios se ejecuta por separado y no determina ninguna nota de potencia.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Acabado</th>
+<th style="text-align: right;">En sobres</th>
+<th style="text-align: right;">Tendencia</th>
+<th style="text-align: right;">Media 7 días</th>
+<th style="text-align: right;">Mínimo</th>
+<th style="text-align: right;">Sin ninguna métrica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Normal</td>
+<td style="text-align: right;">1815</td>
+<td style="text-align: right;">1815</td>
+<td style="text-align: right;">1815</td>
+<td style="text-align: right;">1815</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>Foil</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">121</td>
+<td style="text-align: right;">0</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sin tendencia</strong> · Ningún caso.</p>
+<p>La <a href="https://apiv2.cardmarket.com/ws/documentation/API_2.0%3APriceGuide">documentación de las métricas</a> distingue la tendencia del mercado de la media de ventas en siete días y del precio mínimo ofertado. Se excluyen nulos, ceros y acabados ajenos a los sobres. El mínimo general puede incluir ofertas foil. La columna low de una fila normal se refiere a ese mínimo general. En las filas foil, low, trend y avg7 proceden exclusivamente de los campos con sufijo -foil. Los datos no ajustan por idioma, estado de tu ejemplar ni envío. No garantizan liquidez ni una venta a ese importe. Los valores extremos, especialmente en foil, pueden proceder de muy pocas operaciones. La guía no ofrece aquí el número de ventas.</p>
+<h2>Identificación</h2>
+<p>Se exige categoría Magic Single y coincidencia de nombre completo o de la primera cara tras normalizar puntuación y acentos. El ID de Scryfall se conserva en scryfall_cardmarket_id. cardmarket_id identifica el producto comercial usado. El <a href="https://magic.wizards.com/en/news/feature/whats-inside-mystery-booster-2">inventario de Wizards</a> determina la pertenencia al sobre. Un precio por sí solo no prueba que exista un acabado en esta tirada.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Categoría comercial</th>
+<th style="text-align: right;">ID de expansión</th>
+<th style="text-align: right;">Impresiones</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.cardmarket.com/en/Magic/Products/Singles/Mystery-Booster-2">Mystery Booster 2</a></td>
+<td style="text-align: right;">5854</td>
+<td style="text-align: right;">264</td>
+</tr>
+<tr>
+<td><a href="https://www.cardmarket.com/en/Magic/Products/Singles/Mystery-Booster-2-Playtest-Cards">Mystery Booster 2 Playtest Cards</a></td>
+<td style="text-align: right;">5878</td>
+<td style="text-align: right;">121</td>
+</tr>
+<tr>
+<td><a href="https://www.cardmarket.com/en/Magic/Products/Singles/Mystery-Booster-2-Reprints-from-Across-Magics-History">Mystery Booster 2 Reprints from Across Magics History</a></td>
+<td style="text-align: right;">5911</td>
+<td style="text-align: right;">1452</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>1777 identificadores coinciden directamente con Scryfall, nombre y categoría comercial.</li>
+<li>58 usan la coincidencia única dentro de la expansión de MB2 porque Scryfall enlaza otra edición comercial de la misma referencia de The List. Por ejemplo, Rushing River usa el producto 792777.</li>
+<li>2 discrepancias de nombre dentro de la expansión. Shared Summons corresponde al 792882. El 792883 se llama Shattered Angel. Para <a href="https://www.cardmarket.com/en/Magic/Cards/Silvergill-Douser/Versions">Silvergill Douser</a> se usa 798951, con el nombre correcto, y se excluye la grafía alternativa Silvergil Douser. Las dos fichas tienen precios y se mantienen separadas.</li>
+<li>Entradas comerciales fuera del cruce por nombre y expansión del inventario jugable · Iymrith, Desert Doom (791815), Call to the Feast (791938), Silvergil Douser (792912), Goreclaw, Terror of Qal Sisma (804331).</li>
+</ul>
+<p>El archivo precios.csv permite auditar cada combinación y su enlace. No se han revisado manualmente todos los anuncios. En las entradas PLST conviene cotejar marco, símbolo y arte con el ejemplar. Los enlaces identifican el producto y no fijan los filtros del vendedor.</p>
+<h2>Repetición</h2>
+<p>Ejecuta <code>python precios.py base.json --out mercado</code> sobre el inventario original con los acabados del sobre. Se descargan solo los dos archivos públicos si faltan en mercado/raw. Usa <code>--refresh</code> para renovarlos. Las fechas y huellas SHA-256 constan en precios.json. El proveedor actualiza los archivos en las mismas URL, de modo que para repetir exactamente los cálculos con este corte se incluyen los precios ya cruzados.</p></section><section id="metodo"><h2>Cómo leer las notas</h2>
+<p>Cada nota responde a una pregunta de <strong>duelo a 20 vidas</strong>. Si puedes pagar la carta en una baraja normal de sus colores, ¿cuánto aporta a tus 40? Se valoraron sus costes reales, impacto inmediato, cuerpo y evasión, flexibilidad, intercambios, dependencia de otras piezas y facilidad de repetir su efecto. Las cartas que se juegan fuera de la biblioteca se puntúan por su contribución a la partida. El precio no forma parte del cálculo.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Nota</th>
+<th>Tier</th>
+<th>Decisión de partida</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10</td>
+<td>S</td>
+<td>Bomba capaz de transformar la partida</td>
+</tr>
+<tr>
+<td>9 a 9,5</td>
+<td>S</td>
+<td>Premium</td>
+</tr>
+<tr>
+<td>8 a 8,5</td>
+<td>A</td>
+<td>Prioridad alta</td>
+</tr>
+<tr>
+<td>7 a 7,5</td>
+<td>B</td>
+<td>Fuerte</td>
+</tr>
+<tr>
+<td>6 a 6,5</td>
+<td>C</td>
+<td>Sólida</td>
+</tr>
+<tr>
+<td>5 a 5,5</td>
+<td>D</td>
+<td>Jugable</td>
+</tr>
+<tr>
+<td>4 a 4,5</td>
+<td>E</td>
+<td>Depende del contexto</td>
+</tr>
+<tr>
+<td>3 a 3,5</td>
+<td>F</td>
+<td>Desaconsejada</td>
+</tr>
+<tr>
+<td>0 a 2,5</td>
+<td>F</td>
+<td>Prácticamente injugable</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Qué se decidió a mano</h2>
+<p>Se fijaron doce referencias comunes antes de asignar 40 lotes de entre 40 y 49 cartas. Los cuatro responsables puntuaron conjuntos diferentes. Las 1.837 impresiones tienen nota, roles y apunte táctico individuales. Se revisó cada tramo por comparación de extremos y por función, incluidos los hechizos caros, las cartas que piden un segundo color sin mostrarlo en el coste y las sinergias que dependen de pocas piezas. Las notas son juicios editoriales del equipo de agentes, sin datos de victorias. No se asignó una prima por precio, marco, rareza o condición legendaria.</p>
+<p>La segunda lectura independiente cubrió las hojas de otros evaluadores y contrastó las propias con la distribución total. Se recogen 19 recomendaciones iniciales. La revisión de cierre conserva 33 decisiones documentadas, incluidas confirmaciones de notas y cambios de rol. El fichero changes.json contiene la última decisión y el motivo. Los lotes originales y sus huellas permiten ver qué cambió. No hubo cuatro evaluaciones independientes de cada impresión.</p>
+<h2>Qué se calcula</h2>
+<ul>
+<li><strong>Primer pick</strong> parte de la nota base. Resta 0,84 por color adicional del plan más sencillo y 0,27 por símbolo estricto repetido. Las tierras reciben el 48 % de esa penalización. Se suman 0,35 si no exige color y alcanza seis, y 0,22 por una respuesta de coste hasta tres. Se restan 0,6 por fuerte dependencia y 0,35 por coste siete o más. Se redondea a décimas entre cero y diez. Cogwork Librarian y Agent of Acquisitions tienen ajustes de draft y Command Tower se queda en cero.</li>
+<li><strong>Suelo y techo</strong> son escenarios aproximados de mal y buen encaje. La banda habitual de medio punto se ensancha con costes altos, motores, reglas experimentales y condiciones de soporte. En cartas de combo el techo puede representar la combinación ya montada. No es una probabilidad de reunirla.</li>
+<li><strong>Confianza</strong> refleja sensibilidad a efectos especiales, requisitos y número de colores. No equivale al tamaño de una muestra de partidas. Pros, contras y cambios de prioridad se derivan de la función dominante y del coste, con excepciones específicas. Usa el comentario de cada carta para interpretar los casos particulares.</li>
+<li><strong>Sinergias</strong> muestra piezas de líneas concretas y compañeros de función complementaria. Algunas conexiones son generales, como un instantáneo con un motor de hechizos o un equipo con un evasivo. No todas son combos autónomos ni tienen por qué jugarse las tres a la vez. Revisa los costes. La sección de combinaciones explica los requisitos de los bucles.</li>
+<li><strong>Independencia</strong> estima la necesidad de apoyo. Para los grupos A y B se indica la masa de la otra parte en 24 sobres, no lo que llegará a tu asiento. En otras cartas se usa la pareja compatible con mayor densidad en la primera familia detectada. La búsqueda identifica candidatos por texto y rol y puede incluir usos condicionales. El CSV de grupos permite auditar cada asignación.</li>
+</ul>
+<h2>Trazabilidad</h2>
+<p>Los nombres y Oracle representan 1.837 opciones diferentes para el inventario. Dos equivalentes funcionales con distinto nombre se mantienen separados, ya que el nombre puede ser relevante para las reglas. Las filas con varias caras se consideran una única elección y los acabados conservan su propio precio. En el catálogo se guardan por separado la impresión de Scryfall, el conjunto original de Wizards y el producto conciliado de Cardmarket. La cobertura de productos se comprobó contra los JSON públicos. El acceso automatizado a páginas individuales de Cardmarket devolvió 403 y no se dio por verificado dónde aterriza cada enlace en un navegador humano.</p>
+<p>La guía no impone precios ni garantiza disponibilidad. Los datos se pueden consultar sin sesión. Las imágenes de las fichas y los enlaces externos requieren conexión y dependen de sus proveedores.</p></section><section id="auditoria"><h2>Segunda lectura independiente · MB2</h2>
+<p>Se revisaron las notas y roles originales de los lotes de blanco, azul, negro, verde, rara, comodín, Future Sight, Alchemy y playtest, antes de los ajustes. Las hojas roja y de borde blanco, evaluadas por este revisor, solo sirven de comparación. Se examinaron los extremos, cartas con condiciones de color, diferencias de rol y comparables entre hojas. Es una revisión de coherencia, no otra puntuación completa ni una medida del rendimiento de juego.</p>
+<h2>Diferencias entre evaluadores</h2>
+<p>Comparación de las cinco hojas de 242 cartas. La media de cada hoja es también la ponderada dentro de ella por la hipótesis de dos cartas equiprobables. «Interacción» suma los códigos originales i o b, incluyendo respuestas condicionales, de banquillo y barridos. Las dos últimas columnas solo usan cartas con tipo criatura en la primera cara.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Hoja</th>
+<th style="text-align: right;">Media</th>
+<th style="text-align: right;">≥8</th>
+<th style="text-align: right;">Interacción</th>
+<th style="text-align: right;">Media interacción</th>
+<th style="text-align: right;">Media resto</th>
+<th style="text-align: right;">Criaturas de MV ≤3</th>
+<th style="text-align: right;">Criaturas de MV ≥4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>W</td>
+<td style="text-align: right;">6,20</td>
+<td style="text-align: right;">25</td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">7,05</td>
+<td style="text-align: right;">6,02</td>
+<td style="text-align: right;">6,13</td>
+<td style="text-align: right;">6,30</td>
+</tr>
+<tr>
+<td>U</td>
+<td style="text-align: right;">6,11</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">6,56</td>
+<td style="text-align: right;">6,04</td>
+<td style="text-align: right;">5,92</td>
+<td style="text-align: right;">6,53</td>
+</tr>
+<tr>
+<td>B</td>
+<td style="text-align: right;">6,14</td>
+<td style="text-align: right;">41</td>
+<td style="text-align: right;">66</td>
+<td style="text-align: right;">7,29</td>
+<td style="text-align: right;">5,70</td>
+<td style="text-align: right;">5,89</td>
+<td style="text-align: right;">6,27</td>
+</tr>
+<tr>
+<td>R</td>
+<td style="text-align: right;">5,91</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">72</td>
+<td style="text-align: right;">7,13</td>
+<td style="text-align: right;">5,39</td>
+<td style="text-align: right;">5,60</td>
+<td style="text-align: right;">6,06</td>
+</tr>
+<tr>
+<td>G</td>
+<td style="text-align: right;">6,17</td>
+<td style="text-align: right;">21</td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">6,62</td>
+<td style="text-align: right;">6,09</td>
+<td style="text-align: right;">6,24</td>
+<td style="text-align: right;">6,48</td>
+</tr>
+</tbody>
+</table></div>
+<p>La ventaja de negro en notas de 8 o más procede en buena parte de sus respuestas, 27 de las 41. En rojo son 31 de 34. En azul es 1 de 11. Allí el rebote temporal suele codificarse como tempo, aunque realmente gana carreras. Las cartas que giran criaturas tampoco cuentan como eliminación. No confundir la cifra de respuestas con la disponibilidad de jugadas defensivas. Tampoco todos los efectos que atacan artefactos sirven contra criaturas.</p>
+<p>La amplitud entre medias brutas es de 0,29 puntos. En particular, dar un cuarto de punto a toda la hoja roja cambiaría su lectura relativa sin cambiar las cartas. Conviene mostrar esa sensibilidad y evitar ordenar las hojas solo por diferencias tan pequeñas. No se recomienda igualar artificialmente las medias. Se debe preservar la concentración de daño directo rojo y de eliminación negra. A la inversa, el fondo rojo contiene mucho daño simétrico, mejoras sin cuerpo y cartas tribales o para tierras no básicas.</p>
+<h2>Propuestas antes del cierre</h2>
+<p>Son sugerencias editoriales adicionales para el responsable de las notas. El archivo final de cambios determina cuáles se adoptaron.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Carta</th>
+<th style="text-align: right;">Base inicial</th>
+<th style="text-align: right;">Propuesta</th>
+<th>Razón</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wicked Pact</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7</td>
+<td>Requiere exactamente dos objetivos no negros. Cinco vidas son el 25 % de la salida, muy distinto al coste de un removal normal.</td>
+</tr>
+<tr>
+<td>Sheoldred's Edict</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7,5</td>
+<td>Poder distinguir fichas ayuda, pero el oponente elige qué sacrificar dentro de la categoría.</td>
+</tr>
+<tr>
+<td>Dreadhound</td>
+<td style="text-align: right;">8,5</td>
+<td style="text-align: right;">8</td>
+<td>Cuerpo grande y drenaje sin evasión. Con menos criaturas o al ir por detrás no estabiliza igual que un barrido.</td>
+</tr>
+<tr>
+<td>Revenge of Ravens</td>
+<td style="text-align: right;">6,5</td>
+<td style="text-align: right;">7</td>
+<td>La carrera cambia dos vidas por cada atacante. Castiga fichas, varios cuerpos y evasión con más eficacia que en partidas multijugador.</td>
+</tr>
+<tr>
+<td>Penumbra Wurm</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7,5</td>
+<td>La segunda amenaza exige que muera. Siete manás y vulnerabilidad a rebote o exilio justifican prudencia.</td>
+</tr>
+<tr>
+<td>Sarulf's Packmate</td>
+<td style="text-align: right;">7,5</td>
+<td style="text-align: right;">8</td>
+<td>Un 3/3 que repone carta y reparte su coste entre dos turnos es una salida fiable con o sin rampa.</td>
+</tr>
+<tr>
+<td>Broken Wings</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">5</td>
+<td>Hay blancos valiosos, pero no todos los rivales presentan objetivos y la carta no cicla. Shredded Sails sí cicla.</td>
+</tr>
+<tr>
+<td>Murmuring Mystic</td>
+<td style="text-align: right;">7,5</td>
+<td style="text-align: right;">8</td>
+<td>Ya bloquea como 1/5 y cada instantáneo o conjuro crea una amenaza evasiva. Baja si no alcanzas densidad suficiente.</td>
+</tr>
+<tr>
+<td>Suq'Ata Firewalker</td>
+<td style="text-align: right;">7,5</td>
+<td style="text-align: right;">8</td>
+<td>Puede elegir cualquier objetivo sin autolesión. Su resistencia al daño rojo dirigido compensa el doble azul.</td>
+</tr>
+<tr>
+<td>Pirate's Prize</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6,5</td>
+<td>Divination cuesta un maná menos. El tesoro mejora el color y aplaza maná, sin acelerar hasta que pagas cuatro a velocidad de conjuro.</td>
+</tr>
+<tr>
+<td>Rapid Hybridization</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td>Un 3/3 contrario importa en la carrera. También puede rescatar valor de una criatura propia condenada.</td>
+</tr>
+<tr>
+<td>On Serra's Wings</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6,5</td>
+<td>La combinación de vigilancia, vuelo y vínculo vital puede voltear una carrera. Sigue expuesta a perder dos cartas.</td>
+</tr>
+<tr>
+<td>Akroma, Angel of Wrath</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7</td>
+<td>Con ocho manás y triple blanco es difícil lanzarla incluso en una base blanca. Prioridad mucho mayor con reanimación.</td>
+</tr>
+<tr>
+<td>Blatant Thievery</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td>Siete manás con triple azul por un permanente en duelo. La nota sube si hay rampa y objetivos caros.</td>
+</tr>
+<tr>
+<td>Xantcha, Sleeper Agent</td>
+<td style="text-align: right;">7,5</td>
+<td style="text-align: right;">6</td>
+<td>El rival recibe un 5/5 que bloquea y también puede activar el robo o sacrificarla. Buen plan de control, mala carrera terrestre.</td>
+</tr>
+<tr>
+<td>Mox Poison</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">8,5</td>
+<td>Cuatro activaciones seguras desde cero y sin otras fuentes de veneno. Excelente al inicio, peor cuando ya sobra maná.</td>
+</tr>
+<tr>
+<td>You Compleat Me</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">5,5</td>
+<td>Limita vidas a diez e impone pérdida recurrente. Antes de estabilizar puede decidir a favor del oponente.</td>
+</tr>
+<tr>
+<td>Maestros' Totally Safe Hideout</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">7,5</td>
+<td>Aporta tres colores pero exige sacrificar una criatura de fuerza dos para acelerar. Las tierras entran giradas.</td>
+</tr>
+<tr>
+<td>Puppet Strings</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7,5</td>
+<td>Gira un bloqueador o amenaza cada turno con independencia del color. La inversión recurrente lo deja por debajo de Goldmeadow Harrier.</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Restricciones para la simulación</h2>
+<ul>
+<li>Azorius Herald, Patagia Viper, Crypt Champion y Plaxmanta pierden el cuerpo sin el segundo color. Pact of Negation y Summoner's Pact no son hechizos gratis a efectos de elegir colores.</li>
+<li>Spectral Procession, Tower Above, Beseech the Queen y Flame Javelin se pueden lanzar fuera de su color por seis manás, de modo que usar su nota en color para cualquier mazo puede sobreestimarlos. Crashing Footfalls con valor de maná cero no da cuerpo en los primeros turnos al suspenderla.</li>
+<li>La elegibilidad automática por coste pasa por alto activaciones y condiciones del texto. No cuentes cada carta con fixing como fuente permanente de un tercer color. Silver Myr, Charcoal Diamond y ciclo de una sola básica son ejemplos. Los tesoros tampoco se reutilizan.</li>
+<li>En perfiles adaptativos conviene romper los empates iniciales entre colores al azar con semilla para evitar preferencias por el orden del código.</li>
+<li>Las conspiraciones son una ventaja externa al mazo de 40 y pueden imponer restricciones. Cartas que modifican el draft, como Agent of Acquisitions, se desvían de la hipótesis de 45 selecciones individuales. Cuando se abstraen sus efectos, esto limita la lectura por carta.</li>
+</ul>
+<h2>Draft Atlas · MB2 v1</h2>
+<p>Modelo de 8 personas, 3 sobres, 1 pick, 20 vidas, 40 cartas. Evaluación de la carta en mazo de sus colores habitual, sin precio, rareza, identidad de comandante ni bonus por ser leyenda. 10 bomba, 9 premium, 8 alta, 7 fuerte, 6 sólida, 5 jugable, 4 situacional, 3 desaconsejada, 0 a 2 casi nunca.
+Calibración previa a ciegas entre los equipos de inventario, precios e interfaz y contraste del responsable de análisis, en ese orden. Anclas finales por consenso redondeado al medio punto para todo el equipo, haya o no reimpresión aquí.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="Tabla desplazable"><table>
+<thead>
+<tr>
+<th>Carta</th>
+<th style="text-align: right;">Inventario</th>
+<th style="text-align: right;">Precios</th>
+<th style="text-align: right;">Interfaz</th>
+<th style="text-align: right;">Análisis</th>
+<th style="text-align: right;">Ancla</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Serra Angel</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr>
+<td>Doom Blade</td>
+<td style="text-align: right;">8.8</td>
+<td style="text-align: right;">8.5</td>
+<td style="text-align: right;">8.7</td>
+<td style="text-align: right;">8.5</td>
+<td style="text-align: right;">8.5</td>
+</tr>
+<tr>
+<td>Divination</td>
+<td style="text-align: right;">5.7</td>
+<td style="text-align: right;">6.3</td>
+<td style="text-align: right;">5.8</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td>Lightning Bolt</td>
+<td style="text-align: right;">9.2</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9.1</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Llanowar Elves</td>
+<td style="text-align: right;">7.8</td>
+<td style="text-align: right;">7.6</td>
+<td style="text-align: right;">7.7</td>
+<td style="text-align: right;">7.5</td>
+<td style="text-align: right;">7.5</td>
+</tr>
+<tr>
+<td>Mulldrifter</td>
+<td style="text-align: right;">8.8</td>
+<td style="text-align: right;">8.8</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Tatyova, Benthic Druid</td>
+<td style="text-align: right;">8.2</td>
+<td style="text-align: right;">8.4</td>
+<td style="text-align: right;">8.4</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8.5</td>
+</tr>
+<tr>
+<td>Wrath of God</td>
+<td style="text-align: right;">9.3</td>
+<td style="text-align: right;">9.1</td>
+<td style="text-align: right;">9.2</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td>Duress</td>
+<td style="text-align: right;">3.8</td>
+<td style="text-align: right;">4.1</td>
+<td style="text-align: right;">3.6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+</tr>
+<tr>
+<td>Blood Artist</td>
+<td style="text-align: right;">5.8</td>
+<td style="text-align: right;">5.3</td>
+<td style="text-align: right;">5.6</td>
+<td style="text-align: right;">5.5</td>
+<td style="text-align: right;">5.5</td>
+</tr>
+<tr>
+<td>Evolving Wilds</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6.8</td>
+<td style="text-align: right;">6.8</td>
+<td style="text-align: right;">6.5</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr>
+<td>Sol Ring</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">10</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Lotes independientes</h2>
+<p>Cada fichero de batches tiene 30 a 60 fichas en el orden de lot.py, sin depender de otros lotes. Una línea por cada grupo consecutivo de cinco, en tokens separados por espacio. Formato 8i 65ah 5s 10mc 45v. Dos cifras salvo 10 indican medios puntos. Rol dominante primero. Solo interacción que quite o neutralice amenazas cuenta como i. No confundir selección con ventaja neta. El cuerpo de criatura se detecta aparte. Usar notas específicas en notes por nombre y tabulación.
+r aceleración f fixing d robo neto m motor i respuesta b barrido g recuperación c cierre h defensa a amenaza t fichas p protección l selección v tempo s sinergia u utilidad k truco e evasión x banquillo.</p>
+<h2>Datos</h2>
+<p>cards.json lista de impresiones con id de Scryfall, slots y probabilidades marginales p_pack y p_finish. prices.json contiene date, source y prices por id (trend y foil en EUR). ratings.json por id con score, early, floor, ceiling, tier, confidence, why, pro, con, pivot, independence, roles, archetypes, synergies, p_pack, p_open, p_table, p_seen y p_picked. Una fila por impresión en atlas.csv. Nulos expresan datos ausentes.</p></section><section id="datos"><h2>Datos y reproducción</h2><p>Corte del 13 de diciembre de 2026. La tendencia de Cardmarket corresponde al 12 de diciembre. El ZIP incluye los scripts en Python, las entradas y los informes. Empieza por README.md.</p><div class="dl"><a href="../data/atlas.zip" download>Estudio, datos y scripts · ZIP ↓</a><a href="../data/atlas.csv" download>Todas las cartas · CSV ↓</a><a href="../data/leyendas.csv" download>126 legendarias ↓</a><a href="../data/precios.csv" download>Precios por acabado ↓</a><a href="../data/cards.json" download>Cartas · JSON ↓</a><a href="../data/prices.json" download>Cardmarket · JSON ↓</a><a href="../data/ratings.json" download>Evaluaciones · JSON ↓</a><a href="../data/manifest.json" download>Manifiesto y cambios ↓</a><a href="../data/sim.csv" download>49 escenarios y cortes ↓</a><a href="../data/estructura.csv" download>Sensibilidad del mazo ↓</a><a href="../data/colores.csv" download>Oferta por color ↓</a><a href="../data/pares.csv" download>Oferta por pareja ↓</a><a href="../data/slots.csv" download>Posiciones del sobre ↓</a><a href="../data/arquetipos.csv" download>Planes y tribales ↓</a><a href="../data/grupos.csv" download>Miembros A y B ↓</a><a href="../data/combos.csv" download>Combinaciones ↓</a><a href="../data/bases_mana.csv" download>Bases óptimas ↓</a><a href="../data/curva_mana.csv" download>Tierras por turno ↓</a><a href="../data/fuentes_mana.csv" download>Pago de costes ↓</a></div><p class="small">Contenido de aficionados no oficial, sin afiliación ni respaldo de Wizards of the Coast. Datos de Wizards, Scryfall, MTGJSON y Cardmarket. Los nombres, imágenes y marcas pertenecen a sus titulares.</p></section></article></main><script>
+const data=[{"pair": "WU", "label": "Blanco + Azul", "flexible": 0.9646840148698885, "central": 0.8513011152416357, "exigente": 0.5421313506815365, "force": 0.83724, "n": 1614}, {"pair": "WB", "label": "Blanco + Negro", "flexible": 0.9782909930715935, "central": 0.9237875288683602, "exigente": 0.707621247113164, "force": 0.89258, "n": 2165}, {"pair": "WR", "label": "Blanco + Rojo", "flexible": 0.9766666666666667, "central": 0.9016666666666666, "exigente": 0.6616666666666666, "force": 0.8763, "n": 1800}, {"pair": "WG", "label": "Blanco + Verde", "flexible": 0.9727777777777777, "central": 0.945, "exigente": 0.7616666666666667, "force": 0.9375, "n": 1800}, {"pair": "UB", "label": "Azul + Negro", "flexible": 0.944686140459913, "central": 0.7725295214418894, "exigente": 0.4089496581727781, "force": 0.7168, "n": 1609}, {"pair": "UR", "label": "Azul + Rojo", "flexible": 0.9232012934518997, "central": 0.7008892481810832, "exigente": 0.34842360549717055, "force": 0.64844, "n": 1237}, {"pair": "UG", "label": "Azul + Verde", "flexible": 0.9400630914826499, "central": 0.863564668769716, "exigente": 0.5354889589905363, "force": 0.82943, "n": 1268}, {"pair": "BR", "label": "Negro + Rojo", "flexible": 0.955595026642984, "central": 0.8288928359976317, "exigente": 0.5079928952042628, "force": 0.7806, "n": 1689}, {"pair": "BG", "label": "Negro + Verde", "flexible": 0.9700395703787451, "central": 0.8812888637648388, "exigente": 0.6223855285472019, "force": 0.87044, "n": 1769}, {"pair": "RG", "label": "Rojo + Verde", "flexible": 0.9609211444521982, "central": 0.8792742498255408, "exigente": 0.633635729239358, "force": 0.85417, "n": 1433}];
+const descriptions={flexible:"10 cuerpos, 4 tempranos, 2 respuestas y hasta 6 cartas de coste 6 o más.",central:"12 cuerpos, 5 tempranos, 2 respuestas y hasta 5 cartas de coste 6 o más.",exigente:"14 cuerpos, 6 tempranos, 3 respuestas y hasta 4 cartas de coste 6 o más.",force:"Criterio central, fijando ambos colores desde el primer pick. 1.536 mesas por pareja."};
+function plot(m){document.querySelectorAll("[data-m]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===m));document.getElementById("method").textContent=descriptions[m];document.getElementById("bars").innerHTML=[...data].sort((a,b)=>b[m]-a[m]).map(x=>'<div class="bar" title="'+(m==="force"?1536:x.n)+' pools">'+x.label+'<span><i style="width:'+100*x[m]+'%"></i></span><b>'+(100*x[m]).toFixed(1).replace(".",",")+' %</b></div>').join("")}
+plot("central");document.querySelectorAll("[data-m]").forEach(b=>b.onclick=()=>plot(b.dataset.m));
+let active="";const links=[...document.querySelectorAll("aside a")];function mark(){let el=[...document.querySelectorAll("section")].filter(x=>x.getBoundingClientRect().top<=134).pop();if(el&&active!==el.id){active=el.id;links.forEach(x=>x.setAttribute("aria-current",x.hash==="#"+active));}}document.addEventListener("scroll",mark,{passive:true});mark();
+</script></body></html>

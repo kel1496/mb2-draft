@@ -679,10 +679,17 @@ document.addEventListener(
 	},
 	true,
 );
-async function json(url) {
-	const r = await fetch(url, { cache: "no-cache" });
-	if (!r.ok) throw Error(r.status);
-	return r.json();
+async function json(url, retry = true) {
+	try {
+		const r = await fetch(url, {
+			cache: url.includes("?v=") ? "force-cache" : "no-cache",
+		});
+		if (!r.ok) throw Error(r.status);
+		return await r.json();
+	} catch (error) {
+		if (!retry) throw error;
+		return json(url, false);
+	}
 }
 async function start() {
 	const release = await json(
@@ -694,9 +701,13 @@ async function start() {
 			: Promise.resolve(null);
 	const priceLoad = data("data/prices.json"),
 		ratingLoad = data("data/ratings.json");
-	for (const a of $$("a[hidden]"))
-		if (release?.[a.getAttribute("href").replace(/\/$/, "/index.html")])
-			a.hidden = false;
+	for (const a of $$("a[hidden]")) {
+		const path = a.getAttribute("href");
+		const version = release?.[path.replace(/\/$/, "/index.html")];
+		if (!version) continue;
+		if (a.hasAttribute("download")) a.href = `${path}?v=${version}`;
+		a.hidden = false;
+	}
 	try {
 		cards = await data("data/cards.json");
 		const params = new URLSearchParams(location.search);
